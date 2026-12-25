@@ -2,8 +2,23 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2026-12-25T19:49:06+08:00",
+  "updatedAt": "2026-12-25T19:53:16+08:00",
   "versions": [
+    {
+      "versionCode": 4,
+      "versionName": "1.1.2",
+      "publishedAt": "2026-12-25T19:53:16+08:00",
+      "size": 1420606,
+      "sha256": "86f08887698d7edce0b2654c9927e04f98da9056b0267d1c49c7f6ad16c2d435",
+      "apkPath": "apk/xingmu-tv-store-1.1.2.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "修复检查更新偶发误报「已是最新版本」：六条更新线路改为并发拉取，取 versionCode 最高的一份清单，不再被 CDN 缓存的旧清单盖掉新版本",
+        "拿到第一份有效清单后最多再等 1.5 秒收敛，检查速度更快",
+        "包含 1.1.1 的安装跳转修复（直接调起系统安装器，不再卡权限页）"
+      ]
+    },
     {
       "versionCode": 3,
       "versionName": "1.1.1",
