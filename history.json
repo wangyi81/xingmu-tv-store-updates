@@ -2,8 +2,22 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2026-12-25T19:38:37+08:00",
+  "updatedAt": "2026-12-25T19:49:06+08:00",
   "versions": [
+    {
+      "versionCode": 3,
+      "versionName": "1.1.1",
+      "publishedAt": "2026-12-25T19:49:06+08:00",
+      "size": 1416510,
+      "sha256": "541e5475a63de6438a30c1094bf344e4768cb0c074292a4a61852960f55e3216",
+      "apkPath": "apk/xingmu-tv-store-1.1.1.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "修复电视上安装跳转被权限页卡死：不再先检查/跳转「安装未知应用」设置，改为像 myDV 一样直接调起系统安装器",
+        "找不到安装器时才回退权限设置，并逐级探测电视上真实存在的设置页（应用级→系统级→应用详情→安全设置→系统设置）"
+      ]
+    },
     {
       "versionCode": 2,
       "versionName": "1.1.0",
