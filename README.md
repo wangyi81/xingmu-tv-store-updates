@@ -149,3 +149,10 @@ node tools/check_update.mjs --version-code 2   # 模拟最新客户端：应判�
 - 仓库完全公开，任何人可读取；只放安装包和版本信息，不放服务器密钥或用户数据。
 - APK 签名统一用 `xingmu-tv-store/apk-build/keystore/xingmu-release.keystore`，保证与 v1.0.0 同签名、可覆盖安装。
 - GitHub 在国内部分宽带下可能不稳定，因此内置多条加速线路；若后续迁到自己的域名/服务器，只要保持 `latest.json` 协议不变，改客户端内置的清单地址即可。
+## 远程应用目录 `catalog.json` 与每日自动追新（v1.2.0+）
+
+- `catalog.json`：星幕应用商店客户端每次启动异步拉取的远程目录（schema 1），包含全部收录应用、版本、下载线路、分类、精选，以及每个应用的 `history` 历史版本（`source: "github"` 来自上游 GitHub Releases，`source: "store"` 为商店收录过的版本快照）。
+- 客户端通过 jsDelivr / Fastly / gh-proxy / GitHub Raw / ghproxy.net 多线路并发拉取并缓存，拉取失败自动回退到 APK 内置目录；只有内容变化时才无感刷新界面。
+- `tools/update_catalog.mjs`：逐个应用检查上游新版本（GitHub Releases、GitHub 仓库目录 raw 文件、当贝市场详情页、阿里云镜像目录）。发现新版本时更新版本号/下载地址/大小，并把旧版本沉淀进 `history`；GitHub 项目同时抓取官方历史 Release 写入 `history`（供客户端详情页「历史版本」弹窗展示）。
+- `.github/workflows/update-catalog.yml`：每天北京时间 04:10 自动运行上述脚本，有变化就自动提交并推送 `catalog.json`；也支持在 Actions 页面手动 `workflow_dispatch`。
+- 本地干跑：`GITHUB_TOKEN=... node tools/update_catalog.mjs --dry-run [--only kodi,vlc]`。

@@ -981,6 +981,12 @@
      "url": "https://mirrors.aliyun.com/videolan/vlc-android/3.7.2/VLC-Android-3.7.2-arm64-v8a.apk",
      "size": 49645764,
      "label": "ARM64"
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://mirrors.aliyun.com/videolan/vlc-android/3.7.2/VLC-Android-3.7.2-armeabi-v7a.apk",
+     "size": 48048332,
+     "label": "ARMv7"
     }
    ],
    "order": 13,
@@ -998,6 +1004,12 @@
        "label": "ARM64",
        "url": "https://mirrors.aliyun.com/videolan/vlc-android/3.7.2/VLC-Android-3.7.2-arm64-v8a.apk",
        "size": 49645764
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://mirrors.aliyun.com/videolan/vlc-android/3.7.2/VLC-Android-3.7.2-armeabi-v7a.apk",
+       "size": 48048332
       }
      ]
     },
