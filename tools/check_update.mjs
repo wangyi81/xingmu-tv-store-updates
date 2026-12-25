@@ -23,11 +23,12 @@ const APP_ID = 'com.xingmu.tvstore';
 
 /** 与客户端内置的清单地址保持一致（客户端实现见 apk-build/assets/app.js） */
 const MANIFEST_URLS = [
-  `https://gh-proxy.com/https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/latest.json`,
-  `https://ghproxy.net/https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/latest.json`,
-  `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/latest.json`,
   `https://cdn.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/latest.json`,
   `https://fastly.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/latest.json`,
+  `https://gh-proxy.org/https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/latest.json`,
+  `https://gh-proxy.com/https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/latest.json`,
+  `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/latest.json`,
+  `https://ghproxy.net/https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/latest.json`,
   `https://${OWNER}.github.io/${REPO}/latest.json`,
 ];
 
