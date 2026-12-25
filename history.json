@@ -2,8 +2,23 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2026-12-25T20:55:29+08:00",
+  "updatedAt": "2026-12-25T21:02:12+08:00",
   "versions": [
+    {
+      "versionCode": 8,
+      "versionName": "1.2.1",
+      "publishedAt": "2026-12-25T21:02:12+08:00",
+      "size": 1913432,
+      "sha256": "89b4d8f0b96988d5f6c3b3204cb8b293efc828d74db56c14a15316ce89f2f615",
+      "apkPath": "apk/xingmu-tv-store-1.2.1.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "修复应用商店自身更新下载极慢：自更新包改为最多 6 线程分段并行下载（此前 1.9MB 未达到 2MB 阈值只走单连接）",
+        "选线改为实测真实下载速率（最多 256KB），不再只看首包；下载中持续低于 96KB/s 超过 2 秒自动切换下一条线路",
+        "移除长期限速的 ghproxy.net 等失效线路，新增 GitHub Release 资产直链与多条加速线路"
+      ]
+    },
     {
       "versionCode": 7,
       "versionName": "1.2.0",

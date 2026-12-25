@@ -46,14 +46,13 @@ const RAW_BASE = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`
 /** 下载线路：客户端与落地页共用；第一条为默认线路 */
 const MIRRORS = [
   // 顺序 = 客户端下载 APK 的尝试顺序（1.1.3+ 客户端还会并发测速选最快线路）
+  // 1.2.1 起移除了长期限速/失效的 ghproxy.net、cdn.gh-proxy 与未开启 Pages 的线路，
+  // 避免旧版客户端把 10KB/s 的限速节点当成最快线路选中。
   { id: 'jsdelivr', name: 'jsDelivr CDN', base: `https://cdn.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/` },
   { id: 'fastly-jsdelivr', name: 'Fastly jsDelivr', base: `https://fastly.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/` },
   { id: 'gh-proxy-org', name: '加速线路 gh-proxy.org', base: `https://gh-proxy.org/${RAW_BASE}` },
   { id: 'gh-proxy', name: '加速线路 gh-proxy.com', base: `https://gh-proxy.com/${RAW_BASE}` },
-  { id: 'cdn-gh-proxy', name: '加速线路 cdn.gh-proxy', base: `https://cdn.gh-proxy.com/${RAW_BASE}` },
   { id: 'raw-github', name: 'GitHub 直连', base: RAW_BASE },
-  { id: 'ghproxy-net', name: '加速线路 ghproxy.net', base: `https://ghproxy.net/${RAW_BASE}` },
-  { id: 'github-pages', name: 'GitHub Pages', base: `https://${OWNER}.github.io/${REPO}/` },
 ];
 
 // ---------- 参数解析 ----------
