@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#060916">
+<title>星幕应用商店 · 下载最新版</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230b1024'/%3E%3Cpath d='M32 10 L37.2 26.8 L54 32 L37.2 37.2 L32 54 L26.8 37.2 L10 32 L26.8 26.8 Z' fill='%237864ff'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #060916; --bg-soft: #0b1024; --panel: rgba(15, 22, 46, 0.86);
+    --line: rgba(255, 255, 255, 0.09); --line-strong: rgba(255, 255, 255, 0.18);
+    --text: #f4f7ff; --muted: #9aa8c9; --dim: #7483a7;
+    --cyan: #55dcff; --violet: #7864ff; --gold: #ffd27a; --green: #58e6a7;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
+  body {
+    min-height: 100vh; font-family: "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased; line-height: 1.6;
+    background:
+      radial-gradient(900px 620px at 88% -8%, rgba(94, 74, 255, 0.34), transparent 62%),
+      radial-gradient(760px 560px at 50% 108%, rgba(30, 178, 255, 0.18), transparent 66%),
+      radial-gradient(520px 420px at 4% 22%, rgba(35, 92, 200, 0.16), transparent 68%),
+      linear-gradient(165deg, #070b1a 0%, #060916 52%, #070b1c 100%);
+    background-attachment: fixed;
+  }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { width: min(1040px, 92vw); margin: 0 auto; padding: 34px 0 64px; }
+  header.top { display: flex; align-items: center; gap: 14px; margin-bottom: 38px; }
+  header.top .logo { width: 54px; height: 54px; border-radius: 15px; box-shadow: 0 10px 30px rgba(85, 140, 255, .28); flex: none; }
+  .brand-name { font-size: 22px; font-weight: 800; letter-spacing: .5px; }
+  .brand-sub { font-size: 11px; letter-spacing: 3px; color: var(--dim); margin-top: 1px; }
+  header.top nav { margin-left: auto; display: flex; gap: 18px; font-size: 14px; }
+  header.top nav a { color: var(--muted); }
+
+  .hero { display: grid; grid-template-columns: 1.15fr .85fr; gap: 26px; align-items: stretch; }
+  @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } header.top nav { display: none; } }
+
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 26px; padding: 30px 32px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .38);
+  }
+  .eyebrow { font-size: 12px; letter-spacing: 2.4px; color: var(--cyan); font-weight: 700; }
+  h1 { font-size: clamp(30px, 4.4vw, 44px); line-height: 1.18; margin: 10px 0 8px; font-weight: 900; letter-spacing: .5px; }
+  h1 em { font-style: normal; background: linear-gradient(90deg, #9df0ff, #8f83ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .tagline { color: var(--muted); font-size: 15px; margin: 0 0 22px; }
+  .ver-row { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .ver { font-size: 34px; font-weight: 900; letter-spacing: .5px; }
+  .ver-tag { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(88, 230, 167, .45); color: var(--green); background: rgba(88, 230, 167, .1); }
+  .ver-tag.force { border-color: rgba(255, 113, 136, .5); color: #ff9aaa; background: rgba(255, 113, 136, .1); }
+  .meta { color: var(--muted); font-size: 13.5px; margin-top: 4px; }
+  .sha { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px; color: var(--dim); word-break: break-all; margin-top: 2px; }
+
+  .btn-main {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    margin: 22px 0 12px; height: 58px; border-radius: 18px; font-size: 18px; font-weight: 800; color: #06101f;
+    background: linear-gradient(96deg, #6fe6ff 0%, #7c8bff 55%, #9b7bff 100%);
+    box-shadow: 0 14px 36px rgba(108, 150, 255, .38); transition: transform .15s ease, filter .15s ease;
+  }
+  .btn-main:hover { text-decoration: none; filter: brightness(1.07); transform: translateY(-1px); }
+  .btn-main.disabled { pointer-events: none; filter: grayscale(.6) brightness(.75); }
+  .mirrors { display: flex; flex-wrap: wrap; gap: 8px 10px; font-size: 13px; }
+  .mirrors a { color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; background: rgba(255, 255, 255, .025); }
+  .mirrors a:hover { color: var(--text); border-color: var(--line-strong); text-decoration: none; }
+  .mirrors a.primary { color: var(--cyan); border-color: rgba(85, 220, 255, .35); }
+  .hint { font-size: 12.5px; color: var(--dim); margin-top: 14px; }
+
+  .changelog { margin: 0; padding: 0; list-style: none; }
+  .changelog li { position: relative; padding-left: 18px; margin: 7px 0; color: #dbe4fb; font-size: 14.5px; }
+  .changelog li::before { content: ""; position: absolute; left: 2px; top: 10px; width: 6px; height: 6px; border-radius: 50%; background: linear-gradient(90deg, var(--cyan), var(--violet)); }
+  .side-title { font-size: 13px; letter-spacing: 1.6px; color: var(--dim); font-weight: 700; margin-bottom: 12px; }
+  .how { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+  .how li { counter-increment: s; position: relative; padding-left: 34px; margin: 12px 0; color: #cfd9f2; font-size: 14px; }
+  .how li::before {
+    content: counter(s); position: absolute; left: 0; top: 1px; width: 22px; height: 22px; border-radius: 8px;
+    display: grid; place-items: center; font-size: 12px; font-weight: 800; color: #081222;
+    background: linear-gradient(135deg, var(--cyan), var(--violet));
+  }
+  .how small { display: block; color: var(--dim); font-size: 12.5px; }
+
+  .facts { margin: 20px 0 0; border-top: 1px solid var(--line); padding-top: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
+  .facts div { min-width: 0; }
+  .facts dt { font-size: 11.5px; color: var(--dim); letter-spacing: .8px; }
+  .facts dd { margin: 2px 0 0; font-size: 13.5px; color: #dbe4fb; font-weight: 600; word-break: break-all; }
+
+  .section { margin-top: 26px; }
+  .section-head { display: flex; align-items: baseline; gap: 12px; margin: 0 0 14px 4px; }
+  .section-head h2 { margin: 0; font-size: 19px; letter-spacing: .5px; }
+  .section-head span { color: var(--dim); font-size: 13px; }
+
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; color: var(--dim); font-weight: 600; font-size: 12.5px; letter-spacing: 1px; padding: 0 12px 10px; white-space: nowrap; }
+  td { padding: 13px 12px; border-top: 1px solid var(--line); white-space: nowrap; }
+  td.v { font-weight: 800; }
+  td .tag { font-size: 11px; font-weight: 700; margin-left: 6px; padding: 1px 8px; border-radius: 999px; border: 1px solid rgba(88, 230, 167, .4); color: var(--green); }
+  td.log { white-space: normal; color: var(--muted); font-size: 13px; min-width: 220px; }
+  td a.dl { font-weight: 700; }
+
+  .api { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #b9c8e8; background: rgba(4, 8, 20, .6); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; overflow-x: auto; }
+  .api div { margin: 3px 0; white-space: nowrap; }
+  .api b { color: var(--cyan); font-weight: 600; }
+
+  footer { margin-top: 38px; color: var(--dim); font-size: 12.5px; display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
+  .error-box { border: 1px dashed rgba(255, 113, 136, .5); border-radius: 16px; padding: 16px 18px; color: #ffb3bf; font-size: 14px; }
+  .skeleton { display: inline-block; min-width: 90px; height: 1em; border-radius: 6px; background: rgba(255,255,255,.08); vertical-align: middle; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <svg class="logo" viewBox="0 0 64 64" aria-label="星幕应用商店">
+      <defs>
+        <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#55dcff"/><stop offset=".55" stop-color="#7864ff"/><stop offset="1" stop-color="#b07bff"/>
+        </linearGradient>
+      </defs>
+      <rect width="64" height="64" rx="16" fill="#0b1024"/>
+      <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="url(#lg)" stroke-width="2.2" opacity=".85"/>
+      <path d="M32 11 L37.1 26.9 L53 32 L37.1 37.1 L32 53 L26.9 37.1 L11 32 L26.9 26.9 Z" fill="url(#lg)"/>
+      <circle cx="47" cy="17" r="2.4" fill="#ffd27a"/>
+    </svg>
+    <div>
+      <div class="brand-name">星幕应用商店</div>
+      <div class="brand-sub">XINGMU TV STORE</div>
+    </div>
+    <nav>
+      <a href="#download">下载</a>
+      <a href="#how">更新说明</a>
+      <a href="#history">历史版本</a>
+      <a href="https://github.com/wangyi81/xingmu-tv-store-updates" target="_blank" rel="noopener">更新仓库 ↗</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="download">
+    <div class="card">
+      <div class="eyebrow">为电视打造的应用商店</div>
+      <h1>好应用，<em>装进客厅</em>。</h1>
+      <p class="tagline">29 款 TV 端 / TV 适配应用 · 官方原版 + 开源精选 · 无捆绑、无破解。旧版本打开应用会收到升级提示，也可以在这里直接下载最新版。</p>
+
+      <div class="ver-row">
+        <span class="ver" id="ver-name"><span class="skeleton"></span></span>
+        <span class="ver-tag" id="ver-tag" hidden>最新版本</span>
+      </div>
+      <div class="meta" id="ver-meta">正在获取最新版本信息…</div>
+      <div class="sha" id="ver-sha"></div>
+
+      <a class="btn-main disabled" id="btn-main" href="#" rel="noopener">正在获取最新版本…</a>
+      <div class="mirrors" id="mirrors"></div>
+      <div class="hint" id="hint">支持 Android 5.0 及以上 · 手机 / 平板 / 电视 / 电视盒子通用</div>
+    </div>
+
+    <div class="card">
+      <div class="side-title">本次更新内容</div>
+      <ul class="changelog" id="changelog">
+        <li>正在加载…</li>
+      </ul>
+      <div class="hint" id="published"></div>
+      <dl class="facts" id="facts"></dl>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="section-head"><h2>旧版本怎么收到更新</h2><span>和各大应用商店一样：联网自动检查</span></div>
+    <div class="card">
+      <ol class="how">
+        <li>打开「星幕应用商店」时自动检查一次，也可以在<strong>「设置 → 检查更新」</strong>手动检查。<small>检查只读取公开的 latest.json，不收集任何设备信息。</small></li>
+        <li>发现服务器上的版本号比自己新，弹出更新提示，列出更新内容与安装包大小。<small>一般更新可以选「稍后」，被标记为强制更新时只能立即升级。</small></li>
+        <li>点「立即更新」后自动下载新版本（多条加速线路自动切换），校验体积与 SHA-256 后调起系统安装器覆盖安装。<small>签名与旧版一致，数据不丢；首次安装 v1.1.0 起才带自动检查。</small></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="history">
+    <div class="section-head"><h2>历史版本</h2><span>每个版本保留独立安装包，方便回退或手动安装</span></div>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>版本</th><th>发布时间</th><th>大小</th><th>更新内容</th><th>下载</th></tr></thead>
+        <tbody id="history-body">
+          <tr><td colspan="5" style="color:var(--muted)">正在加载…</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>更新接口</h2><span>客户端读取的版本清单，公开可访问</span></div>
+    <div class="card">
+      <div class="api">
+        <div><b>latest.json</b>  https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/latest.json</div>
+        <div><b>history.json</b> https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/history.json</div>
+        <div><b>latest APK</b>  https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apk/xingmu-tv-store-latest.apk</div>
+      </div>
+      <div class="hint">字段：versionCode / versionName / publishedAt / size / sha256 / apkPath / force / minSupportedVersionCode / changelog / mirrors</div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 星幕应用商店 · XINGMU TV STORE</span>
+    <span>更新仓库：<a href="https://github.com/wangyi81/xingmu-tv-store-updates" target="_blank" rel="noopener">wangyi81/xingmu-tv-store-updates</a></span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var RAW = 'https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/';
+  var MANIFEST_CANDIDATES = [
+    './latest.json',
+    'https://gh-proxy.com/' + RAW + 'latest.json',
+    'https://ghproxy.net/' + RAW + 'latest.json',
+    RAW + 'latest.json',
+    'https://cdn.jsdelivr.net/gh/wangyi81/xingmu-tv-store-updates@main/latest.json',
+  ];
+  var HISTORY_CANDIDATES = [
+    './history.json',
+    'https://gh-proxy.com/' + RAW + 'history.json',
+    'https://ghproxy.net/' + RAW + 'history.json',
+    RAW + 'history.json',
+  ];
+  var $ = function (id) { return document.getElementById(id); };
+
+  function fmtSize(n) {
+    if (!n && n !== 0) return '—';
+    return (n / 1048576).toFixed(2) + ' MB';
+  }
+  function fmtDate(iso) { return iso ? String(iso).slice(0, 10) : '—'; }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function getJson(candidates, timeout) {
+    timeout = timeout || 7000;
+    var i = 0;
+    function next() {
+      if (i >= candidates.length) return Promise.reject(new Error('all failed'));
+      var url = candidates[i++];
+      var bust = (url.indexOf('?') >= 0 ? '&' : '?') + '_=' + Date.now();
+      var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, timeout) : null;
+      return fetch(url + bust, { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function (j) { clearTimeout(timer); return j; })
+        .catch(function () { clearTimeout(timer); return next(); });
+    }
+    return next();
+  }
+
+  function renderLatest(latest) {
+    $('ver-name').textContent = 'v' + latest.versionName;
+    var tag = $('ver-tag');
+    tag.hidden = false;
+    tag.textContent = latest.force ? '强制更新' : '最新版本';
+    tag.className = 'ver-tag' + (latest.force ? ' force' : '');
+    $('ver-meta').textContent = '更新于 ' + fmtDate(latest.publishedAt) + ' · ' + fmtSize(latest.size) + ' · versionCode ' + latest.versionCode + ' · Android 5.0+';
+    $('ver-sha').textContent = 'SHA-256 ' + latest.sha256;
+
+    var mirrors = Array.isArray(latest.mirrors) && latest.mirrors.length ? latest.mirrors : [{ id: 'raw-github', name: 'GitHub 直连', base: RAW }];
+    var main = mirrors[0];
+    var btn = $('btn-main');
+    btn.className = 'btn-main';
+    btn.href = main.base + latest.apkPath;
+    btn.textContent = '下载最新版 v' + latest.versionName + ' · ' + fmtSize(latest.size);
+    btn.setAttribute('download', '');
+
+    var box = $('mirrors');
+    box.innerHTML = '';
+    mirrors.forEach(function (m, idx) {
+      var a = document.createElement('a');
+      a.href = m.base + latest.apkPath;
+      a.textContent = (idx === 0 ? '推荐线路 · ' : '备用线路 · ') + m.name;
+      a.className = idx === 0 ? 'primary' : '';
+      a.setAttribute('download', '');
+      a.target = '_blank';
+      a.rel = 'noopener';
+      box.appendChild(a);
+    });
+
+    var ul = $('changelog');
+    ul.innerHTML = '';
+    (latest.changelog && latest.changelog.length ? latest.changelog : ['常规更新']).forEach(function (line) {
+      var li = document.createElement('li');
+      li.textContent = line;
+      ul.appendChild(li);
+    });
+    $('published').textContent = '发布于 ' + String(latest.publishedAt || '').replace('T', ' ').slice(0, 16) + ' · 签名与旧版本一致，可直接覆盖安装';
+
+    $('facts').innerHTML =
+      '<div><dt>版本号 versionCode</dt><dd>' + esc(latest.versionCode) + '</dd></div>' +
+      '<div><dt>包名</dt><dd>' + esc(latest.appId || 'com.xingmu.tvstore') + '</dd></div>' +
+      '<div><dt>最低系统</dt><dd>Android 5.0（API 21）</dd></div>' +
+      '<div><dt>更新策略</dt><dd>' + (latest.force ? '强制更新' : '可选更新，可稍后') + '</dd></div>';
+  }
+
+  function renderError() {
+    $('ver-name').textContent = '暂时无法获取';
+    $('ver-meta').textContent = '版本信息加载失败，请直接点下面的链接下载最新安装包。';
+    var btn = $('btn-main');
+    btn.className = 'btn-main';
+    btn.href = 'https://gh-proxy.com/' + RAW + 'apk/xingmu-tv-store-latest.apk';
+    btn.textContent = '直接下载最新版 APK（加速线路）';
+    $('mirrors').innerHTML = '';
+    [['GitHub 直连', RAW], ['ghproxy.net', 'https://ghproxy.net/' + RAW]].forEach(function (p) {
+      var a = document.createElement('a');
+      a.href = p[1] + 'apk/xingmu-tv-store-latest.apk';
+      a.textContent = '备用线路 · ' + p[0];
+      a.target = '_blank'; a.rel = 'noopener';
+      $('mirrors').appendChild(a);
+    });
+    $('changelog').innerHTML = '<li>版本清单加载失败，可直接下载 latest.apk（始终指向最新版本）</li>';
+  }
+
+  function renderHistory(h) {
+    var body = $('history-body');
+    body.innerHTML = '';
+    var versions = (h && Array.isArray(h.versions)) ? h.versions : [];
+    if (!versions.length) {
+      body.innerHTML = '<tr><td colspan="5" style="color:var(--muted)">暂无历史版本记录</td></tr>';
+      return;
+    }
+    var defaultBase = RAW;
+    versions.forEach(function (v, idx) {
+      var tr = document.createElement('tr');
+      var name = 'v' + esc(v.versionName) + (idx === 0 ? '<span class="tag">最新</span>' : '') + (v.force ? '<span class="tag" style="color:#ff9aaa;border-color:rgba(255,113,136,.45)">强制</span>' : '');
+      var log = (v.changelog || []).join('；');
+      tr.innerHTML =
+        '<td class="v">' + name + '</td>' +
+        '<td>' + esc(fmtDate(v.publishedAt)) + '</td>' +
+        '<td>' + esc(fmtSize(v.size)) + '</td>' +
+        '<td class="log">' + esc(log) + '</td>' +
+        '<td><a class="dl" href="' + esc('https://gh-proxy.com/' + RAW + v.apkPath) + '" target="_blank" rel="noopener">下载</a></td>';
+      body.appendChild(tr);
+    });
+  }
+
+  getJson(MANIFEST_CANDIDATES).then(renderLatest).catch(renderError);
+  getJson(HISTORY_CANDIDATES).then(renderHistory).catch(function () { renderHistory(null); });
+})();
+</script>
+</body>
+</html>
