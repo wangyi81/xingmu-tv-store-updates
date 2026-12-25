@@ -2,17 +2,21 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "publishedAt": "2026-12-25T18:49:31+08:00",
-  "size": 1412414,
-  "sha256": "d92e47f9345a353b1cc5438863c0511cee2989eb372e8690a66d5117f32b83fd",
-  "apkPath": "apk/xingmu-tv-store-1.0.0.apk",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "publishedAt": "2026-12-25T19:38:37+08:00",
+  "size": 1416510,
+  "sha256": "c8b45ec89ce81075e77aba69276222000c08765fa61e2664a85c0ac2d49e6f7a",
+  "apkPath": "apk/xingmu-tv-store-1.1.0.apk",
   "latestApkPath": "apk/xingmu-tv-store-latest.apk",
   "force": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "首个版本：收录 29 款 TV 端 / TV 适配应用，支持遥控器操作、下载与安装管理"
+    "新增应用内自动更新：打开应用自动检查新版本，发现更新弹窗提示",
+    "更新弹窗支持下载进度、取消/重试、稍后再说；支持强制更新策略",
+    "下载完成自动校验包名与 SHA-256，再调起系统安装器覆盖安装（签名一致，数据不丢失）",
+    "强化安装跳转：content:// 授权 + ClipData + 多套系统安装器兜底方案，兼容精简 TV 系统",
+    "设置页新增「软件更新」卡片：显示当前版本并可手动检查更新"
   ],
   "mirrors": [
     {
