@@ -1,0 +1,57 @@
+name: sync-release
+
+# 由「发布请求」触发：把 .github/release-request.json 里指定的 APK 拉进仓库，
+# 运行 tools/apply_request.mjs 生成 latest.json / history.json，再提交并开启 Pages。
+on:
+  push:
+    paths:
+      - '.github/release-request.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Apply release request
+        run: node tools/apply_request.mjs
+
+      - name: Commit and push
+        run: |
+          if git diff --quiet && git diff --cached --quiet; then
+            echo "no changes to commit"
+            exit 0
+          fi
+          git config user.name "xingmu-release"
+          git config user.email "xingmu-release@users.noreply.github.com"
+          git add -A
+          VC=$(node -p "require('./latest.json').versionCode")
+          VN=$(node -p "require('./latest.json').versionName")
+          git commit -m "release: v${VN} (versionCode ${VC})"
+          git push
+
+      - name: Enable GitHub Pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          code=$(curl -s -o /tmp/pages.json -w "%{http_code}" \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages")
+          echo "GET /pages -> HTTP $code"
+          if [ "$code" = "404" ]; then
+            curl -sS -X POST \
+              -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/pages" \
+              -d '{"source":{"branch":"main","path":"/"}}'
+            echo
+          else
+            cat /tmp/pages.json
+          fi
