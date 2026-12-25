@@ -9,8 +9,8 @@
  *   node tools/check_update.mjs --json           # 输出 JSON（给脚本用）
  *
  * 做的事情：
- *   1. 按客户端内置的顺序逐个尝试 latest.json 镜像线路，记录状态与耗时
- *   2. 用第一个拿到的合法清单判断「有没有更新 / 是否强制更新」
+ *   1. 并发尝试 latest.json 镜像线路，记录状态与耗时
+ *   2. 用 versionCode 最高的合法清单判断「有没有更新 / 是否强制更新」（避免 CDN 旧缓存盖掉新版本）
  *   3. 依次尝试清单里的每条 APK 下载线路，下载后校验 PK 文件头、体积、SHA-256
  */
 
@@ -66,15 +66,16 @@ async function fetchTimed(url, { timeout = 8000, as = 'json' } = {}) {
 const report = { localVersionCode: args.versionCode, manifests: [], manifestUsed: null, latest: null, decision: null, downloads: [] };
 
 log(`\n星幕应用商店 · 更新链路自检（模拟旧客户端 versionCode=${args.versionCode}）\n`);
-log('[1/3] 拉取版本清单 latest.json');
+log('[1/3] 并发拉取版本清单 latest.json（与 1.1.2+ 客户端一致：取 versionCode 最高的那份）');
+const fetched = await Promise.all(MANIFEST_URLS.map(async (url) => ({ url, r: await fetchTimed(url, { timeout: 8000, as: 'json' }) })));
 let manifest = null;
-for (const url of MANIFEST_URLS) {
-  const r = await fetchTimed(url, { timeout: 8000, as: 'json' });
+let manifestVc = -1;
+for (const { url, r } of fetched) {
   const host = new URL(url).host;
   if (r.ok && r.data && r.data.appId === APP_ID && Number.isInteger(r.data.versionCode)) {
-    report.manifests.push({ url, host, ok: true, status: r.status, ms: r.ms });
+    report.manifests.push({ url, host, ok: true, status: r.status, ms: r.ms, versionCode: r.data.versionCode });
     log(`  ✓ ${host.padEnd(26)} ${r.status}  ${r.ms}ms  v${r.data.versionName} (${r.data.versionCode})`);
-    if (!manifest) { manifest = r.data; report.manifestUsed = url; }
+    if (r.data.versionCode > manifestVc) { manifest = r.data; manifestVc = r.data.versionCode; report.manifestUsed = url; }
   } else {
     const err = r.error || '内容不是星幕更新清单';
     report.manifests.push({ url, host, ok: false, status: r.status, ms: r.ms, error: err });
