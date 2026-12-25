@@ -2,8 +2,25 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2026-12-25T20:17:57+08:00",
+  "updatedAt": "2026-12-25T20:55:29+08:00",
   "versions": [
+    {
+      "versionCode": 7,
+      "versionName": "1.2.0",
+      "publishedAt": "2026-12-25T20:55:29+08:00",
+      "size": 1913432,
+      "sha256": "89bcb82a8da9544717e4a2109acc4aeadd8ed2741db1cda4faa9f83f85f04f4b",
+      "apkPath": "apk/xingmu-tv-store-1.2.0.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "新增下载任务管理：支持多个应用同时下载、暂停取消、失败重试、查看已下载安装包并清理",
+        "新增安装完成后自动删除安装包（设置中可关闭）",
+        "应用目录扩充到 47 款、10 个分类；远程目录每天自动同步上游新版本",
+        "应用详情新增「历史版本」入口：可下载上游 GitHub 官方历史版本与商店收录过的旧版本",
+        "整体流畅度优化：修复焦点重绘与动画卡顿，安装状态变化不再整页重绘"
+      ]
+    },
     {
       "versionCode": 6,
       "versionName": "1.1.4",
