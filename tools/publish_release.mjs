@@ -44,10 +44,12 @@ const RAW_BASE = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`
 
 /** 下载线路：客户端与落地页共用；第一条为默认线路 */
 const MIRRORS = [
-  { id: 'gh-proxy', name: '加速线路 gh-proxy', base: `https://gh-proxy.com/${RAW_BASE}` },
-  { id: 'ghproxy-net', name: '加速线路 ghproxy.net', base: `https://ghproxy.net/${RAW_BASE}` },
-  { id: 'raw-github', name: 'GitHub 直连', base: RAW_BASE },
+  // 顺序 = 客户端下载 APK 的尝试顺序（1.1.3+ 客户端还会并发测速选最快线路）
   { id: 'jsdelivr', name: 'jsDelivr CDN', base: `https://cdn.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/` },
+  { id: 'fastly-jsdelivr', name: 'Fastly jsDelivr', base: `https://fastly.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/` },
+  { id: 'gh-proxy', name: '加速线路 gh-proxy', base: `https://gh-proxy.com/${RAW_BASE}` },
+  { id: 'raw-github', name: 'GitHub 直连', base: RAW_BASE },
+  { id: 'ghproxy-net', name: '加速线路 ghproxy.net', base: `https://ghproxy.net/${RAW_BASE}` },
   { id: 'github-pages', name: 'GitHub Pages', base: `https://${OWNER}.github.io/${REPO}/` },
 ];
 
@@ -264,11 +266,12 @@ git(['push', `https://x-access-token:${token}@github.com/${OWNER}/${REPO}.git`, 
 ok('已推送到 GitHub');
 
 // 5) 清 jsDelivr 缓存（尽力而为）
-try {
-  const purge = `https://purge.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/latest.json`;
-  const r = await fetch(purge, { signal: AbortSignal.timeout(8000) });
-  info(`jsDelivr 缓存刷新：HTTP ${r.status}`);
-} catch { /* 忽略 */ }
+for (const purgePath of ['latest.json', apkRel]) {
+  try {
+    const r = await fetch(`https://purge.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/${purgePath}`, { signal: AbortSignal.timeout(8000) });
+    info(`jsDelivr 缓存刷新（${purgePath}）：HTTP ${r.status}`);
+  } catch { /* 忽略 */ }
+}
 
 // 6) 输出结果
 const apkUrlMain = MIRRORS[0].base + apkRel;

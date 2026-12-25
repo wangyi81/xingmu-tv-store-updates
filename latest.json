@@ -2,30 +2,35 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "versionCode": 4,
-  "versionName": "1.1.2",
-  "publishedAt": "2026-12-25T19:53:16+08:00",
+  "versionCode": 5,
+  "versionName": "1.1.3",
+  "publishedAt": "2026-12-25T20:02:57+08:00",
   "size": 1420606,
-  "sha256": "86f08887698d7edce0b2654c9927e04f98da9056b0267d1c49c7f6ad16c2d435",
-  "apkPath": "apk/xingmu-tv-store-1.1.2.apk",
+  "sha256": "2ab0be2f593628c8f81af1843d73c39f1381b0123818828f7e7ffce7619246a8",
+  "apkPath": "apk/xingmu-tv-store-1.1.3.apk",
   "latestApkPath": "apk/xingmu-tv-store-latest.apk",
   "force": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "修复检查更新偶发误报「已是最新版本」：六条更新线路改为并发拉取，取 versionCode 最高的一份清单，不再被 CDN 缓存的旧清单盖掉新版本",
-    "拿到第一份有效清单后最多再等 1.5 秒收敛，检查速度更快",
-    "包含 1.1.1 的安装跳转修复（直接调起系统安装器，不再卡权限页）"
+    "下载提速：下载前并发探测所有线路的首包耗时，自动选最快线路，不再被卡顿/限速线路拖住",
+    "线路探测失败自动排除并回退；连接超时 15s→8s、读取超时 45s→20s，切换线路更快",
+    "更新线路顺序调整：jsDelivr / Fastly 等 CDN 优先，补充 Fastly 线路"
   ],
   "mirrors": [
+    {
+      "id": "jsdelivr",
+      "name": "jsDelivr CDN",
+      "base": "https://cdn.jsdelivr.net/gh/wangyi81/xingmu-tv-store-updates@main/"
+    },
+    {
+      "id": "fastly-jsdelivr",
+      "name": "Fastly jsDelivr",
+      "base": "https://fastly.jsdelivr.net/gh/wangyi81/xingmu-tv-store-updates@main/"
+    },
     {
       "id": "gh-proxy",
       "name": "加速线路 gh-proxy",
       "base": "https://gh-proxy.com/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
-    },
-    {
-      "id": "ghproxy-net",
-      "name": "加速线路 ghproxy.net",
-      "base": "https://ghproxy.net/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
     },
     {
       "id": "raw-github",
@@ -33,9 +38,9 @@
       "base": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
     },
     {
-      "id": "jsdelivr",
-      "name": "jsDelivr CDN",
-      "base": "https://cdn.jsdelivr.net/gh/wangyi81/xingmu-tv-store-updates@main/"
+      "id": "ghproxy-net",
+      "name": "加速线路 ghproxy.net",
+      "base": "https://ghproxy.net/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
     },
     {
       "id": "github-pages",
