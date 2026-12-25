@@ -31,6 +31,7 @@ import os from 'node:os';
 import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { ensureRelease } from './github_releases.mjs';
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -266,6 +267,14 @@ if (!token) {
 }
 git(['push', `https://x-access-token:${token}@github.com/${OWNER}/${REPO}.git`, `${BRANCH}:${BRANCH}`]);
 ok('已推送到 GitHub');
+
+// 4.5) 同步一条 GitHub Release（含 Asset APK），方便别人从 Releases 页直接下载；失败不影响客户端自更新
+try {
+  const gr = await ensureRelease(token, rel, path.join(REPO_ROOT, apkRel));
+  ok(`GitHub Releases：${gr.tag} ${gr.action} → ${gr.url}`);
+} catch (e) {
+  info(`GitHub Releases 同步失败（不影响自更新）：${e.message}`);
+}
 
 // 5) 清 jsDelivr 缓存（尽力而为）
 for (const purgePath of ['latest.json', apkRel]) {

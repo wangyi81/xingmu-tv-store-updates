@@ -15,7 +15,9 @@
 | `apk/xingmu-tv-store-<版本>.apk` | 每个版本的签名安装包（只增不改，方便回退） |
 | `apk/xingmu-tv-store-latest.apk` | 始终等于最新版，固定链接兜底 |
 | `index.html` | 下载落地页（手机 / 电脑 / 电视浏览器打开即可下载最新版） |
-| `tools/publish_release.mjs` | **发布脚本**：校验 APK → 写入 APK 与 JSON → git 提交推送 |
+| `tools/publish_release.mjs` | **发布脚本**：校验 APK → 写入 APK 与 JSON → git 提交推送 → 同步 GitHub Release |
+| `tools/github_releases.mjs` | GitHub Releases 同步模块：每个版本建一条带 tag 的 Release 并上传 APK 资产（幂等） |
+| `tools/backfill_releases.mjs` | 为 `history.json` 里的历史版本批量补建 Release（已存在的跳过） |
 | `tools/check_update.mjs` | **自检脚本**：模拟旧版本客户端，测所有线路能否拿到更新并完成下载校验 |
 | `tools/apply_request.mjs` | 云端发布用：读取 `.github/release-request.json`，下载并校验 APK 后调用发布脚本 |
 | `.github/workflows/sync-release.yml` | GitHub Actions：收到发布请求后自动把 APK 拉进仓库、提交、开启 Pages |
@@ -59,6 +61,8 @@
 > 当前已发布的 **v1.0.0 没有内置检查逻辑**；从 **v1.1.0** 起才带「启动自动检查 + 设置里手动检查」。所以第一次需要手动装一次 v1.1.0，之后旧版本（1.0.0 及以上任何旧版）都会收到更新提示。
 
 ## 发布新版本
+
+> 每次运行 `publish_release.mjs` 发布成功后，会自动在 [Releases](https://github.com/wangyi81/xingmu-tv-store-updates/releases) 页创建 `v<版本号>` 的 Release 并把 APK 作为资产上传，别人也可以直接从 Releases 下载；客户端自更新仍读取 `latest.json`，不依赖 Releases。Release 同步失败只提示、不影响发布与更新。手动补建历史 Release 可运行 `node tools/backfill_releases.mjs`。
 
 在装有本仓库和 `xingmu-tv-store` 工程源码的机器上（Node 18+，有 `git`、`aapt2`）：
 
