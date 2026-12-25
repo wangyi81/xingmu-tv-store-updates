@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "appId": "com.xingmu.tvstore",
+  "appName": "星幕应用商店",
+  "updatedAt": "2026-12-25T18:49:31+08:00",
+  "versions": [
+    {
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "publishedAt": "2026-12-25T18:49:31+08:00",
+      "size": 1412414,
+      "sha256": "d92e47f9345a353b1cc5438863c0511cee2989eb372e8690a66d5117f32b83fd",
+      "apkPath": "apk/xingmu-tv-store-1.0.0.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "首个版本：收录 29 款 TV 端 / TV 适配应用，支持遥控器操作、下载与安装管理"
+      ]
+    }
+  ]
+}
