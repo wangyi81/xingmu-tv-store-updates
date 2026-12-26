@@ -2,8 +2,23 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2026-12-26T16:20:54+08:00",
+  "updatedAt": "2026-12-26T16:34:41+08:00",
   "versions": [
+    {
+      "versionCode": 11,
+      "versionName": "1.2.4",
+      "publishedAt": "2026-12-26T16:34:41+08:00",
+      "size": 1720400,
+      "sha256": "c77f86256e0c8e5bede18e7084a4e3c657bac6569d5922ae5516b3c774d8a82e",
+      "apkPath": "apk/xingmu-tv-store-1.2.4.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "补齐大众常用第三方：新增 myDV、BBLL、野草助手、小草助手TV、小白文件管理器 TV 版",
+        "应用目录扩至 40 款第三方应用，影视新增 myDV / BBLL，应用市场新增野草 / 小草助手",
+        "自动追新新增野草助手官方直链检测，安装包可见性包名同步至 40 个"
+      ]
+    },
     {
       "versionCode": 10,
       "versionName": "1.2.3",
