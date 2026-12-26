@@ -222,6 +222,20 @@ async function checkGithubRaw(app, repo) {
   };
 }
 
+/* ---------- 野草助手官方直链（302 到带版本号文件名） ---------- */
+async function checkYecao(app) {
+  const r = await fetch(app.variants[0].url, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(TIMEOUT) });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const finalUrl = r.url || '';
+  const cl = Number(r.headers.get('content-length')) || 0;
+  try { r.body?.cancel?.(); } catch {}
+  const m = /_(\d+(?:\.\d+)+)_/.exec(finalUrl);
+  if (!m) throw new Error('重定向地址里没有版本号：' + finalUrl);
+  const ver = m[1];
+  const changed = verCmp(ver, app.version) > 0;
+  return { changed, version: changed ? ver : app.version, variants: app.variants.map(v => ({ ...v, size: cl || v.size })) };
+}
+
 /* ---------- 当贝市场页面 ---------- */
 async function checkDangbei(app, pageUrl) {
   const html = await fetchText(pageUrl);
@@ -335,6 +349,7 @@ async function main() {
       let r = null, mode = '';
       if (ghRepo && /\/releases\//.test(app.variants[0].url)) { mode = 'github-releases'; r = await checkGithubReleases(app, ghRepo); }
       else if (ghRepo && /\/raw\//.test(app.variants[0].url)) { mode = 'github-raw'; r = await checkGithubRaw(app, ghRepo); }
+      else if (/^https:\/\/api\.yecao\.me\//.test(app.variants[0].url)) { mode = 'yecao'; r = await checkYecao(app); }
       else if (/^https:\/\/www\.dangbei\.com\/app\/tv\//.test(src)) { mode = 'dangbei'; r = await checkDangbei(app, src); }
       else if (/mirrors\.aliyun\.com/.test(app.variants[0].url)) { mode = 'aliyun'; r = await checkAliyun(app); }
       else { console.log(`· ${app.id}: 跳过（${/dl\.hdslb\.com/.test(app.variants[0].url) ? '官方 latest 通道，始终最新' : '无自动检测规则'}）`); app.history = mergeHistory(app, app.history && app.history.filter(h => h.source === 'github')); continue; }

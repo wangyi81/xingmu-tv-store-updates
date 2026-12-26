@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26T08:13:10+08:00",
+ "generatedAt": "2026-12-26T08:32:51+08:00",
  "app": "com.xingmu.tvstore",
  "featured": "fongmi_tv",
  "picks": [
@@ -4034,6 +4034,457 @@
        "label": "",
        "url": "https://github.com/ktv668899/maidong-ktv/releases/download/v1.5.10/maidong-ktv-release.apk",
        "size": 22710107
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mydv",
+   "name": "myDV",
+   "en": "myDV",
+   "pinyin": "mydv douyin douyinTV dashi",
+   "badge": "第三方 · 抖音 TV",
+   "accent": "#FE2C55",
+   "cats": [
+    "video"
+   ],
+   "version": "2.5.65",
+   "vc": 65,
+   "minSdk": 23,
+   "short": "专为电视遥控器打造的大屏抖音 · 刷视频、看直播、搜索",
+   "desc": "超人气第三方抖音电视客户端，由 AI 辅助开发并持续迭代，界面与按键为电视遥控器专门设计：上下键切视频、左右键调进度、长按确认进入作者主页，支持关注直播与搜索。",
+   "points": [
+    "大屏刷抖音，无需手机投屏",
+    "遥控器深度适配：上下切视频、左右调进度、长按进主页",
+    "支持关注列表直播与关键词搜索，安装包仅约 13MB"
+   ],
+   "note": "非抖音官方客户端；登录、内容与接口以抖音平台为准，接口变化可能影响可用性，请遵守平台规则。",
+   "source": "GitHub · mytv-android/myDV",
+   "sourceUrl": "https://github.com/mytv-android/myDV",
+   "gh": true,
+   "repo": "mytv-android/myDV",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.65/myDV-2.5.65.apk",
+     "size": 13384125
+    }
+   ],
+   "order": 36,
+   "sizeMin": 13384125,
+   "pkg": "com.github.mytv.dv",
+   "history": [
+    {
+     "version": "2.5.65",
+     "vc": 65,
+     "date": "2026-12-26",
+     "source": "github",
+     "tag": "V2.5.65",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.65/myDV-2.5.65.apk",
+       "size": 13384125
+      }
+     ]
+    },
+    {
+     "version": "2.5.64",
+     "vc": 65,
+     "date": "2026-12-23",
+     "source": "github",
+     "tag": "V2.5.64",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.64/myDV-2.5.64.apk",
+       "size": 13351323
+      }
+     ]
+    },
+    {
+     "version": "2.5.63",
+     "vc": 65,
+     "date": "2026-12-21",
+     "source": "github",
+     "tag": "V2.5.63",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.63/myDV-2.5.63.apk",
+       "size": 13252952
+      }
+     ]
+    },
+    {
+     "version": "2.5.62",
+     "vc": 65,
+     "date": "2026-12-19",
+     "source": "github",
+     "tag": "V2.5.62",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.62/myDV-2.5.62.apk",
+       "size": 13203791
+      }
+     ]
+    },
+    {
+     "version": "2.5.61",
+     "vc": 65,
+     "date": "2026-12-19",
+     "source": "github",
+     "tag": "V2.5.61",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.61/myDV-2.5.61.apk",
+       "size": 13203790
+      }
+     ]
+    },
+    {
+     "version": "2.5.60",
+     "vc": 65,
+     "date": "2026-12-17",
+     "source": "github",
+     "tag": "V2.5.60",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.60/myDV-2.5.60.apk",
+       "size": 13187397
+      }
+     ]
+    },
+    {
+     "version": "2.5.59",
+     "vc": 65,
+     "date": "2026-12-13",
+     "source": "github",
+     "tag": "V2.5.59",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.59/myDV-2.5.59.apk",
+       "size": 13120671
+      }
+     ]
+    },
+    {
+     "version": "2.5.58",
+     "vc": 65,
+     "date": "2026-12-11",
+     "source": "github",
+     "tag": "V2.5.58",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.58/myDV-2.5.58.apk",
+       "size": 13120691
+      }
+     ]
+    },
+    {
+     "version": "2.5.57",
+     "vc": 65,
+     "date": "2026-12-09",
+     "source": "github",
+     "tag": "V2.5.57",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.57/myDV-2.5.57.apk",
+       "size": 13087904
+      }
+     ]
+    },
+    {
+     "version": "2.5.56",
+     "vc": 65,
+     "date": "2026-12-07",
+     "source": "github",
+     "tag": "V2.5.56",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.56/myDV-2.5.56.apk",
+       "size": 13041740
+      }
+     ]
+    },
+    {
+     "version": "2.5.65",
+     "vc": 65,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.65/myDV-2.5.65.apk",
+       "size": 13384125
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bbll",
+   "name": "BBLL",
+   "en": "BBLL",
+   "pinyin": "bbll bilibili bzhan B站",
+   "badge": "第三方 · B站 TV",
+   "accent": "#FB7299",
+   "cats": [
+    "video"
+   ],
+   "version": "1.5.2",
+   "vc": 126,
+   "minSdk": 21,
+   "short": "超人气第三方哔哩哔哩 TV 客户端 · 支持弹幕与扫码登录",
+   "desc": "GitHub 上星标最高的第三方哔哩哔哩电视客户端之一，专为 TV 遥控器设计，支持首页推荐、热门、动态、番剧、搜索、弹幕、多集播放与扫码登录。",
+   "points": [
+    "为 Android TV / 电视盒子打造的第三方 B 站客户端",
+    "支持弹幕、清晰度切换、多集连播与扫码登录",
+    "开源免费、无广告，安装包约 6.6MB"
+   ],
+   "note": "非哔哩哔哩官方应用；接口或登录策略变化可能影响可用性，请遵守平台规则，勿用于批量抓取或二次分发。",
+   "source": "GitHub · xiaye13579/BBLL",
+   "sourceUrl": "https://github.com/xiaye13579/BBLL",
+   "gh": true,
+   "repo": "xiaye13579/BBLL",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/xiaye13579/BBLL/releases/download/v1.5.2/BBLL1.5.2.apk",
+     "size": 6957071
+    }
+   ],
+   "order": 37,
+   "sizeMin": 6957071,
+   "pkg": "com.xx.blbl",
+   "history": [
+    {
+     "version": "1.5.2",
+     "vc": 126,
+     "date": "2025-02-28",
+     "source": "github",
+     "tag": "v1.5.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/xiaye13579/BBLL/releases/download/v1.5.2/BBLL1.5.2.apk",
+       "size": 6957071
+      }
+     ]
+    },
+    {
+     "version": "1.5.1",
+     "vc": 126,
+     "date": "2025-01-12",
+     "source": "github",
+     "tag": "v1.5.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/xiaye13579/BBLL/releases/download/v1.5.1/BBLL1.5.1.apk",
+       "size": 6958827
+      }
+     ]
+    },
+    {
+     "version": "1.5.0",
+     "vc": 126,
+     "date": "2024-07-19",
+     "source": "github",
+     "tag": "v1.5.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/xiaye13579/BBLL/releases/download/v1.5.0/BBLL1.5.0.apk",
+       "size": 7076468
+      }
+     ]
+    },
+    {
+     "version": "1.5.2",
+     "vc": 126,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/xiaye13579/BBLL/releases/download/v1.5.2/BBLL1.5.2.apk",
+       "size": 6957071
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yecao_tv",
+   "name": "野草助手",
+   "en": "Yecao Helper TV",
+   "pinyin": "yecao zhushou tv anzhuang",
+   "badge": "第三方 · 安装助手",
+   "accent": "#34C759",
+   "cats": [
+    "market",
+    "tools"
+   ],
+   "version": "2.0.18",
+   "vc": 31,
+   "minSdk": 17,
+   "short": "老牌电视应用安装助手 · 口令安装、U 盘安装与应用管理",
+   "desc": "电视端非常流行的应用安装与分享工具：输入 4 位口令即可自动下载并安装对应应用，也支持 U 盘安装、远程推送与已装应用管理，适合给电视快速装应用。",
+   "points": [
+    "输入口令一键装应用，长辈也能操作",
+    "支持 U 盘安装、应用管理与更新检测",
+    "体积约 15MB，兼容 Android 4.2 以上老电视"
+   ],
+   "note": "第三方应用分发工具，口令与分发的应用由用户或平台提供；请遵守当地法规，仅安装合法合规应用。",
+   "source": "野草助手官网",
+   "sourceUrl": "https://www.yecao.me/download",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://api.yecao.me/apk/tv/download",
+     "size": 15932049
+    }
+   ],
+   "order": 38,
+   "sizeMin": 15932049,
+   "pkg": "fun.yecao.helper",
+   "history": [
+    {
+     "version": "2.0.18",
+     "vc": 31,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://api.yecao.me/apk/tv/download",
+       "size": 15932049
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xiaocao_tv",
+   "name": "小草助手TV",
+   "en": "Xiaocao Helper TV",
+   "pinyin": "xiaocao zhushou tv anzhuang",
+   "badge": "第三方 · 安装助手",
+   "accent": "#4CAF50",
+   "cats": [
+    "market",
+    "tools"
+   ],
+   "version": "2026.11.11.1",
+   "vc": 125,
+   "minSdk": 16,
+   "short": "野草助手同款玩法的新晋电视装机助手 · 口令安装、手机推电视",
+   "desc": "近年流行的电视应用安装工具，支持 4 位口令安装、手机推送安装包到电视、U 盘安装、应用管理与备份，界面简洁无弹窗，适合智能电视与电视盒子。",
+   "points": [
+    "口令安装 + 手机推电视，两种方式都支持",
+    "支持应用管理、U 盘安装与批量更新",
+    "安装包约 7.1MB，兼容 Android 4.1 以上设备"
+   ],
+   "note": "第三方应用分发工具，应用与口令由平台/用户分享；请遵守当地法规，仅安装合法合规应用。",
+   "source": "小草助手官网 · 星幕镜像",
+   "sourceUrl": "https://xiaocaotv.cn/",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xiaocao_tv/apk/xiaocao-tv-2026.11.11.1.apk",
+     "size": 7475847
+    }
+   ],
+   "order": 39,
+   "sizeMin": 7475847,
+   "pkg": "app.yecao",
+   "history": [
+    {
+     "version": "2026.11.11.1",
+     "vc": 125,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xiaocao_tv/apk/xiaocao-tv-2026.11.11.1.apk",
+       "size": 7475847
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xiaobai_file",
+   "name": "小白文件管理器 TV 版",
+   "en": "Xiaobai File Manager",
+   "pinyin": "xiaobai wenjian guanliqi files",
+   "badge": "第三方 · 文件管理",
+   "accent": "#4A90E2",
+   "cats": [
+    "tools"
+   ],
+   "version": "2.8.0",
+   "vc": 45,
+   "minSdk": 14,
+   "short": "为电视而生的文件管理器 · 分类、清理、局域网与远程管理",
+   "desc": "老牌电视文件管理器，专为遥控器与大屏优化：自动把视频、音乐、图片、安装包分类，支持 U 盘/局域网文件浏览、垃圾清理、应用安装与电脑远程管理。",
+   "points": [
+    "遥控器友好，视频/安装包/图片自动分类",
+    "支持 U 盘、局域网（SMB）与电脑网页远程管理",
+    "内置清理与应用安装，安装包约 5.8MB"
+   ],
+   "note": "局域网访问与远程管理需要电视和手机/电脑处于同一网络。",
+   "source": "当快软件园 · 官方原版",
+   "sourceUrl": "https://www.downkuai.com/android/147993.html",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xiaobai_file/apk/xiaobai-file-2.8.0.apk",
+     "size": 6031768
+    }
+   ],
+   "order": 40,
+   "sizeMin": 6031768,
+   "pkg": "com.xiaobaifile.tv",
+   "history": [
+    {
+     "version": "2.8.0",
+     "vc": 45,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xiaobai_file/apk/xiaobai-file-2.8.0.apk",
+       "size": 6031768
       }
      ]
     }
