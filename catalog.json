@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-25T12:44:38+08:00",
+ "generatedAt": "2026-12-26T08:13:10+08:00",
  "app": "com.xingmu.tvstore",
- "featured": "bilibili_tv",
+ "featured": "fongmi_tv",
  "picks": [
   "projectivy",
   "fongmi_tv",
@@ -15,12 +15,12 @@
   {
    "id": "video",
    "name": "影视",
-   "desc": "官方影视平台与开源观影客户端，按需选择"
+   "desc": "第三方与开源观影客户端，按需选择"
   },
   {
    "id": "live",
    "name": "直播",
-   "desc": "央视、卫视与 IPTV 工具，直播源请合规使用"
+   "desc": "第三方 IPTV 播放器与直播工具，直播源请合规使用"
   },
   {
    "id": "player",
@@ -45,7 +45,7 @@
   {
    "id": "game",
    "name": "游戏",
-   "desc": "云游戏与游戏平台，免装即玩"
+   "desc": "游戏串流与娱乐工具，客厅大屏畅玩"
   },
   {
    "id": "tools",
@@ -64,358 +64,6 @@
   }
  ],
  "apps": [
-  {
-   "id": "bilibili_tv",
-   "name": "云视听小电视",
-   "en": "Bilibili TV",
-   "pinyin": "ystxds bilibili bzhan",
-   "badge": "官方原版",
-   "accent": "#FB7299",
-   "cats": [
-    "video"
-   ],
-   "version": "1.9.0.2",
-   "vc": 109002,
-   "minSdk": 17,
-   "short": "哔哩哔哩官方电视端 · 番剧、国创、影视与弹幕",
-   "desc": "哔哩哔哩官方 TV 客户端，把番剧、国创、影视、直播和 UP 主视频搬上大屏，支持弹幕、倍速与清晰度切换。",
-   "points": [
-    "B 站官方 TV 端，支持弹幕与大会员内容",
-    "番剧、国创、影视、直播分区完整",
-    "针对电视遥控器适配焦点与播放控制"
-   ],
-   "note": "部分番剧和影视内容需要大会员，以应用内实际权益为准。",
-   "source": "哔哩哔哩官方",
-   "sourceUrl": "https://www.bilibili.com/blackboard/tv.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://dl.hdslb.com/mobile/latest/android_tv_yst/iBiliTV-master.apk",
-     "size": 30738815
-    }
-   ],
-   "order": 1,
-   "sizeMin": 30738815,
-   "pkg": "com.xiaodianshi.tv.yst",
-   "history": [
-    {
-     "version": "1.9.0.2",
-     "vc": 109002,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://dl.hdslb.com/mobile/latest/android_tv_yst/iBiliTV-master.apk",
-       "size": 30738815
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tencent_tv",
-   "name": "云视听极光",
-   "en": "Tencent Video TV",
-   "pinyin": "ystjg tencent txsp",
-   "badge": "官方原版",
-   "accent": "#2F7BFF",
-   "cats": [
-    "video"
-   ],
-   "version": "20.6.0.1011",
-   "vc": 1280006,
-   "minSdk": 16,
-   "short": "腾讯视频 TV 版 · 热播剧集、综艺、电影与动漫",
-   "desc": "腾讯视频官方电视端，聚合热播剧集、综艺、电影、动漫、少儿与体育内容，支持 4K/杜比视界（视片源与设备）。",
-   "points": [
-    "腾讯视频官方 TV 端，内容更新及时",
-    "支持 4K、杜比音效等高品质规格",
-    "搜索、收藏、观看记录与手机端可联动"
-   ],
-   "note": "多数热播内容需要超级影视 SVIP；以应用内实际权益为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2015/0520/2324.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20261215/txsp16158_20.6.0.1011_dangbei.apk",
-     "size": 30918831
-    }
-   ],
-   "order": 2,
-   "sizeMin": 30918831,
-   "pkg": "com.ktcp.video",
-   "history": [
-    {
-     "version": "20.6.0.1011",
-     "vc": 1280006,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20261215/txsp16158_20.6.0.1011_dangbei.apk",
-       "size": 30918831
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "iqiyi_tv",
-   "name": "银河奇异果",
-   "en": "iQIYI TV",
-   "pinyin": "yhqyg iqiyi aqy",
-   "badge": "官方原版",
-   "accent": "#18C46B",
-   "cats": [
-    "video"
-   ],
-   "version": "17.0.0.224560",
-   "vc": 224560,
-   "minSdk": 16,
-   "short": "爱奇艺官方 TV 版 · 剧集、电影、综艺与儿童内容",
-   "desc": "爱奇艺官方电视端，覆盖热门剧集、电影、综艺、动漫、儿童与纪录片，支持 4K 与帧绮映画（视设备与片源）。",
-   "points": [
-    "爱奇艺官方 TV 端，独播剧综同步",
-    "支持 HDR、4K、帧绮映画等高画质",
-    "儿童模式与长辈模式较完善"
-   ],
-   "note": "会员内容需要银河奇异果 TV 会员；以应用内实际权益为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://app.iqiyi.com/tv/player/",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20261209/aqy11642_17.0.0.224560_dangbei.apk",
-     "size": 37400886
-    }
-   ],
-   "order": 3,
-   "sizeMin": 37400886,
-   "pkg": "com.gitvdemo.video",
-   "history": [
-    {
-     "version": "17.0.0.224560",
-     "vc": 224560,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20261209/aqy11642_17.0.0.224560_dangbei.apk",
-       "size": 37400886
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "youku_tv",
-   "name": "CIBN 酷喵",
-   "en": "Youku TV",
-   "pinyin": "cibn km youku yk",
-   "badge": "官方原版",
-   "accent": "#2D8CFF",
-   "cats": [
-    "video"
-   ],
-   "version": "14.0.1.3",
-   "vc": 2131400103,
-   "minSdk": 17,
-   "short": "优酷官方电视端 · 剧集、综艺、电影与少儿",
-   "desc": "优酷官方电视端，依托 CIBN 互联网电视牌照，聚合剧集、综艺、电影、动漫、少儿与人文内容。",
-   "points": [
-    "优酷官方 TV 端，独播综艺与剧集同步",
-    "支持 4K、帧享影音等内容规格",
-    "电视端搜索与扫码登录便捷"
-   ],
-   "note": "部分内容需要酷喵 TV 会员；以应用内实际权益为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://pd.youku.com/CIBN",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20260920/yk10013600_14.0.1.3_dangbei.apk",
-     "size": 24290422
-    }
-   ],
-   "order": 4,
-   "sizeMin": 24290422,
-   "pkg": "com.cibn.tv",
-   "history": [
-    {
-     "version": "14.0.1.3",
-     "vc": 2131400103,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20260920/yk10013600_14.0.1.3_dangbei.apk",
-       "size": 24290422
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mgtv_tv",
-   "name": "芒果 TV",
-   "en": "Mango TV",
-   "pinyin": "mgtv mangguo",
-   "badge": "官方原版",
-   "accent": "#FF7A1A",
-   "cats": [
-    "video"
-   ],
-   "version": "7.1.701",
-   "vc": 26080318,
-   "minSdk": 14,
-   "short": "芒果 TV 官方 TV 版 · 综艺、剧集与少儿",
-   "desc": "湖南广电旗下芒果 TV 官方电视版，综艺、剧集、电影、少儿动画与纪录片资源突出，客厅大屏体验流畅。",
-   "points": [
-    "芒果 TV 官方 TV 端，热门综艺同步",
-    "支持 4K 画质与少儿模式",
-    "界面清爽，适合家庭客厅观看"
-   ],
-   "note": "会员节目需要芒果 TV 会员；以应用内实际权益为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2015/0203/1613.html",
-   "variants": [
-    {
-     "abi": "universal",
-     "url": "https://app.qingyingyong.net/down/20260813/mgtvDBEI_7.1.701_dangbei.apk",
-     "size": 38411728
-    }
-   ],
-   "order": 5,
-   "sizeMin": 38411728,
-   "pkg": "com.starcor.mango",
-   "history": [
-    {
-     "version": "7.1.701",
-     "vc": 26080318,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20260813/mgtvDBEI_7.1.701_dangbei.apk",
-       "size": 38411728
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "kuaishou_tv",
-   "name": "云视听快 TV",
-   "en": "Kuaishou TV",
-   "pinyin": "ystktv kuaishou ks",
-   "badge": "官方原版",
-   "accent": "#FF5A1F",
-   "cats": [
-    "video",
-    "live"
-   ],
-   "version": "14.3.40.2510",
-   "vc": 2510,
-   "minSdk": 18,
-   "short": "快手官方 TV 版 · 短视频、直播与影视",
-   "desc": "快手官方电视端，聚合短视频、直播、影视剧、知识与生活内容，遥控器上下滑动即可大屏刷视频。",
-   "points": [
-    "快手官方 TV 端，内容与手机端同步",
-    "支持短视频连播、直播与关注流",
-    "遥控器上下键切换，操作简单"
-   ],
-   "note": "部分影视内容需会员；短视频与直播功能以应用内为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2020/0623/7516.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20260529/KS_14.3.40.2510_dangbei.apk",
-     "size": 21576684
-    }
-   ],
-   "order": 6,
-   "sizeMin": 21576684,
-   "pkg": "com.kwai.tv.yst",
-   "history": [
-    {
-     "version": "14.3.40.2510",
-     "vc": 2510,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20260529/KS_14.3.40.2510_dangbei.apk",
-       "size": 21576684
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cctv_tv",
-   "name": "央视频 TV",
-   "en": "CCTV Video TV",
-   "pinyin": "ysp yangshipin cctv",
-   "badge": "官方原版",
-   "accent": "#E63946",
-   "cats": [
-    "video",
-    "live"
-   ],
-   "version": "7.4.7",
-   "vc": 7470,
-   "minSdk": 17,
-   "short": "央视官方 TV 端 · 直播、新闻、纪录片与晚会",
-   "desc": "中央广播电视总台旗下电视端，汇集央视与卫视直播、新闻、纪录片、体育、综艺和晚会内容。",
-   "points": [
-    "央视官方内容，重大直播与晚会同步",
-    "央视频道、卫视与垂直内容齐全",
-    "支持回看与专题策划（以应用内为准）"
-   ],
-   "note": "部分频道或版权节目受地域/授权限制，以实际可播放为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.chinaott.com/cpzx/xstphone.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20260903/cctvxst_7.4.7.dangbei.apk",
-     "size": 34709919
-    }
-   ],
-   "order": 7,
-   "sizeMin": 34709919,
-   "pkg": "com.newtv.cboxtv",
-   "history": [
-    {
-     "version": "7.4.7",
-     "vc": 7470,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20260903/cctvxst_7.4.7.dangbei.apk",
-       "size": 34709919
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "fongmi_tv",
    "name": "FongMi 影视 TV",
@@ -441,6 +89,7 @@
    "source": "GitHub · FongMi/Release",
    "sourceUrl": "https://github.com/FongMi/TV",
    "gh": true,
+   "repo": "FongMi/Release",
    "variants": [
     {
      "abi": "arm64-v8a",
@@ -455,7 +104,7 @@
      "label": "ARMv7"
     }
    ],
-   "order": 8,
+   "order": 1,
    "sizeMin": 49234286,
    "pkg": "com.fongmi.android.tv",
    "history": [
@@ -525,7 +174,7 @@
     {
      "version": "5.9.9",
      "vc": 599,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -542,8 +191,7 @@
       }
      ]
     }
-   ],
-   "repo": "FongMi/Release"
+   ]
   },
   {
    "id": "bv_cn",
@@ -576,14 +224,14 @@
      "size": 12519980
     }
    ],
-   "order": 9,
+   "order": 2,
    "sizeMin": 12519980,
    "pkg": "dev.frost819.bv",
    "history": [
     {
      "version": "0.3.15",
      "vc": 892,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -628,7 +276,7 @@
      "size": 33313736
     }
    ],
-   "order": 10,
+   "order": 3,
    "sizeMin": 33313736,
    "pkg": "com.github.tvbox.osc.jun",
    "history": [
@@ -785,7 +433,7 @@
     {
      "version": "20261111",
      "vc": 1,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -836,7 +484,7 @@
      "label": "ARMv7"
     }
    ],
-   "order": 11,
+   "order": 4,
    "sizeMin": 19410190,
    "pkg": "com.github.mytv.android",
    "history": [
@@ -864,7 +512,7 @@
     {
      "version": "3.0.0.252",
      "vc": 252,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -926,14 +574,14 @@
      ]
     }
    ],
-   "order": 12,
+   "order": 5,
    "sizeMin": 67832726,
    "pkg": "org.xbmc.kodi",
    "history": [
     {
      "version": "21.3 Omega",
      "vc": 2103000,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -989,14 +637,14 @@
      "label": "ARMv7"
     }
    ],
-   "order": 13,
-   "sizeMin": 49645764,
+   "order": 6,
+   "sizeMin": 48048332,
    "pkg": "org.videolan.vlc",
    "history": [
     {
      "version": "3.7.2",
      "vc": 13070106,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -1012,29 +660,8 @@
        "size": 48048332
       }
      ]
-    },
-    {
-     "version": "3.7.1",
-     "vc": 13070106,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "arm64-v8a",
-       "label": "ARM64",
-       "url": "https://mirrors.aliyun.com/videolan/vlc-android/3.7.1/VLC-Android-3.7.1-arm64-v8a.apk",
-       "size": 47990842
-      },
-      {
-       "abi": "armeabi-v7a",
-       "label": "ARMv7",
-       "url": "https://mirrors.aliyun.com/videolan/vlc-android/3.7.1/VLC-Android-3.7.1-armeabi-v7a.apk",
-       "size": 47073346
-      }
-     ]
     }
-   ],
-   "updatedAt": "2026-12-25"
+   ]
   },
   {
    "id": "nova",
@@ -1074,7 +701,7 @@
      "label": "ARMv7"
     }
    ],
-   "order": 14,
+   "order": 7,
    "sizeMin": 30686461,
    "pkg": "org.courville.nova",
    "history": [
@@ -1291,7 +918,7 @@
     {
      "version": "6.6.16",
      "vc": 2678156,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -1341,7 +968,7 @@
      "size": 29957351
     }
    ],
-   "order": 15,
+   "order": 8,
    "sizeMin": 29957351,
    "pkg": "org.jellyfin.androidtv",
    "history": [
@@ -1453,7 +1080,7 @@
     {
      "version": "0.20.3",
      "vc": 200399,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -1498,7 +1125,7 @@
      "label": "ARM64"
     }
    ],
-   "order": 16,
+   "order": 9,
    "sizeMin": 46709701,
    "pkg": "com.github.damontecres.wholphin",
    "history": [
@@ -1565,7 +1192,7 @@
     {
      "version": "1.1.2",
      "vc": 63,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -1608,14 +1235,14 @@
      "size": 45849536
     }
    ],
-   "order": 17,
+   "order": 10,
    "sizeMin": 45849536,
    "pkg": "com.dangbei.lerad.videoposter",
    "history": [
     {
      "version": "1.5.5",
      "vc": 1550,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -1659,7 +1286,7 @@
      "size": 4123317
     }
    ],
-   "order": 18,
+   "order": 11,
    "sizeMin": 4123317,
    "pkg": "com.phlox.tvwebbrowser",
    "history": [
@@ -1816,7 +1443,7 @@
     {
      "version": "3.2.0",
      "vc": 88,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -1860,7 +1487,7 @@
      "size": 11488308
     }
    ],
-   "order": 19,
+   "order": 12,
    "sizeMin": 11488308,
    "pkg": "com.spocky.projengmenu",
    "history": [
@@ -2002,7 +1629,7 @@
     {
      "version": "4.74",
      "vc": 101,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -2046,7 +1673,7 @@
      "size": 3277982
     }
    ],
-   "order": 20,
+   "order": 13,
    "sizeMin": 3277982,
    "pkg": "app.orchard.tv",
    "history": [
@@ -2203,7 +1830,7 @@
     {
      "version": "2.36",
      "vc": 199,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -2247,7 +1874,7 @@
      "size": 14439946
     }
    ],
-   "order": 21,
+   "order": 14,
    "sizeMin": 14439946,
    "pkg": "com.amazon.tv.leanbacklauncher",
    "history": [
@@ -2404,7 +2031,7 @@
     {
      "version": "1.63",
      "vc": 63,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -2447,14 +2074,14 @@
      "size": 63568055
     }
    ],
-   "order": 22,
+   "order": 15,
    "sizeMin": 63568055,
    "pkg": "com.dangbei.tvlauncher",
    "history": [
     {
      "version": "5.1.0",
      "vc": 210,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -2497,14 +2124,14 @@
      "size": 52505292
     }
    ],
-   "order": 23,
+   "order": 16,
    "sizeMin": 52505292,
    "pkg": "com.dangbei.screencast",
    "history": [
     {
      "version": "3.0.6",
      "vc": 306,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -2547,14 +2174,14 @@
      "size": 57036865
     }
    ],
-   "order": 24,
+   "order": 17,
    "sizeMin": 57036865,
    "pkg": "com.hpplay.happyplay.aw",
    "history": [
     {
      "version": "8.20.76",
      "vc": 808082076,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -2597,14 +2224,14 @@
      "size": 3737421
     }
    ],
-   "order": 25,
+   "order": 18,
    "sizeMin": 3737421,
    "pkg": "com.tv.filemanager",
    "history": [
     {
      "version": "2.0.0",
      "vc": 40,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -2612,106 +2239,6 @@
        "label": "",
        "url": "https://app.qingyingyong.net/down/20230420/wjglq_2.0.0_dangbei.apk",
        "size": 3737421
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "qq_music_tv",
-   "name": "QQ 音乐 TV",
-   "en": "QQ Music TV",
-   "pinyin": "qq yinyue music",
-   "badge": "官方",
-   "accent": "#FFD12F",
-   "cats": [
-    "music"
-   ],
-   "version": "9.2.0.6",
-   "vc": 9020006,
-   "minSdk": 21,
-   "short": "QQ 音乐电视版 · 正版曲库、MV 与 K 歌",
-   "desc": "腾讯 QQ 音乐电视版，正版曲库、MV、歌词与 K 歌内容，支持扫码登录与手机点歌，适合客厅听歌。",
-   "points": [
-    "正版曲库与高品质音质（视会员）",
-    "电视扫码登录，同步收藏歌单",
-    "支持 MV、歌词与练歌模式"
-   ],
-   "note": "部分歌曲、VIP 曲库与高音质需要 QQ 音乐会员，以应用内为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2014/0321/395.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20260710/qqyy_9.2.0.6_dangbei.apk",
-     "size": 76421577
-    }
-   ],
-   "order": 26,
-   "sizeMin": 76421577,
-   "pkg": "com.tencent.qqmusictv",
-   "history": [
-    {
-     "version": "9.2.0.6",
-     "vc": 9020006,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20260710/qqyy_9.2.0.6_dangbei.apk",
-       "size": 76421577
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "netease_music_tv",
-   "name": "网易云音乐 TV",
-   "en": "NetEase Cloud Music TV",
-   "pinyin": "wangyiyunyinyue netease music",
-   "badge": "官方",
-   "accent": "#E60026",
-   "cats": [
-    "music"
-   ],
-   "version": "1.2.10",
-   "vc": 1002010,
-   "minSdk": 17,
-   "short": "网易云音乐电视版 · 同步歌单、歌词与 MV",
-   "desc": "网易云音乐电视版，同步歌单、每日推荐、MV 与歌词，大屏听歌更沉浸，适合客厅背景音乐。",
-   "points": [
-    "扫码登录同步账号与歌单",
-    "支持每日推荐、歌词与 MV",
-    "遥控器简洁模式，适合客厅背景音乐"
-   ],
-   "note": "部分曲目需黑胶 VIP；TV 版功能相对手机版精简，以应用内为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2022/1209/8338.html",
-   "variants": [
-    {
-     "abi": "universal",
-     "url": "https://app.qingyingyong.net/down/20260921/wyyyyy_1.2.10_dangbei.apk",
-     "size": 49341992
-    }
-   ],
-   "order": 27,
-   "sizeMin": 49341992,
-   "pkg": "com.netease.cloudmusic.tv",
-   "history": [
-    {
-     "version": "1.2.10",
-     "vc": 1002010,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20260921/wyyyyy_1.2.10_dangbei.apk",
-       "size": 49341992
       }
      ]
     }
@@ -2747,14 +2274,14 @@
      "size": 58414007
     }
    ],
-   "order": 28,
+   "order": 19,
    "sizeMin": 58414007,
    "pkg": "com.dangbei.dbmusic",
    "history": [
     {
      "version": "2.0.2.1",
      "vc": 2021,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -2762,307 +2289,6 @@
        "label": "",
        "url": "https://app.qingyingyong.net/down/20260514/bestvdbyy_2.0.2.1_dangbei.apk",
        "size": 58414007
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "hongen",
-   "name": "洪恩识字",
-   "en": "Hongen Literacy",
-   "pinyin": "hongen shizi ertong jiaoyu",
-   "badge": "官方",
-   "accent": "#FF9E2C",
-   "cats": [
-    "kids"
-   ],
-   "version": "1.3.5",
-   "vc": 135,
-   "minSdk": 17,
-   "short": "儿童识字启蒙 TV 版 · 互动动画与游戏",
-   "desc": "面向 3-8 岁儿童的识字启蒙应用 TV 版，通过互动动画与游戏认识汉字，居家早教常用。",
-   "points": [
-    "儿童友好的大屏互动与语音引导",
-    "分龄识字、绘本与复习环节",
-    "电视端遥控器操作适配"
-   ],
-   "note": "部分课程需单独购买；建议家长陪同使用并控制观看时长。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2021/0219/7690.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20250826/hesz_1.3.5_dangbei.apk",
-     "size": 58883923
-    }
-   ],
-   "order": 29,
-   "sizeMin": 58883923,
-   "pkg": "com.hongen.app.word.ott",
-   "history": [
-    {
-     "version": "1.3.5",
-     "vc": 135,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20250826/hesz_1.3.5_dangbei.apk",
-       "size": 58883923
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "huashu_tv",
-   "name": "华数TV",
-   "en": "Wasu TV",
-   "pinyin": "huashu tv hs",
-   "badge": "官方原版",
-   "accent": "#E63B2E",
-   "cats": [
-    "video"
-   ],
-   "version": "8.0.0.12",
-   "vc": 80000012,
-   "minSdk": 19,
-   "short": "华数官方电视端 · 影视剧集、综艺与少儿",
-   "desc": "华数传媒旗下互联网电视视频客户端，提供电视剧、电影、综艺、动漫、少儿与纪录片内容，支持高清播放与遥控器操作。",
-   "points": [
-    "华数官方内容平台，影视综艺资源丰富",
-    "适配电视大屏与遥控器操作",
-    "支持搜索、收藏与观看记录"
-   ],
-   "note": "部分内容需要华数 TV 会员或单片付费，以应用内实际权益为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2014/0528/658.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20261221/hstv_8.0.0.12_dangbei.apk",
-     "size": 16425274
-    }
-   ],
-   "order": 30,
-   "sizeMin": 16425274,
-   "pkg": "cn.com.wasu.main",
-   "history": [
-    {
-     "version": "8.0.0.12",
-     "vc": 80000012,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20261221/hstv_8.0.0.12_dangbei.apk",
-       "size": 16425274
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "dianshimao",
-   "name": "电视猫视频",
-   "en": "MoreTV",
-   "pinyin": "dianshimao moretv dsm",
-   "badge": "官方",
-   "accent": "#FF6D2E",
-   "cats": [
-    "video"
-   ],
-   "version": "4.1.8",
-   "vc": 41850,
-   "minSdk": 14,
-   "short": "老牌电视视频聚合 · 电视剧、电影与综艺",
-   "desc": "老牌电视端视频应用电视猫，聚合电视剧、电影、综艺、动漫与少儿内容，提供分类浏览、搜索与收藏，适合家庭客厅观看。",
-   "points": [
-    "老牌电视视频应用，界面适合遥控器",
-    "聚合剧集、电影、综艺与少儿内容",
-    "支持搜索、收藏与播放历史"
-   ],
-   "note": "聚合内容以应用内实际可播放为准，部分内容需会员。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2013/0928/13.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20221018/dsm_4.1.8_dangbei.apk",
-     "size": 21957786
-    }
-   ],
-   "order": 31,
-   "sizeMin": 21957786,
-   "pkg": "com.moretv.android",
-   "history": [
-    {
-     "version": "4.1.8",
-     "vc": 41850,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20221018/dsm_4.1.8_dangbei.apk",
-       "size": 21957786
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "haqu_tv",
-   "name": "BesTV 哈趣影视",
-   "en": "BesTV Haqu",
-   "pinyin": "haqu yingshi bestv hq",
-   "badge": "官方原版",
-   "accent": "#FFC53D",
-   "cats": [
-    "video"
-   ],
-   "version": "3.16.2",
-   "vc": 3162,
-   "minSdk": 16,
-   "short": "百视通牌照 · 影视剧集与少儿动画",
-   "desc": "百视通（BesTV）旗下电视影视客户端，提供电视剧、电影、综艺、少儿动画与纪录片，内容正规、画质清晰。",
-   "points": [
-    "百视通牌照的正规影视内容",
-    "剧集、电影、少儿动画分类齐全",
-    "支持遥控器操作与搜索"
-   ],
-   "note": "部分内容需要 BesTV 会员，以应用内实际权益为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2019/0616/7098.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20260909/dbys_3.16.2_dangbei.apk",
-     "size": 36748275
-    }
-   ],
-   "order": 32,
-   "sizeMin": 36748275,
-   "pkg": "com.tv.kuaisou",
-   "history": [
-    {
-     "version": "3.16.2",
-     "vc": 3162,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20260909/dbys_3.16.2_dangbei.apk",
-       "size": 36748275
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mishijie",
-   "name": "咪视界",
-   "en": "Migu Video TV",
-   "pinyin": "mishijie migu shipin mgsp",
-   "badge": "官方原版",
-   "accent": "#E60039",
-   "cats": [
-    "video",
-    "live"
-   ],
-   "version": "2.0.5.0001",
-   "vc": 10205001,
-   "minSdk": 17,
-   "short": "咪咕视频 TV 版 · 体育赛事、影视与直播",
-   "desc": "咪咕视频电视端「咪视界」，体育赛事直播是最大特色，覆盖足球、篮球、奥运等大型赛事，同时提供影视剧集与综艺内容。",
-   "points": [
-    "咪咕体育赛事直播资源集中",
-    "影视剧集、综艺与少儿内容齐全",
-    "支持大屏高清播放与赛事回看"
-   ],
-   "note": "体育赛事与部分影视内容需咪咕视频会员；以应用内实际权益为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2022/1111/8307.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20261120/msj_2.0.5.0001.DB090214_dangbei.apk",
-     "size": 52574881
-    }
-   ],
-   "order": 33,
-   "sizeMin": 52574881,
-   "pkg": "cn.miguvideo.migutv",
-   "history": [
-    {
-     "version": "2.0.5.0001",
-     "vc": 10205001,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20261120/msj_2.0.5.0001.DB090214_dangbei.apk",
-       "size": 52574881
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "quanmin_kge",
-   "name": "全民K歌",
-   "en": "WeSing TV",
-   "pinyin": "quanmin kge ktv changge",
-   "badge": "官方原版",
-   "accent": "#31C27C",
-   "cats": [
-    "music"
-   ],
-   "version": "6.5.2.1",
-   "vc": 6521,
-   "minSdk": 18,
-   "short": "腾讯全民 K 歌 TV 版 · 电视 K 歌与练歌",
-   "desc": "腾讯全民 K 歌电视版，客厅 K 歌、练歌与 MV 播放，支持遥控器点歌、手机扫码点歌与评分互动，家庭聚会常用。",
-   "points": [
-    "腾讯官方 TV 版，正版曲库与 MV",
-    "支持遥控器/手机扫码点歌、切歌",
-    "带评分与练唱模式，适合家庭聚会"
-   ],
-   "note": "部分伴奏与原唱需 K 歌会员或单独购买，以应用内实际权益为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2017/0711/5692.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20261215/qmkg_6.5.2.1_dangbei.apk",
-     "size": 37835409
-    }
-   ],
-   "order": 34,
-   "sizeMin": 37835409,
-   "pkg": "com.tencent.karaoketv",
-   "history": [
-    {
-     "version": "6.5.2.1",
-     "vc": 6521,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20261215/qmkg_6.5.2.1_dangbei.apk",
-       "size": 37835409
       }
      ]
     }
@@ -3098,14 +2324,14 @@
      "size": 31918719
     }
    ],
-   "order": 35,
+   "order": 20,
    "sizeMin": 31918719,
    "pkg": "cn.jmake.karaoke.box.open",
    "history": [
     {
      "version": "3.2.0.0",
      "vc": 3042,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -3148,14 +2374,14 @@
      "size": 29913708
     }
    ],
-   "order": 36,
+   "order": 21,
    "sizeMin": 29913708,
    "pkg": "com.dangbei.zhushou",
    "history": [
     {
      "version": "3.9.9",
      "vc": 102,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -3198,14 +2424,14 @@
      "size": 6046781
     }
    ],
-   "order": 37,
+   "order": 22,
    "sizeMin": 6046781,
    "pkg": "com.dbappstore.lite",
    "history": [
     {
      "version": "4.3.1",
      "vc": 217,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -3248,14 +2474,14 @@
      "size": 8577333
     }
    ],
-   "order": 38,
+   "order": 23,
    "sizeMin": 8577333,
    "pkg": "com.trans.filehelper",
    "history": [
     {
      "version": "3.0.2",
      "vc": 60,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -3298,14 +2524,14 @@
      "size": 28916904
     }
    ],
-   "order": 39,
+   "order": 24,
    "sizeMin": 28916904,
    "pkg": "com.i4.tv.broadcast",
    "history": [
     {
      "version": "1.2.20",
      "vc": 80,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -3348,14 +2574,14 @@
      "size": 14504991
     }
    ],
-   "order": 40,
+   "order": 25,
    "sizeMin": 14504991,
    "pkg": "com.slanissue.tv.erge",
    "history": [
     {
      "version": "4.1.2",
      "vc": 90,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -3398,14 +2624,14 @@
      "size": 25578478
     }
    ],
-   "order": 41,
+   "order": 26,
    "sizeMin": 25578478,
    "pkg": "com.duoduo.child.story4tv",
    "history": [
     {
      "version": "1.4.6.0",
      "vc": 1460,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -3413,106 +2639,6 @@
        "label": "",
        "url": "https://app.qingyingyong.net/down/20260422/egdd_1.4.6.0_dangbei.apk",
        "size": 25578478
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "migu_cloud",
-   "name": "咪咕快游",
-   "en": "Migu Cloud Game",
-   "pinyin": "migu kuaiyou yunyouxi youxi",
-   "badge": "云游戏",
-   "accent": "#0091FF",
-   "cats": [
-    "game"
-   ],
-   "version": "6.9.6.0",
-   "vc": 6960,
-   "minSdk": 18,
-   "short": "咪咕云游戏 TV 版 · 无需下载即点即玩",
-   "desc": "咪咕云游戏电视端，以云游戏方式在电视上玩主机与热门游戏，无需本地高配硬件，联网即可游玩。",
-   "points": [
-    "云游戏即点即玩，不占本地存储",
-    "适合电视大屏的云游戏平台",
-    "支持遥控器/手柄操作（视游戏而定）"
-   ],
-   "note": "云游戏通常需要稳定宽带与手柄，部分游戏需付费或会员；以应用内为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2017/0617/5561.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20260727/mgky_6.9.6.0_dangbei.apk",
-     "size": 68701473
-    }
-   ],
-   "order": 42,
-   "sizeMin": 68701473,
-   "pkg": "com.cmgame.gamehalltv",
-   "history": [
-    {
-     "version": "6.9.6.0",
-     "vc": 6960,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20260727/mgky_6.9.6.0_dangbei.apk",
-       "size": 68701473
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "start_cloud",
-   "name": "腾讯 START 云游戏",
-   "en": "Tencent START",
-   "pinyin": "tengxun start yunyouxi youxi",
-   "badge": "云游戏",
-   "accent": "#00C2FF",
-   "cats": [
-    "game"
-   ],
-   "version": "0.10.600.21570",
-   "vc": 9062,
-   "minSdk": 17,
-   "short": "腾讯云游戏 TV 端 · 大作免下载直玩",
-   "desc": "腾讯 START 云游戏电视端，无需下载安装大体积游戏，联网即可在电视上畅玩部分主机与端游大作。",
-   "points": [
-    "腾讯官方云游戏平台，免下载即可游玩",
-    "支持电视大屏与手柄操作",
-    "对电视硬件要求低"
-   ],
-   "note": "需要稳定宽带与蓝牙手柄；游戏阵容与收费以应用内实际为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2021/0204/7680.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20251106/txyyx_0.10.600.21570_dangbei.apk",
-     "size": 44730428
-    }
-   ],
-   "order": 43,
-   "sizeMin": 44730428,
-   "pkg": "com.tencent.start.tv",
-   "history": [
-    {
-     "version": "0.10.600.21570",
-     "vc": 9062,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20251106/txyyx_0.10.600.21570_dangbei.apk",
-       "size": 44730428
       }
      ]
     }
@@ -3548,14 +2674,14 @@
      "size": 3788027
     }
    ],
-   "order": 44,
+   "order": 27,
    "sizeMin": 3788027,
    "pkg": "com.yingyongguanjia",
    "history": [
     {
      "version": "2.9.0",
      "vc": 70,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -3563,56 +2689,6 @@
        "label": "",
        "url": "https://app.qingyingyong.net/down/20230420/dsyygj_2.9.0_dangbei.apk",
        "size": 3788027
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "quark",
-   "name": "夸克网盘 TV 版",
-   "en": "Quark Pan TV",
-   "pinyin": "kuake wangpan yunpan",
-   "badge": "官方原版",
-   "accent": "#5B5BFF",
-   "cats": [
-    "tools"
-   ],
-   "version": "2.9.1722",
-   "vc": 1722,
-   "minSdk": 17,
-   "short": "夸克网盘电视端 · 大屏看网盘视频",
-   "desc": "夸克网盘的电视端，可登录账号浏览网盘内的视频、照片与文件，支持大屏播放网盘视频，家里的影视资源可直接在电视上看。",
-   "points": [
-    "电视端浏览夸克网盘文件",
-    "大屏播放网盘内的视频",
-    "支持扫码登录，操作方便"
-   ],
-   "note": "需要夸克网盘账号与会员权益（视清晰度与内容而定），以应用内为准。",
-   "source": "当贝市场 · 官方安装包",
-   "sourceUrl": "https://www.dangbei.com/app/tv/2023/0721/8453.html",
-   "variants": [
-    {
-     "abi": "armeabi-v7a",
-     "url": "https://app.qingyingyong.net/down/20261117/kkwp_2.9.1722_dangbei.apk",
-     "size": 9905649
-    }
-   ],
-   "order": 45,
-   "sizeMin": 9905649,
-   "pkg": "com.quark.yun.tv",
-   "history": [
-    {
-     "version": "2.9.1722",
-     "vc": 1722,
-     "date": "2026-12-25",
-     "source": "store",
-     "variants": [
-      {
-       "abi": "armeabi-v7a",
-       "label": "",
-       "url": "https://app.qingyingyong.net/down/20261117/kkwp_2.9.1722_dangbei.apk",
-       "size": 9905649
       }
      ]
     }
@@ -3657,7 +2733,7 @@
      "label": "ARMv7"
     }
    ],
-   "order": 46,
+   "order": 28,
    "sizeMin": 25681348,
    "pkg": "org.smarttube.stable",
    "history": [
@@ -3727,7 +2803,7 @@
     {
      "version": "32.99",
      "vc": 2489,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -3785,7 +2861,7 @@
      "label": "ARMv7"
     }
    ],
-   "order": 47,
+   "order": 29,
    "sizeMin": 30935742,
    "pkg": "is.xyz.mpv",
    "history": [
@@ -4002,7 +3078,7 @@
     {
      "version": "2026-09-17",
      "vc": 2048,
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "source": "store",
      "variants": [
       {
@@ -4016,6 +3092,948 @@
        "label": "ARMv7",
        "url": "https://github.com/mpv-android/mpv-android/releases/download/2026-09-17/app-default-armeabi-v7a-release.apk",
        "size": 30935742
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "owntv",
+   "name": "OwnTV",
+   "en": "OwnTV",
+   "pinyin": "owntv iptv zhibo dianshi",
+   "badge": "开源 · IPTV",
+   "accent": "#E8B86D",
+   "cats": [
+    "live"
+   ],
+   "version": "5.2.3",
+   "vc": 50203,
+   "minSdk": 26,
+   "short": "原生 Android TV IPTV 播放器 · 支持 M3U / Xtream / Stalker",
+   "desc": "用 Kotlin 与 Compose for TV 原生打造的开源 IPTV 播放器，遥控器优先；支持导入自己的 M3U、Xtream 或 Stalker（MAC）源，带频道列表、EPG 节目单与快速换台。",
+   "points": [
+    "原生 Android TV 界面，遥控器操作顺手",
+    "支持 M3U、Xtream、Stalker 多种直播源",
+    "支持 EPG 节目单、频道分组与收藏"
+   ],
+   "note": "空壳播放器，不内置任何直播源；请自行导入合规的 M3U 或订阅地址。",
+   "source": "GitHub · ahXN00/OwnTV",
+   "sourceUrl": "https://github.com/ahXN00/OwnTV",
+   "gh": true,
+   "repo": "ahXN00/OwnTV",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.2.3/OwnTV-v5.2.3.apk",
+     "size": 62767924
+    }
+   ],
+   "order": 30,
+   "sizeMin": 62767924,
+   "pkg": "tv.own.owntv",
+   "history": [
+    {
+     "version": "5.2.3",
+     "vc": 50203,
+     "date": "2026-12-18",
+     "source": "github",
+     "tag": "v5.2.3",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.2.3/OwnTV-v5.2.3.apk",
+       "size": 62767924
+      }
+     ]
+    },
+    {
+     "version": "5.2.2",
+     "vc": 50203,
+     "date": "2026-11-09",
+     "source": "github",
+     "tag": "v5.2.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.2.2/OwnTV-v5.2.2.apk",
+       "size": 59475133
+      }
+     ]
+    },
+    {
+     "version": "5.2.1",
+     "vc": 50203,
+     "date": "2026-10-21",
+     "source": "github",
+     "tag": "v5.2.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.2.1/OwnTV-v5.2.1.apk",
+       "size": 58241481
+      }
+     ]
+    },
+    {
+     "version": "5.2.0",
+     "vc": 50203,
+     "date": "2026-10-17",
+     "source": "github",
+     "tag": "v5.2.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.2.0/OwnTV-v5.2.0.apk",
+       "size": 58193069
+      }
+     ]
+    },
+    {
+     "version": "5.1.0",
+     "vc": 50203,
+     "date": "2026-10-04",
+     "source": "github",
+     "tag": "v5.1.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.1.0/OwnTV-v5.1.0.apk",
+       "size": 64297931
+      }
+     ]
+    },
+    {
+     "version": "5.0.4",
+     "vc": 50203,
+     "date": "2026-09-26",
+     "source": "github",
+     "tag": "v5.0.4",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.0.4/OwnTV-v5.0.4.apk",
+       "size": 63484038
+      }
+     ]
+    },
+    {
+     "version": "5.0.3",
+     "vc": 50203,
+     "date": "2026-09-26",
+     "source": "github",
+     "tag": "v5.0.3",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.0.3/OwnTV-v5.0.3.apk",
+       "size": 63484038
+      }
+     ]
+    },
+    {
+     "version": "5.0.2",
+     "vc": 50203,
+     "date": "2026-09-21",
+     "source": "github",
+     "tag": "v5.0.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.0.2/OwnTV-v5.0.2.apk",
+       "size": 60639978
+      }
+     ]
+    },
+    {
+     "version": "5.0.1",
+     "vc": 50203,
+     "date": "2026-09-21",
+     "source": "github",
+     "tag": "v5.0.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.0.1/OwnTV-v5.0.1.apk",
+       "size": 60639978
+      }
+     ]
+    },
+    {
+     "version": "5.0.0",
+     "vc": 50203,
+     "date": "2026-09-14",
+     "source": "github",
+     "tag": "v5.0.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.0.0/OwnTV-v5.0.0.apk",
+       "size": 57910709
+      }
+     ]
+    },
+    {
+     "version": "5.2.3",
+     "vc": 50203,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.2.3/OwnTV-v5.2.3.apk",
+       "size": 62767924
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "streamvault",
+   "name": "StreamVault IPTV",
+   "en": "StreamVault IPTV",
+   "pinyin": "streamvault iptv zhibo",
+   "badge": "开源 · IPTV",
+   "accent": "#22C3E6",
+   "cats": [
+    "live"
+   ],
+   "version": "1.3.0",
+   "vc": 32,
+   "minSdk": 25,
+   "short": "为 Android TV 打造的免费开源 IPTV 播放器",
+   "desc": "TV 优先的开源 IPTV 播放器，界面简洁、遥控器友好，支持播放列表、频道分类与收藏，适合配合自己的合法订阅源在电视上观看直播。",
+   "points": [
+    "专为 Android TV / 电视盒子设计",
+    "支持 IPTV 播放列表与频道分类",
+    "开源、免费、无广告"
+   ],
+   "note": "空壳播放器，不内置直播源；请自行准备合规的 M3U / 订阅地址。",
+   "source": "GitHub · Davidona/StreamVault-IPTV",
+   "sourceUrl": "https://github.com/Davidona/StreamVault-IPTV",
+   "gh": true,
+   "repo": "Davidona/StreamVault-IPTV",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/Davidona/StreamVault-IPTV/releases/download/v1.3.0/StreamVault-1.3.0.apk",
+     "size": 63460942
+    }
+   ],
+   "order": 31,
+   "sizeMin": 63460942,
+   "pkg": "com.streamvault.app",
+   "history": [
+    {
+     "version": "1.3.0",
+     "vc": 32,
+     "date": "2026-12-22",
+     "source": "github",
+     "tag": "v1.3.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Davidona/StreamVault-IPTV/releases/download/v1.3.0/StreamVault-1.3.0.apk",
+       "size": 63460942
+      }
+     ]
+    },
+    {
+     "version": "1.3.0",
+     "vc": 32,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Davidona/StreamVault-IPTV/releases/download/v1.3.0/StreamVault-1.3.0.apk",
+       "size": 63460942
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "htv",
+   "name": "HTV 电视直播",
+   "en": "HTV Live",
+   "pinyin": "htv dianshi zhibo zhibo yuan",
+   "badge": "开源 · 无广告",
+   "accent": "#5B8CFF",
+   "cats": [
+    "live"
+   ],
+   "version": "6.0.8",
+   "vc": 608,
+   "minSdk": 19,
+   "short": "开箱即用的无广告网络电视直播 · 手机电视盒子通用",
+   "desc": "轻量开源电视直播应用，安装后无需复杂配置即可观看，支持央卫视频道与自定义源，界面简洁无广告，兼容 Android 4.4 以上的电视盒子与手机。",
+   "points": [
+    "开箱即用，也支持自定义直播源",
+    "无广告、界面清爽，遥控器友好",
+    "安装包小、老电视盒子也能用"
+   ],
+   "note": "直播源由应用内置或社区维护，频道可用性随网络与源状态变化；如涉及版权请以官方渠道为准。",
+   "source": "GitHub · HTWMedia/HTV",
+   "sourceUrl": "https://github.com/HTWMedia/HTV",
+   "gh": true,
+   "repo": "HTWMedia/HTV",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/HTWMedia/HTV/releases/download/v6.0.8/HTV-6.0.8.apk",
+     "size": 21281358
+    }
+   ],
+   "order": 32,
+   "sizeMin": 21281358,
+   "pkg": "com.htwmedia.htv",
+   "history": [
+    {
+     "version": "6.0.8",
+     "vc": 608,
+     "date": "2026-11-11",
+     "source": "github",
+     "tag": "v6.0.8",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v6.0.8/HTV-6.0.8.apk",
+       "size": 21281358
+      }
+     ]
+    },
+    {
+     "version": "6.0.7",
+     "vc": 608,
+     "date": "2026-11-05",
+     "source": "github",
+     "tag": "v6.0.7",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v6.0.7/HTV-6.0.7.apk",
+       "size": 21279732
+      }
+     ]
+    },
+    {
+     "version": "6.0.6",
+     "vc": 608,
+     "date": "2026-10-30",
+     "source": "github",
+     "tag": "v6.0.6",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v6.0.6/HTV-6.0.6.apk",
+       "size": 21243172
+      }
+     ]
+    },
+    {
+     "version": "6.0.5",
+     "vc": 608,
+     "date": "2026-10-23",
+     "source": "github",
+     "tag": "v6.0.5",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v6.0.5/HTV-6.0.5.apk",
+       "size": 21240990
+      }
+     ]
+    },
+    {
+     "version": "6.0.4",
+     "vc": 608,
+     "date": "2026-10-12",
+     "source": "github",
+     "tag": "v6.0.4",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v6.0.4/HTV-6.0.4.apk",
+       "size": 21288756
+      }
+     ]
+    },
+    {
+     "version": "6.0.2",
+     "vc": 608,
+     "date": "2026-09-26",
+     "source": "github",
+     "tag": "v6.0.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v6.0.2/HTV-6.0.2.apk",
+       "size": 21271580
+      }
+     ]
+    },
+    {
+     "version": "6.0.1",
+     "vc": 608,
+     "date": "2026-09-20",
+     "source": "github",
+     "tag": "v6.0.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v6.0.1/HTV-6.0.1.apk",
+       "size": 21261563
+      }
+     ]
+    },
+    {
+     "version": "6.0.0",
+     "vc": 608,
+     "date": "2026-09-18",
+     "source": "github",
+     "tag": "v6.0.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v6.0.0/HTV-6.0.0.apk",
+       "size": 21100504
+      }
+     ]
+    },
+    {
+     "version": "5.5.0",
+     "vc": 608,
+     "date": "2026-08-13",
+     "source": "github",
+     "tag": "v5.5.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v5.5.0/HTV-5.5.0.apk",
+       "size": 21030474
+      }
+     ]
+    },
+    {
+     "version": "5.4.0",
+     "vc": 608,
+     "date": "2026-06-27",
+     "source": "github",
+     "tag": "v5.4.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v5.4.0/HTV-5.4.0.apk",
+       "size": 21030663
+      }
+     ]
+    },
+    {
+     "version": "6.0.8",
+     "vc": 608,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/HTWMedia/HTV/releases/download/v6.0.8/HTV-6.0.8.apk",
+       "size": 21281358
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moonlight",
+   "name": "Moonlight 游戏串流",
+   "en": "Moonlight",
+   "pinyin": "moonlight youxi chuanliu sunshi",
+   "badge": "开源 · 串流",
+   "accent": "#A78BFA",
+   "cats": [
+    "game"
+   ],
+   "version": "12.2",
+   "vc": 315,
+   "minSdk": 21,
+   "short": "把电脑游戏串流到电视 · 配合 Sunshine 低延迟游玩",
+   "desc": "开源 GameStream 客户端，配合电脑端 Sunshine（或 NVIDIA GameStream）把 PC 游戏以低延迟 4K/HDR 画面串流到电视，支持蓝牙/USB 手柄、键鼠与多显示器。",
+   "points": [
+    "开源免费，支持 Sunshine 与 NVIDIA GameStream",
+    "最高 4K / 60fps、HDR 与 5.1 环绕声",
+    "支持手柄、虚拟手柄与键鼠操作"
+   ],
+   "note": "需要在电脑上安装并配置 Sunshine 或 GeForce Experience，且电脑显卡支持对应编码器。",
+   "source": "GitHub · moonlight-stream/moonlight-android",
+   "sourceUrl": "https://github.com/moonlight-stream/moonlight-android",
+   "gh": true,
+   "repo": "moonlight-stream/moonlight-android",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v12.2/app-nonRoot-release.apk",
+     "size": 11137885
+    }
+   ],
+   "order": 33,
+   "sizeMin": 11137885,
+   "pkg": "com.limelight",
+   "history": [
+    {
+     "version": "12.2",
+     "vc": 315,
+     "date": "2026-09-12",
+     "source": "github",
+     "tag": "v12.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v12.2/app-nonRoot-release.apk",
+       "size": 11137885
+      }
+     ]
+    },
+    {
+     "version": "12.1",
+     "vc": 315,
+     "date": "2024-02-28",
+     "source": "github",
+     "tag": "v12.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v12.1/app-nonRoot-release.apk",
+       "size": 6765523
+      }
+     ]
+    },
+    {
+     "version": "12.0.2",
+     "vc": 315,
+     "date": "2023-11-02",
+     "source": "github",
+     "tag": "v12.0.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v12.0.2/app-nonRoot-release.apk",
+       "size": 6718510
+      }
+     ]
+    },
+    {
+     "version": "12.0.1",
+     "vc": 315,
+     "date": "2023-10-18",
+     "source": "github",
+     "tag": "v12.0.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v12.0.1/app-nonRoot-release.apk",
+       "size": 6718547
+      }
+     ]
+    },
+    {
+     "version": "12.0",
+     "vc": 315,
+     "date": "2023-10-14",
+     "source": "github",
+     "tag": "v12.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v12.0/app-nonRoot-release.apk",
+       "size": 6714964
+      }
+     ]
+    },
+    {
+     "version": "11.0",
+     "vc": 315,
+     "date": "2023-03-01",
+     "source": "github",
+     "tag": "v11.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v11.0/app-nonRoot-release.apk",
+       "size": 6660178
+      }
+     ]
+    },
+    {
+     "version": "10.11",
+     "vc": 315,
+     "date": "2022-12-04",
+     "source": "github",
+     "tag": "v10.11",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v10.11/app-nonRoot-release.apk",
+       "size": 6633788
+      }
+     ]
+    },
+    {
+     "version": "10.10",
+     "vc": 315,
+     "date": "2022-11-11",
+     "source": "github",
+     "tag": "v10.10",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v10.10/app-nonRoot-release.apk",
+       "size": 6610268
+      }
+     ]
+    },
+    {
+     "version": "10.9",
+     "vc": 315,
+     "date": "2022-10-08",
+     "source": "github",
+     "tag": "v10.9",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v10.9/app-nonRoot-release.apk",
+       "size": 6599010
+      }
+     ]
+    },
+    {
+     "version": "10.8.4",
+     "vc": 315,
+     "date": "2022-09-23",
+     "source": "github",
+     "tag": "v10.8.4",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v10.8.4/app-nonRoot-release.apk",
+       "size": 6579995
+      }
+     ]
+    },
+    {
+     "version": "12.2",
+     "vc": 315,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v12.2/app-nonRoot-release.apk",
+       "size": 11137885
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "justplayer",
+   "name": "Just Player",
+   "en": "Just Player",
+   "pinyin": "just player bofangqi jiplayer",
+   "badge": "开源 · 极简播放器",
+   "accent": "#3DDC84",
+   "cats": [
+    "player"
+   ],
+   "version": "0.222",
+   "vc": 222,
+   "minSdk": 24,
+   "short": "开源极简 Android TV 播放器 · Media3 + FFmpeg 解码",
+   "desc": "基于 AndroidX Media3 的轻量开源播放器，支持绝大多数本地与网络视频格式、字幕与 HDR；界面极简、遥控器操作直接，适合本地文件、NAS 与直链播放。",
+   "points": [
+    "基于 Media3 / ExoPlayer，支持 FFmpeg 解码",
+    "支持 SMB / HTTP 直链、外挂字幕与音轨切换",
+    "无广告、极简界面，安装包小"
+   ],
+   "note": "功能聚焦纯播放，不提供在线影视内容与刮削资料库；需要媒体库管理可搭配 Jellyfin / Kodi。",
+   "source": "GitHub · moneytoo/Player",
+   "sourceUrl": "https://github.com/moneytoo/Player",
+   "gh": true,
+   "repo": "moneytoo/Player",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/moneytoo/Player/releases/download/v0.222/Just.Player.v0.222.apk",
+     "size": 45148722
+    }
+   ],
+   "order": 34,
+   "sizeMin": 45148722,
+   "pkg": "com.brouken.player",
+   "history": [
+    {
+     "version": "0.222",
+     "vc": 222,
+     "date": "2026-12-22",
+     "source": "github",
+     "tag": "v0.222",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.222/Just.Player.v0.222.apk",
+       "size": 45148722
+      }
+     ]
+    },
+    {
+     "version": "0.221",
+     "vc": 222,
+     "date": "2026-11-26",
+     "source": "github",
+     "tag": "v0.221",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.221/Just.Player.v0.221.apk",
+       "size": 45157978
+      }
+     ]
+    },
+    {
+     "version": "0.220",
+     "vc": 222,
+     "date": "2026-11-12",
+     "source": "github",
+     "tag": "v0.220",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.220/Just.Player.v0.220.apk",
+       "size": 45141534
+      }
+     ]
+    },
+    {
+     "version": "0.219",
+     "vc": 222,
+     "date": "2026-10-22",
+     "source": "github",
+     "tag": "v0.219",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.219/Just.Player.v0.219.apk",
+       "size": 45141458
+      }
+     ]
+    },
+    {
+     "version": "0.217",
+     "vc": 222,
+     "date": "2026-09-11",
+     "source": "github",
+     "tag": "v0.217",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.217/Just.Player.v0.217.apk",
+       "size": 51778873
+      }
+     ]
+    },
+    {
+     "version": "0.216",
+     "vc": 222,
+     "date": "2026-08-08",
+     "source": "github",
+     "tag": "v0.216",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.216/Just.Player.v0.216.apk",
+       "size": 51014578
+      }
+     ]
+    },
+    {
+     "version": "0.215",
+     "vc": 222,
+     "date": "2026-07-22",
+     "source": "github",
+     "tag": "v0.215",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.215/Just.Player.v0.215.apk",
+       "size": 51014559
+      }
+     ]
+    },
+    {
+     "version": "0.214",
+     "vc": 222,
+     "date": "2026-07-10",
+     "source": "github",
+     "tag": "v0.214",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.214/Just.Player.v0.214.apk",
+       "size": 51014578
+      }
+     ]
+    },
+    {
+     "version": "0.213",
+     "vc": 222,
+     "date": "2026-06-28",
+     "source": "github",
+     "tag": "v0.213",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.213/Just.Player.v0.213.apk",
+       "size": 51317766
+      }
+     ]
+    },
+    {
+     "version": "0.212",
+     "vc": 222,
+     "date": "2026-05-12",
+     "source": "github",
+     "tag": "v0.212",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.212/Just.Player.v0.212.apk",
+       "size": 51215243
+      }
+     ]
+    },
+    {
+     "version": "0.222",
+     "vc": 222,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/moneytoo/Player/releases/download/v0.222/Just.Player.v0.222.apk",
+       "size": 45148722
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maidong_ktv",
+   "name": "麦动 KTV",
+   "en": "Maidong KTV",
+   "pinyin": "maidong ktv kge dianchang",
+   "badge": "开源 · K 歌",
+   "accent": "#FF6FAE",
+   "cats": [
+    "music"
+   ],
+   "version": "1.5.10",
+   "vc": 42,
+   "minSdk": 19,
+   "short": "开源电视 KTV 点歌应用 · 手机扫码当点歌台",
+   "desc": "面向电视大屏的开源 KTV 应用：电视端显示歌词与 MV，手机扫码即可点歌、切歌、切原伴唱，支持本地曲库导入，客厅秒变 KTV。",
+   "points": [
+    "电视端 + 手机扫码点歌双屏协作",
+    "支持原唱/伴唱切换、歌单与队列",
+    "开源免费无广告，可导入自己的曲库"
+   ],
+   "note": "歌曲与 MV 内容需自行准备并导入本地曲库；本商店不提供任何音乐版权内容。",
+   "source": "GitHub · ktv668899/maidong-ktv",
+   "sourceUrl": "https://github.com/ktv668899/maidong-ktv",
+   "gh": true,
+   "repo": "ktv668899/maidong-ktv",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/ktv668899/maidong-ktv/releases/download/v1.5.10/maidong-ktv-release.apk",
+     "size": 22710107
+    }
+   ],
+   "order": 35,
+   "sizeMin": 22710107,
+   "pkg": "com.local.ktv",
+   "history": [
+    {
+     "version": "1.5.10",
+     "vc": 42,
+     "date": "2026-10-27",
+     "source": "github",
+     "tag": "v1.5.10",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ktv668899/maidong-ktv/releases/download/v1.5.10/maidong-ktv-release.apk",
+       "size": 22710107
+      }
+     ]
+    },
+    {
+     "version": "1.5.10",
+     "vc": 42,
+     "date": "2026-12-26",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ktv668899/maidong-ktv/releases/download/v1.5.10/maidong-ktv-release.apk",
+       "size": 22710107
       }
      ]
     }

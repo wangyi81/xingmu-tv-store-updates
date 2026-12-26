@@ -105,6 +105,22 @@ function matchAsset(assets, variant, app) {
   if (app.id === 'mpv_android') {
     list = list.filter(a => /release/i.test(a.name) && !/allstorage/i.test(a.name));
   }
+  if (app.id === 'moonlight') {
+    const nr = list.filter(a => /nonroot|non-root/i.test(a.name));
+    if (nr.length) list = nr;
+  }
+  if (app.id === 'justplayer') {
+    const v = list.filter(a => !/legacy/i.test(a.name));
+    if (v.length) list = v;
+  }
+  if (app.id === 'streamvault') {
+    const v = list.filter(a => /streamvault-\d/i.test(a.name));
+    if (v.length) list = v;
+  }
+  if (app.id === 'owntv') {
+    const v = list.filter(a => /owntv-v\d/i.test(a.name));
+    if (v.length) list = v;
+  }
   const has = (n, ...keys) => keys.some(k => n.toLowerCase().includes(k));
   if (abi === 'arm64-v8a') {
     const hit = list.filter(a => has(a.name, 'arm64-v8a', 'arm64_v8a', 'arm64') && !has(a.name, 'armeabi', 'v7'));
@@ -125,7 +141,7 @@ function matchAsset(assets, variant, app) {
 async function checkGithubReleases(app, repo) {
   const rels = await fetchJson(`https://api.github.com/repos/${repo}/releases?per_page=12`, true);
   if (!Array.isArray(rels)) throw new Error('releases 返回异常');
-  let usable = rels.filter(r => !r.draft && !r.prerelease && /^v?\d/i.test(r.tag_name || '') && Array.isArray(r.assets) && r.assets.some(a => /\.apk$/i.test(a.name)));
+  let usable = rels.filter(r => !r.draft && (app.id === 'justplayer' || !r.prerelease) && /^v?\d/i.test(r.tag_name || '') && Array.isArray(r.assets) && r.assets.some(a => /\.apk$/i.test(a.name)));
   if (!usable.length) throw new Error('没有可用 APK 资产');
   // 当前用 Stable 通道的（SmartTube），不要被名字带 Beta 的发布覆盖
   if (/stable/i.test(app.variants[0].url)) {
@@ -133,7 +149,9 @@ async function checkGithubReleases(app, repo) {
     if (stable.length) usable = stable;
   }
   const histEntries = [];
-  for (const rel of usable.slice(0, 10)) {
+  let topEntry = null;
+  // GitHub Release 列表默认新→旧；历史里保留旧版本（供「历史版本」面板），但升级只认 >= 当前版本的条目，永不降级
+  for (const rel of usable.slice(0, 12)) {
     const vars = [];
     for (const v of app.variants) {
       const a = matchAsset(rel.assets, v, app);
@@ -141,11 +159,17 @@ async function checkGithubReleases(app, repo) {
     }
     if (!vars.length) continue;
     const ver = cleanVersion(rel.tag_name, rel.name);
-    histEntries.push({ version: ver, vc: app.vc || 0, date: (rel.published_at || '').slice(0, 10), source: 'github', tag: rel.tag_name, variants: vars });
+    const entry = { version: ver, vc: app.vc || 0, date: (rel.published_at || '').slice(0, 10), source: 'github', tag: rel.tag_name, variants: vars };
+    if (app.id === 'tvbox_osc') entry.version = String(entry.tag || entry.version).replace(/^v/i, '');
+    histEntries.push(entry);
+    if (!topEntry && verCmp(entry.version, app.version) >= 0) topEntry = entry;
   }
   if (!histEntries.length) throw new Error('Release 资产无法匹配当前变体');
-  if (app.id === 'tvbox_osc') histEntries[0].version = String(histEntries[0].tag || histEntries[0].version).replace(/^v/i, '');
-  const top = histEntries[0];
+  if (!topEntry) {
+    // 上游没有比当前更新的稳定版：保持当前版本不变，但仍回填历史版本
+    return { changed: false, version: app.version, variants: app.variants, githubHistory: histEntries };
+  }
+  const top = topEntry;
   const newVars = app.variants.map(v => {
     const f = top.variants.find(x => x.abi === v.abi);
     return f ? { ...v, url: f.url, size: f.size } : v;
