@@ -2,19 +2,19 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "versionCode": 9,
-  "versionName": "1.2.2",
-  "publishedAt": "2026-12-26T16:17:20+08:00",
+  "versionCode": 10,
+  "versionName": "1.2.3",
+  "publishedAt": "2026-12-26T16:20:54+08:00",
   "size": 1580783,
-  "sha256": "7e45413a740663963d5af9b738faf373947d08f7039e15703a9e225e87d0622e",
-  "apkPath": "apk/xingmu-tv-store-1.2.2.apk",
+  "sha256": "d74ada0982b68c00410c2005afbca578d8fd4f8cf54122b20a179e97e3e7722b",
+  "apkPath": "apk/xingmu-tv-store-1.2.3.apk",
   "latestApkPath": "apk/xingmu-tv-store-latest.apk",
   "force": false,
   "minSupportedVersionCode": 1,
   "changelog": [
     "下架官方大厂应用，仅保留第三方与开源项目，新增 6 款好用应用",
     "优化电视端焦点移动与切分类流畅度",
-    "修复历史版本缺失旧版本记录的问题，补全 35 款应用已安装检测"
+    "修复历史版本缺失旧版本记录，补全 35 款应用已安装检测"
   ],
   "mirrors": [
     {
