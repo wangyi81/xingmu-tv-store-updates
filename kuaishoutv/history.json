@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "appId": "com.kuaishoutv.tv",
+  "appName": "快手TV",
+  "releases": [
+    {
+      "versionCode": 48,
+      "versionName": "2.5.27",
+      "size": 15137441,
+      "sha256": "8ad994e1a37e8bad13451ae86e90341dde7c1e0df0cfcc65ce50f25564cd2855",
+      "apkPath": "kuaishoutv/apk/kuaishoutv-2.5.27.apk",
+      "notes": "接入 GitHub 公网更新服务器：自动检查版本、多镜像回退下载、SHA-256 校验后拉起系统安装器\n修复直播画质选项与手机端不同步：汇总全部线路并合并详情与列表档位，补齐「蓝光 Plus 高帧率」\n检查更新按钮已真正可用，不再依赖本地/失效清单",
+      "force": false,
+      "publishedAt": "2026-12-26T04:49:01.292Z"
+    }
+  ]
+}
