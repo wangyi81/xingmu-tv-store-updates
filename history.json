@@ -2,8 +2,23 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2026-12-26T16:34:41+08:00",
+  "updatedAt": "2026-12-27T16:41:00+08:00",
   "versions": [
+    {
+      "versionCode": 12,
+      "versionName": "1.2.5",
+      "publishedAt": "2026-12-27T16:41:00+08:00",
+      "size": 2283083,
+      "sha256": "e34418fdf247b52c7cc8fb54ec1b288a318091157d018038b3b764fc10a8b39b",
+      "apkPath": "apk/xingmu-tv-store-1.2.5.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "新增 21 款大众常用第三方应用：沙发管家、沙发助手、欢视助手、应用管家、ES文件浏览器、X-plore、百科浏览器、屏幕大师、雨燕投屏、Aptoide TV",
+        "影视/直播补齐影视仓、酷9直播、TiviMate、小薇直播、千寻直播、我的电视；播放器新增 Emby；游戏新增 Lemuroid",
+        "桌面新增 GenTV、HaloTV、Aerial Views 屏保；目录扩至 61 款，首页推荐位与热搜同步更新"
+      ]
+    },
     {
       "versionCode": 11,
       "versionName": "1.2.4",
