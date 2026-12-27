@@ -71,7 +71,7 @@ const HOST_DATE = new Date().toISOString().slice(0, 10);
 
 function stripV(s) { return String(s || '').trim().replace(/^[vV]/, ''); }
 function cleanVersion(tag, name) {
-  let v = stripV(tag || name || '').replace(/^tv(?=\d)/i, '');
+  let v = stripV(tag || name || '').replace(/^tv-?v?(?=\d)/i, '');
   // SmartTube：tag 32.99s / 名字 32.99 Stable → 32.99
   const m = /^(\d+(?:\.\d+)+)/.exec(v);
   if (m) return m[1];
@@ -125,6 +125,24 @@ function matchAsset(assets, variant, app) {
     const v = list.filter(a => /owntv-v\d/i.test(a.name));
     if (v.length) list = v;
   }
+  if (app.id === 'vision_mpv') {
+    const hit = list.filter(a => /androidtv/i.test(a.name));
+    if (hit.length) return hit[0];
+  }
+  if (app.id === 'meetube_tv') {
+    const hit = list.filter(a => /^MeeTubeTV\.apk$/i.test(a.name));
+    if (hit.length) return hit[0];
+  }
+  if (app.id === 'openshelf') {
+    const v = list.filter(a => /^OpenShelf-[0-9]/i.test(a.name)).sort((x, y) => verCmp((/^OpenShelf-([\d.]+)/i.exec(y.name) || [])[1] || '', (/^OpenShelf-([\d.]+)/i.exec(x.name) || [])[1] || ''));
+    if (v.length) return v[0];
+    const s = list.filter(a => /^OpenShelf\.apk$/i.test(a.name));
+    if (s.length) return s[0];
+  }
+  if (app.id === 'dango_player') {
+    const v = list.filter(a => /^DangoPlayer_/i.test(a.name));
+    if (v.length) return v[0];
+  }
   const has = (n, ...keys) => keys.some(k => n.toLowerCase().includes(k));
   if (abi === 'arm64-v8a') {
     const hit = list.filter(a => has(a.name, 'arm64-v8a', 'arm64_v8a', 'arm64') && !has(a.name, 'armeabi', 'v7'));
@@ -145,7 +163,7 @@ function matchAsset(assets, variant, app) {
 async function checkGithubReleases(app, repo) {
   const rels = await fetchJson(`https://api.github.com/repos/${repo}/releases?per_page=12`, true);
   if (!Array.isArray(rels)) throw new Error('releases 返回异常');
-  let usable = rels.filter(r => !r.draft && (app.id === 'justplayer' || !r.prerelease) && /^v?\d/i.test(r.tag_name || '') && Array.isArray(r.assets) && r.assets.some(a => /\.apk$/i.test(a.name)));
+  let usable = rels.filter(r => !r.draft && (app.id === 'justplayer' || !r.prerelease) && (app.id === 'dango_player' || app.id === 'meetube_tv' || /^v?\d/i.test(r.tag_name || '')) && Array.isArray(r.assets) && r.assets.some(a => /\.apk$/i.test(a.name)));
   if (!usable.length) throw new Error('没有可用 APK 资产');
   // 当前用 Stable 通道的（SmartTube），不要被名字带 Beta 的发布覆盖
   if (/stable/i.test(app.variants[0].url)) {
@@ -162,7 +180,11 @@ async function checkGithubReleases(app, repo) {
       if (a) vars.push({ abi: v.abi, label: v.label || '', url: a.browser_download_url, size: a.size });
     }
     if (!vars.length) continue;
-    const ver = cleanVersion(rel.tag_name, rel.name);
+    let ver = cleanVersion(rel.tag_name, rel.name);
+    if (app.id === 'dango_player') {
+      const dm = /DangoPlayer\s+([\d.]+)/i.exec(rel.name || '');
+      ver = dm ? dm[1] : cleanVersion(rel.name, '');
+    }
     const entry = { version: ver, vc: app.vc || 0, date: (rel.published_at || '').slice(0, 10), source: 'github', tag: rel.tag_name, variants: vars };
     if (app.id === 'tvbox_osc') entry.version = String(entry.tag || entry.version).replace(/^v/i, '');
     histEntries.push(entry);
@@ -287,6 +309,19 @@ async function checkAliyun(app) {
   throw new Error('不支持的阿里云镜像应用');
 }
 
+/* ---------- 快手TV 自建更新仓库 latest.json ---------- */
+async function checkKuaishou(app) {
+  const repo = 'wangyi81/kuaishoutv-updates';
+  const meta = await fetchJson(`https://raw.githubusercontent.com/${repo}/main/latest.json`);
+  if (!meta || !meta.versionName) throw new Error('latest.json 异常');
+  const vn = String(meta.versionName).replace(/^v/i, '');
+  const vc = Number(meta.versionCode) || 0;
+  const url = `https://raw.githubusercontent.com/${repo}/main/apk/kuaishoutv-${encodeURIComponent(vn)}.apk`;
+  const size = Number(meta.size) || app.variants[0].size;
+  const changed = vc > Number(app.vc || 0) || (vc === Number(app.vc || 0) && verCmp(vn, app.version) > 0);
+  return { changed, version: changed ? vn : app.version, vc: changed ? vc : app.vc, variants: [{ ...app.variants[0], url, size }], githubHistory: [] };
+}
+
 function verCmp(a, b) {
   const pa = String(a || '').split(/[^\d]+/).filter(Boolean).map(Number);
   const pb = String(b || '').split(/[^\d]+/).filter(Boolean).map(Number);
@@ -352,7 +387,8 @@ async function main() {
     try {
       let r = null, mode = '';
       const relRepo = ((/^https:\/\/github\.com\/([^/]+)\/([^/]+)\/releases\//.exec(app.variants[0].url) || []).slice(1, 3)).join('/');
-      if (ghRepo && relRepo && relRepo === ghRepo) { mode = 'github-releases'; r = await checkGithubReleases(app, ghRepo); }
+      if (app.id === 'kuaishou_tv') { mode = 'kuaishou'; r = await checkKuaishou(app); }
+      else if (ghRepo && relRepo && relRepo === ghRepo) { mode = 'github-releases'; r = await checkGithubReleases(app, ghRepo); }
       else if (ghRepo && /\/raw\//.test(app.variants[0].url)) { mode = 'github-raw'; r = await checkGithubRaw(app, ghRepo); }
       else if (/^https:\/\/api\.yecao\.me\//.test(app.variants[0].url)) { mode = 'yecao'; r = await checkYecao(app); }
       else if (/^https:\/\/www\.dangbei\.com\/app\/tv\//.test(src)) { mode = 'dangbei'; r = await checkDangbei(app, src); }

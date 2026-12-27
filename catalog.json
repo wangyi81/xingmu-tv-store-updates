@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T08:37:38+08:00",
+ "generatedAt": "2026-12-27T19:26:01+08:00",
  "app": "com.xingmu.tvstore",
  "featured": "fongmi_tv",
  "picks": [
@@ -1652,7 +1652,7 @@
    "cats": [
     "launcher"
    ],
-   "version": "2.37",
+   "version": "2.36",
    "vc": 199,
    "minSdk": 21,
    "short": "国人开源的极简电视桌面 · tvOS 风格、轻量流畅",
@@ -1669,12 +1669,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.37/aerial-standard.apk",
-     "size": 3279137
+     "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.36/aerial-standard.apk",
+     "size": 3277982
     }
    ],
    "order": 13,
-   "sizeMin": 3279137,
+   "sizeMin": 3277982,
    "pkg": "app.orchard.tv",
    "history": [
     {
@@ -1855,8 +1855,7 @@
       }
      ]
     }
-   ],
-   "updatedAt": "2026-12-27"
+   ]
   },
   {
    "id": "leanback_fire",
@@ -6204,6 +6203,1036 @@
        "label": "",
        "url": "https://github.com/theothernt/AerialViews/releases/download/1.9.1/aerial-views-1.9.1.apk",
        "size": 10052800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kuaishou_tv",
+   "name": "快手TV",
+   "en": "Kuaishou TV",
+   "pinyin": "kuaishou tv kstv duanshipin",
+   "badge": "第三方 · 大屏短视频",
+   "accent": "#FF5A00",
+   "cats": [
+    "video"
+   ],
+   "version": "2.5.33",
+   "vc": 54,
+   "minSdk": 23,
+   "short": "第三方快手 TV 客户端 · 原生大屏刷短视频、搜索与登录",
+   "desc": "面向 Android TV 的第三方快手客户端，原生大屏界面与遥控器适配，支持沉浸式上下切换刷视频、扫码登录、搜索、作者主页、关注、收藏与播放设置，持续多线路更新并校验安装包。",
+   "points": [
+    "原生 TV 大屏交互，方向键上下切换视频",
+    "支持快手扫码登录、搜索、关注与收藏",
+    "多线路更新检查 + SHA-256 校验，安装包约 14.5MB"
+   ],
+   "note": "非快手官方应用，仅限个人正常观看并遵守平台规则；安装包包含 ARM64/ARMv7，Android 6.0 及以上可用。",
+   "source": "GitHub · wangyi81/kuaishoutv-updates（用户自建）",
+   "sourceUrl": "https://github.com/wangyi81/kuaishoutv-updates",
+   "gh": true,
+   "repo": "wangyi81/kuaishoutv-updates",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/kuaishoutv-updates/main/apk/kuaishoutv-2.5.33.apk",
+     "size": 15153825
+    }
+   ],
+   "order": 62,
+   "sizeMin": 15153825,
+   "pkg": "com.kuaishoutv.tv",
+   "history": [
+    {
+     "version": "2.5.33",
+     "vc": 54,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/kuaishoutv-updates/main/apk/kuaishoutv-2.5.33.apk",
+       "size": 15153825
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ghosten_player",
+   "name": "Ghosten Player",
+   "en": "Ghosten Player",
+   "pinyin": "ghosten player bofangqi yingpian",
+   "badge": "开源 · 私人影视库",
+   "accent": "#4D9EFF",
+   "cats": [
+    "player",
+    "video"
+   ],
+   "version": "2.4.7",
+   "vc": 20407,
+   "minSdk": 21,
+   "short": "开源 TV 视频播放器 · 自动刮削、网盘/IPTV 与私人影视库",
+   "desc": "同时适配 Android 手机与 Android TV 的视频播放器，整合本地、网盘与媒体资源，自动刮削海报、演员与剧集信息，支持 IPTV 直播、字幕、多音轨与私人影视库。",
+   "points": [
+    "专为电视遥控器优化的清爽界面，开箱即用",
+    "自动识别影片并刮削海报、演员与剧集信息",
+    "支持本地/网盘/IPTV 播放与多种解码内核"
+   ],
+   "note": "在线刮削与网盘功能需按应用内指引配置；请使用拥有合法授权的媒体资源。提供 ARM64 / ARMv7 两个 TV 安装包。",
+   "source": "GitHub · GhostenEditor/Ghosten-Player",
+   "sourceUrl": "https://github.com/GhostenEditor/Ghosten-Player",
+   "gh": true,
+   "repo": "GhostenEditor/Ghosten-Player",
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/GhostenEditor/Ghosten-Player/releases/download/v2.4.7/app-arm64-v8a-tv-release.apk",
+     "size": 18065225,
+     "label": "ARM64"
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/GhostenEditor/Ghosten-Player/releases/download/v2.4.7/app-armeabi-v7a-tv-release.apk",
+     "size": 16483383,
+     "label": "ARMv7"
+    }
+   ],
+   "order": 63,
+   "sizeMin": 16483383,
+   "pkg": "com.ghosten.player",
+   "history": [
+    {
+     "version": "2.4.7",
+     "vc": 20407,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/GhostenEditor/Ghosten-Player/releases/download/v2.4.7/app-arm64-v8a-tv-release.apk",
+       "size": 18065225
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/GhostenEditor/Ghosten-Player/releases/download/v2.4.7/app-armeabi-v7a-tv-release.apk",
+       "size": 16483383
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hongguo_tv",
+   "name": "红果短剧 TV",
+   "en": "Hongguo TV",
+   "pinyin": "hongguo duanju tv",
+   "badge": "第三方 · 短剧",
+   "accent": "#E8463F",
+   "cats": [
+    "video"
+   ],
+   "version": "0.9.3",
+   "vc": 64,
+   "minSdk": 26,
+   "short": "第三方红果短剧 TV 独立版 · 原生大屏短剧客户端",
+   "desc": "基于 Kotlin、Jetpack Compose 与 Media3 的第三方红果短剧 Android TV 客户端，支持红果账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净无多余模块。",
+   "points": [
+    "原生 TV 大屏界面，方向键操作顺手",
+    "支持账号登录、历史、收藏、倍速与自动连播",
+    "体积约 12MB，专注短剧观看体验"
+   ],
+   "note": "非红果官方应用，仅提供客户端，短剧内容与账号归属原平台；需 Android 8.0 及以上系统。",
+   "source": "GitHub · OOIUa/hongguo-android",
+   "sourceUrl": "https://github.com/OOIUa/hongguo-android",
+   "gh": true,
+   "repo": "OOIUa/hongguo-android",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/OOIUa/hongguo-android/releases/download/v0.9.3/hongguo-android-0.9.3.apk",
+     "size": 12914494
+    }
+   ],
+   "order": 64,
+   "sizeMin": 12914494,
+   "pkg": "com.hongguo.android",
+   "history": [
+    {
+     "version": "0.9.3",
+     "vc": 64,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/OOIUa/hongguo-android/releases/download/v0.9.3/hongguo-android-0.9.3.apk",
+       "size": 12914494
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yourtv",
+   "name": "你的电视 YourTV",
+   "en": "Your TV",
+   "pinyin": "nidedianshi yourtv zhibo",
+   "badge": "开源 · 电视直播",
+   "accent": "#3DDC84",
+   "cats": [
+    "live"
+   ],
+   "version": "2.4.3",
+   "vc": 20403,
+   "minSdk": 23,
+   "short": "GitHub 热门开源电视直播 · 综合多款直播 App 的实用功能",
+   "desc": "综合 my-tv、mytv-android、WebViewTvLive 等项目优点的开源安卓电视直播 App，支持央视/卫视等公开频道、自定义直播源、频道管理与播放器切换，持续更新。",
+   "points": [
+    "开源无广告，专为 Android TV 遥控器设计",
+    "支持公开直播频道与自定义 M3U/订阅源",
+    "Android 6.0 及以上可用，兼容常见电视盒子"
+   ],
+   "note": "直播源来自公开网络或用户自行添加，可能随时间和地区失效；请遵守当地版权规定并使用合规来源。",
+   "source": "GitHub · horsemail/yourtv",
+   "sourceUrl": "https://github.com/horsemail/yourtv",
+   "gh": true,
+   "repo": "horsemail/yourtv",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/horsemail/yourtv/releases/download/v2.4.3/yourtv_v2.4.3.apk",
+     "size": 14639062
+    }
+   ],
+   "order": 65,
+   "sizeMin": 14639062,
+   "pkg": "com.horsenma.yourtv",
+   "history": [
+    {
+     "version": "2.4.3",
+     "vc": 20403,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/horsemail/yourtv/releases/download/v2.4.3/yourtv_v2.4.3.apk",
+       "size": 14639062
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "easy_tv_live",
+   "name": "极简TV",
+   "en": "Easy TV Live",
+   "pinyin": "jijian tv zhibo iptv",
+   "badge": "开源 · 直播/点播",
+   "accent": "#D9534F",
+   "cats": [
+    "live",
+    "video"
+   ],
+   "version": "3.0.4",
+   "vc": 20263227,
+   "minSdk": 24,
+   "short": "轻量开源 IPTV/影视播放器 · 直播与影视订阅统一管理",
+   "desc": "GitHub 星标 1.1k+ 的轻量级 IPTV 播放器，支持 Android TV 大屏、直播频道与影视点播；订阅源统一管理，添加后可自动识别切换直播或点播，界面简洁易用。",
+   "points": [
+    "直播与影视订阅统一管理，自动识别切换",
+    "轻量流畅，支持遥控器与全平台大屏",
+    "开源无广告，频道与影视资源由用户自行订阅"
+   ],
+   "note": "不内置任何直播源或影视资源，需自行添加合法订阅源；Android 端需 Android 7.0 及以上，TV 安装包仅 ARM64 架构。",
+   "source": "GitHub · aiyakuaile/easy_tv_live",
+   "sourceUrl": "https://github.com/aiyakuaile/easy_tv_live",
+   "gh": true,
+   "repo": "aiyakuaile/easy_tv_live",
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/aiyakuaile/easy_tv_live/releases/download/3.0.4/easyTV-3.0.4.apk",
+     "size": 48452027,
+     "label": "ARM64"
+    }
+   ],
+   "order": 66,
+   "sizeMin": 48452027,
+   "pkg": "com.aiyakuaile.tvlive",
+   "history": [
+    {
+     "version": "3.0.4",
+     "vc": 20263227,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/aiyakuaile/easy_tv_live/releases/download/3.0.4/easyTV-3.0.4.apk",
+       "size": 48452027
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ipvio_stream",
+   "name": "IPVIO Stream",
+   "en": "IPVIO Stream",
+   "pinyin": "ipvio stream iptv zhibo",
+   "badge": "开源 · IPTV",
+   "accent": "#2DD4BF",
+   "cats": [
+    "live",
+    "player"
+   ],
+   "version": "1.6",
+   "vc": 25,
+   "minSdk": 24,
+   "short": "开源 Android TV IPTV 播放器 · 节目单、回看与收藏",
+   "desc": "面向 Android TV、Google TV 与 Fire TV 的免费开源 IPTV 播放器，为电视遥控器设计，支持直播电视、节目单、回看、电影、剧集、体育与收藏，只播放你自己导入的播放列表。",
+   "points": [
+    "免费开源、无广告无订阅，遥控器操作顺手",
+    "支持自己的 M3U 播放列表、EPG 节目单与回看",
+    "直播、电影、剧集与收藏分类清晰"
+   ],
+   "note": "不提供任何频道、影片或播放源，需自行导入合法 IPTV 订阅；安装包包含 ARM64/ARMv7。",
+   "source": "GitHub · Emrodev/IPVIO-Stream",
+   "sourceUrl": "https://github.com/Emrodev/IPVIO-Stream",
+   "gh": true,
+   "repo": "Emrodev/IPVIO-Stream",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.6/IPVIO-Stream.apk",
+     "size": 28791168
+    }
+   ],
+   "order": 67,
+   "sizeMin": 28791168,
+   "pkg": "com.ipvio.stream",
+   "history": [
+    {
+     "version": "1.6",
+     "vc": 25,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.6/IPVIO-Stream.apk",
+       "size": 28791168
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apl_tv",
+   "name": "APL-TV",
+   "en": "APL TV",
+   "pinyin": "apl tv iptv bofangqi",
+   "badge": "开源 · 多源播放器",
+   "accent": "#E0524D",
+   "cats": [
+    "player",
+    "live"
+   ],
+   "version": "3.5.0",
+   "vc": 30500,
+   "minSdk": 21,
+   "short": "Apple TV 风格多源播放器 · M3U、Xtream、Plex、Emby 与 Jellyfin",
+   "desc": "界面精致的开源大屏播放器，支持自有 M3U 播放列表、Xtream 账号、Stalker 门户，以及 Plex、Jellyfin、Emby 与 Stremio 插件；内置节目单、电影剧集海报与继续观看。",
+   "points": [
+    "Apple TV 风格现代界面，电视端操作优雅",
+    "支持 M3U、Xtream、Plex / Jellyfin / Emby",
+    "带 EPG 节目单、体育分区与跨设备继续观看"
+   ],
+   "note": "播放器本身不提供任何片源，需要自备合规播放列表或媒体服务器账号。",
+   "source": "GitHub · Knikt/APL-TV",
+   "sourceUrl": "https://github.com/Knikt/APL-TV",
+   "gh": true,
+   "repo": "Knikt/APL-TV",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/Knikt/APL-TV/releases/download/v3.5.0/apl-tv-android.apk",
+     "size": 12631535
+    }
+   ],
+   "order": 68,
+   "sizeMin": 12631535,
+   "pkg": "com.knikt.apltv",
+   "history": [
+    {
+     "version": "3.5.0",
+     "vc": 30500,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.5.0/apl-tv-android.apk",
+       "size": 12631535
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dango_player",
+   "name": "DangoPlayer",
+   "en": "DangoPlayer",
+   "pinyin": "dangoplayer bofangqi iptv",
+   "badge": "开源 · 播放器/IPTV",
+   "accent": "#A855F7",
+   "cats": [
+    "player",
+    "live"
+   ],
+   "version": "27.2.0",
+   "vc": 2700021,
+   "minSdk": 24,
+   "short": "快速开源视频播放器与 IPTV 客户端 · Media3 内核",
+   "desc": "面向 Android 与 Android TV/Google TV 的统一视频播放器与 IPTV 客户端，基于 Google Media3，支持本地视频、IPTV 列表、画中画、多种解码与快捷切换媒体项。",
+   "points": [
+    "Media3 内核，启动快、播放稳定",
+    "本地视频与 IPTV 列表统一管理",
+    "支持画中画（Android 8.0+）与遥控器操作"
+   ],
+   "note": "IPTV 播放需自行导入合法来源；目录版本按上游 27.2.0 标注，上游安装包版本号为 27.2.0unimarutchi_sr2。",
+   "source": "GitHub · brunochanrio/DangoPlayer",
+   "sourceUrl": "https://github.com/brunochanrio/DangoPlayer",
+   "gh": true,
+   "repo": "brunochanrio/DangoPlayer",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/brunochanrio/DangoPlayer/releases/download/unimarutchi_sr2/DangoPlayer_27.2.0unimarutchi_sr2.apk",
+     "size": 7628174
+    }
+   ],
+   "order": 69,
+   "sizeMin": 7628174,
+   "pkg": "com.brunochanrio.dangoplayeruni",
+   "history": [
+    {
+     "version": "27.2.0",
+     "vc": 2700021,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/brunochanrio/DangoPlayer/releases/download/unimarutchi_sr2/DangoPlayer_27.2.0unimarutchi_sr2.apk",
+       "size": 7628174
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vision_mpv",
+   "name": "视界 MPV",
+   "en": "VisionMPV TV",
+   "pinyin": "shijie mpv bofangqi duibi",
+   "badge": "开源 · 杜比视界",
+   "accent": "#3B82F6",
+   "cats": [
+    "player"
+   ],
+   "version": "1.39.3",
+   "vc": 49,
+   "minSdk": 24,
+   "short": "客厅全能播放器 · 杜比视界/HDR、海报墙、网盘与 NAS",
+   "desc": "面向客厅大屏的全能播放器，基于 MPV 内核，支持杜比视界、HDR、全景声、海报墙，以及网盘、NAS 与媒体服务器播放，画质表现出色。",
+   "points": [
+    "支持杜比视界、HDR 与全景声输出",
+    "内置海报墙与网盘/NAS/媒体服务器接入",
+    "遥控器友好，适合作为家庭影院主力播放器"
+   ],
+   "note": "需设备与片源同时支持杜比视界/HDR 才能发挥对应效果；本项为 Android TV 版，安装包约 95MB（含 ARM64/ARMv7）。",
+   "source": "GitHub · sunweike/VisionMPV",
+   "sourceUrl": "https://github.com/sunweike/VisionMPV",
+   "gh": true,
+   "repo": "sunweike/VisionMPV",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.3/VisionMPV-AndroidTV-v1.39.3.apk",
+     "size": 99488570
+    }
+   ],
+   "order": 70,
+   "sizeMin": 99488570,
+   "pkg": "com.visionmpv.tv",
+   "history": [
+    {
+     "version": "1.39.3",
+     "vc": 49,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.3/VisionMPV-AndroidTV-v1.39.3.apk",
+       "size": 99488570
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nuvio_tv",
+   "name": "Nuvio TV",
+   "en": "Nuvio",
+   "pinyin": "nuvio tv yingyin bofang",
+   "badge": "开源 · 自备源",
+   "accent": "#6D5CFF",
+   "cats": [
+    "video"
+   ],
+   "version": "1.1.1",
+   "vc": 1081,
+   "minSdk": 24,
+   "short": "开源跨端影视库 · 自带插件源，海报墙与跨屏续播",
+   "desc": "GitHub 星标 4k+ 的开源影视 App，电视端可把自行添加的插件源整理为带海报、评分、字幕和续播进度的私人影视库，界面现代流畅，支持 Android TV 与 Google TV。",
+   "points": [
+    "开源无广告，现代大屏海报墙界面",
+    "支持自行添加插件源与元数据、字幕",
+    "跨设备同步观看进度，提供 ARM64 / ARMv7"
+   ],
+   "note": "应用本身不提供影视内容，需自行添加合法的插件或内容源；请勿用于访问侵权资源。",
+   "source": "GitHub · NuvioMedia/NuvioTV",
+   "sourceUrl": "https://github.com/NuvioMedia/NuvioTV",
+   "gh": true,
+   "repo": "NuvioMedia/NuvioTV",
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.1.1/app-full-arm64-v8a-release.apk",
+     "size": 55503081,
+     "label": "ARM64"
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.1.1/app-full-armeabi-v7a-release.apk",
+     "size": 53572219,
+     "label": "ARMv7"
+    }
+   ],
+   "order": 71,
+   "sizeMin": 53572219,
+   "pkg": "com.nuvio.tv",
+   "history": [
+    {
+     "version": "1.1.1",
+     "vc": 1081,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.1.1/app-full-arm64-v8a-release.apk",
+       "size": 55503081
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.1.1/app-full-armeabi-v7a-release.apk",
+       "size": 53572219
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "openshelf",
+   "name": "Open Shelf",
+   "en": "Open Shelf",
+   "pinyin": "open shelf yingyongshichang appstore",
+   "badge": "开源 · 应用市场",
+   "accent": "#4B5563",
+   "cats": [
+    "market"
+   ],
+   "version": "0.17.0",
+   "vc": 28,
+   "minSdk": 23,
+   "short": "开源电视应用商店 · 遥控器直接安装 GitHub 开源 TV 应用",
+   "desc": "面向 Android TV 的开源应用商店，聚合 GitHub 上的开源电视应用并直接从项目 Release 下载安装，全程用遥控器完成，帮你发现普通应用市场没有的开源宝藏应用。",
+   "points": [
+    "聚合 GitHub 开源 TV 应用，遥控器一键浏览安装",
+    "自动匹配适合电视的版本，无需手机中转",
+    "开源无广告，持续收录新项目"
+   ],
+   "note": "应用来源为 GitHub 第三方开源项目，安装前请确认项目说明与权限；安装包约 3.1MB。",
+   "source": "GitHub · wingedpanther/openshelf",
+   "sourceUrl": "https://github.com/wingedpanther/openshelf",
+   "gh": true,
+   "repo": "wingedpanther/openshelf",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/wingedpanther/openshelf/releases/download/v0.17.0/OpenShelf-0.17.0.apk",
+     "size": 3241846
+    }
+   ],
+   "order": 72,
+   "sizeMin": 3241846,
+   "pkg": "io.github.wingedpanther.openshelf",
+   "history": [
+    {
+     "version": "0.17.0",
+     "vc": 28,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/wingedpanther/openshelf/releases/download/v0.17.0/OpenShelf-0.17.0.apk",
+       "size": 3241846
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flicky",
+   "name": "Flicky",
+   "en": "Flicky",
+   "pinyin": "flicky fdroid yingyongshichang",
+   "badge": "开源 · F-Droid 客户端",
+   "accent": "#6B7280",
+   "cats": [
+    "market"
+   ],
+   "version": "4.6.6",
+   "vc": 1071,
+   "minSdk": 23,
+   "short": "为电视遥控器优化的开源 F-Droid 客户端",
+   "desc": "Flicky 是适配 Android TV 大屏的 F-Droid 客户端，支持方向键完整操作、语音搜索、多仓库（默认启用 IzzyOnDroid），可在电视上直接浏览和安装开源应用。",
+   "points": [
+    "遥控器/手柄完整导航，界面为电视大屏优化",
+    "支持 F-Droid、IzzyOnDroid 等多个仓库",
+    "开源无广告，可直接安装和更新开源应用"
+   ],
+   "note": "部分 F-Droid 应用未针对电视适配，安装前请看说明；通用安装包，仅 4.3MB。",
+   "source": "GitHub · mlm-games/flicky",
+   "sourceUrl": "https://github.com/mlm-games/flicky",
+   "gh": true,
+   "repo": "mlm-games/flicky",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/mlm-games/flicky/releases/download/4.6.6/flicky-4.6.6-universal.apk",
+     "size": 4523359
+    }
+   ],
+   "order": 73,
+   "sizeMin": 4523359,
+   "pkg": "app.flicky",
+   "history": [
+    {
+     "version": "4.6.6",
+     "vc": 1071,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/mlm-games/flicky/releases/download/4.6.6/flicky-4.6.6-universal.apk",
+       "size": 4523359
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb_cast",
+   "name": "BB Cast 遥控助手",
+   "en": "BB Cast",
+   "pinyin": "bbcast yaokong touping chuanwenjian",
+   "badge": "源码可用 · 遥控/传应用",
+   "accent": "#FE0031",
+   "cats": [
+    "tools",
+    "cast"
+   ],
+   "version": "1.1.6",
+   "vc": 38,
+   "minSdk": 28,
+   "short": "局域网网页遥控器 · 手机推送安装 APK、远程打字",
+   "desc": "BB Cast 在电视上启动本地网页服务（端口 6688），用手机或电脑浏览器即可向电视推送安装 APK、远程输入文字、当遥控器控制方向与按键，还能查看电视屏幕截图。",
+   "points": [
+    "手机浏览器打开局域网地址即可遥控电视",
+    "推送 APK 远程安装、远程打字、方向键与音量控制",
+    "支持屏幕截图查看，无需在手机安装额外 App"
+   ],
+   "note": "需要手机/电脑与电视连接同一局域网；需 Android 9.0 及以上；源代码可用，个人非商业用途免费，商业使用需另行授权。",
+   "source": "GitHub · imbbbbb/bb-cast",
+   "sourceUrl": "https://github.com/imbbbbb/bb-cast",
+   "gh": true,
+   "repo": "imbbbbb/bb-cast",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.1.6/bb-cast-1.1.6.apk",
+     "size": 12113556
+    }
+   ],
+   "order": 74,
+   "sizeMin": 12113556,
+   "pkg": "com.bbcast.tv",
+   "history": [
+    {
+     "version": "1.1.6",
+     "vc": 38,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.1.6/bb-cast-1.1.6.apk",
+       "size": 12113556
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lean_keyboard",
+   "name": "LeanKeyboard",
+   "en": "LeanKeyboard",
+   "pinyin": "leankeyboard shurufa jianpan tv",
+   "badge": "开源 · 电视输入法",
+   "accent": "#3B82F6",
+   "cats": [
+    "tools"
+   ],
+   "version": "6.1.31",
+   "vc": 201,
+   "minSdk": 14,
+   "short": "专为电视遥控器设计的轻量输入法 · 方向键轻松打字",
+   "desc": "开源电视键盘，专为机顶盒与智能电视遥控器打造，针对方向键操作优化键盘布局，支持多语言键盘、符号与物理键盘，解决电视端搜索打字困难的问题。",
+   "points": [
+    "专为遥控器设计，方向键选字更高效",
+    "支持多语言键盘与实体键盘输入",
+    "开源轻量、兼容低版本电视，安装包仅 2.6MB"
+   ],
+   "note": "安装后可能需要在系统设置中启用并切换为当前输入法，应用内会提示设置步骤。",
+   "source": "GitHub · yuliskov/LeanKeyboard",
+   "sourceUrl": "https://github.com/yuliskov/LeanKeyboard",
+   "gh": true,
+   "repo": "yuliskov/LeanKeyboard",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/yuliskov/LeanKeyboard/releases/download/6.1.31/LeanKeyboard_v6.1.31_playstore_r.apk",
+     "size": 2753808
+    }
+   ],
+   "order": 75,
+   "sizeMin": 2753808,
+   "pkg": "org.liskovsoft.androidtv.rukeyboard",
+   "history": [
+    {
+     "version": "6.1.31",
+     "vc": 201,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/yuliskov/LeanKeyboard/releases/download/6.1.31/LeanKeyboard_v6.1.31_playstore_r.apk",
+       "size": 2753808
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zl_music",
+   "name": "ZL-Music TV",
+   "en": "ZL-Music TV",
+   "pinyin": "luoxue yinyue tv zlmusic",
+   "badge": "开源二开 · 洛雪音乐 TV",
+   "accent": "#EC4899",
+   "cats": [
+    "music"
+   ],
+   "version": "1.9.37",
+   "vc": 284001,
+   "minSdk": 21,
+   "short": "洛雪音乐生态的大屏 TV 播放器 · 流光歌词与手机扫码掌控",
+   "desc": "面向 Android TV / 电视盒子的洛雪生态大屏音乐播放器，支持流光逐字歌词、深浅主题、音乐馆与歌手页、手机扫码掌控、五大平台歌单与音源播放。",
+   "points": [
+    "专为大屏与遥控器设计，流光逐字歌词",
+    "支持手机扫码控制、歌单管理与播放列表",
+    "深色/浅色/跟随主题，客厅听歌更沉浸"
+   ],
+   "note": "第三方二开版本，非洛雪音乐官方发布；应用不直接提供音乐版权内容，需自行配置合规音源与歌单。提供 ARM64 与 ARMv7 两个安装包。",
+   "source": "GitHub · kaosZL/ZL_Musicos",
+   "sourceUrl": "https://github.com/kaosZL/ZL_Musicos",
+   "gh": true,
+   "repo": "kaosZL/ZL_Musicos",
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.37/ZL-Musicos-v1.9.37-arm64-v8a.apk",
+     "size": 17020590,
+     "label": "ARM64"
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.37/ZL-Musicos-v1.9.37-armeabi-v7a.apk",
+     "size": 16013691,
+     "label": "ARMv7"
+    }
+   ],
+   "order": 76,
+   "sizeMin": 16013691,
+   "pkg": "cn.toside.music.mobile",
+   "history": [
+    {
+     "version": "1.9.37",
+     "vc": 284001,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.37/ZL-Musicos-v1.9.37-arm64-v8a.apk",
+       "size": 17020590
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.37/ZL-Musicos-v1.9.37-armeabi-v7a.apk",
+       "size": 16013691
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meetube_tv",
+   "name": "MeeTube TV",
+   "en": "MeeTube TV",
+   "pinyin": "meetube tv youtube dianshi",
+   "badge": "开源 · 电视 YouTube",
+   "accent": "#EF4444",
+   "cats": [
+    "video"
+   ],
+   "version": "2.1.6",
+   "vc": 20106,
+   "minSdk": 22,
+   "short": "无广告的电视端 YouTube 客户端 · 毛玻璃界面、开箱即用",
+   "desc": "GitHub 上的开源 YouTube TV 客户端，界面采用清爽毛玻璃风格，无广告干扰，按下确认键即快速播放视频，支持搜索、字幕、播放列表与账号登录。",
+   "points": [
+    "无广告、干净清爽的大屏 YouTube 体验",
+    "支持搜索、字幕、播放列表与账号登录",
+    "开源适配 Android TV / Google TV / Fire TV"
+   ],
+   "note": "国内网络直连通常无法访问 YouTube，需要具备合规的国际网络环境；请遵守当地法律法规与平台条款。",
+   "source": "GitHub · yashoncode/meetube-tv",
+   "sourceUrl": "https://github.com/yashoncode/meetube-tv",
+   "gh": true,
+   "repo": "yashoncode/meetube-tv",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.1.6/MeeTubeTV.apk",
+     "size": 6992685
+    }
+   ],
+   "order": 77,
+   "sizeMin": 6992685,
+   "pkg": "io.yash.meetube.tv",
+   "history": [
+    {
+     "version": "2.1.6",
+     "vc": 20106,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.1.6/MeeTubeTV.apk",
+       "size": 6992685
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xiqu_duoduo",
+   "name": "戏曲多多 TV",
+   "en": "Xiqu Duoduo",
+   "pinyin": "xiqu duoduo xiqu opera laonian",
+   "badge": "第三方 · 戏曲",
+   "accent": "#E84A5F",
+   "cats": [
+    "video"
+   ],
+   "version": "1.0.4.0",
+   "vc": 1040,
+   "minSdk": 17,
+   "short": "中老年电视戏曲专区 · 京剧、豫剧、越剧、黄梅戏等地方戏",
+   "desc": "面向戏曲爱好者的第三方电视应用，涵盖京剧、豫剧、越剧、黄梅戏、评剧、秦腔等常见戏曲与经典唱段，界面简洁、遥控器易操作，适合家中长辈观看。",
+   "points": [
+    "京剧、豫剧、越剧、黄梅戏等常见戏曲内容",
+    "界面简洁、字号大，遥控器操作友好",
+    "兼容老电视，安装包仅 4.1MB"
+   ],
+   "note": "第三方内容应用，部分内容可能含广告或需会员，以应用内实际说明为准；安装包为 32 位 ARM 版本，仅支持兼容 32 位应用的设备。",
+   "source": "TVAPP 精选合集 · 原版",
+   "sourceUrl": "https://github.com/youhunwl/TVAPP",
+   "variants": [
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xiqu_duoduo/apk/xiqu-duoduo-1.0.4.0.apk",
+     "size": 4259670,
+     "label": "ARMv7（32 位）"
+    }
+   ],
+   "order": 78,
+   "sizeMin": 4259670,
+   "pkg": "com.duoduo.opreatv",
+   "history": [
+    {
+     "version": "1.0.4.0",
+     "vc": 1040,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7（32 位）",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xiqu_duoduo/apk/xiqu-duoduo-1.0.4.0.apk",
+       "size": 4259670
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xinghuo_live",
+   "name": "星火电视",
+   "en": "Xinghuo Live",
+   "pinyin": "xinghuo dianshi zhibo zhipin",
+   "badge": "第三方 · 电视直播",
+   "accent": "#FF4D7D",
+   "cats": [
+    "live"
+   ],
+   "version": "1.0.50",
+   "vc": 1050,
+   "minSdk": 19,
+   "short": "老牌第三方电视直播应用 · 央卫视与地方台，换台快",
+   "desc": "老牌第三方电视直播应用星火直播（星火电视），提供央视、卫视、地方台与专题频道等公开直播内容，界面直观、换台迅速，适合家中长辈日常看电视。",
+   "points": [
+    "聚合央视、卫视、地方台等公开电视频道",
+    "界面直观，长辈也能快速找到想看的台",
+    "兼容低版本安卓（Android 4.4+），约 21.7MB"
+   ],
+   "note": "直播源来自公开网络，可能随时间或地区失效；应用内可能含广告，以实际使用为准。安装包仅支持 32 位 ARMv7，64 位-only 设备无法安装。",
+   "source": "TVAPP 精选合集 · 原版",
+   "sourceUrl": "https://github.com/youhunwl/TVAPP",
+   "variants": [
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xinghuo_live/apk/xinghuo-live-1.0.50.apk",
+     "size": 22720098,
+     "label": "ARMv7（32 位）"
+    }
+   ],
+   "order": 79,
+   "sizeMin": 22720098,
+   "pkg": "com.aesq.yh",
+   "history": [
+    {
+     "version": "1.0.50",
+     "vc": 1050,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7（32 位）",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xinghuo_live/apk/xinghuo-live-1.0.50.apk",
+       "size": 22720098
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beilehu_kids",
+   "name": "贝乐虎儿歌 TV",
+   "en": "Beilehu Kids",
+   "pinyin": "beilehu erge ertong kids",
+   "badge": "第三方 · 儿童儿歌",
+   "accent": "#FFA726",
+   "cats": [
+    "kids"
+   ],
+   "version": "6.6.0",
+   "vc": 660,
+   "minSdk": 21,
+   "short": "贝乐虎儿歌电视版 · 经典儿歌、动画与启蒙内容",
+   "desc": "贝乐虎旗下面向儿童的儿歌与启蒙 TV 应用，包含热门儿歌、动画 MV、故事与早教内容，画面鲜艳、操作简单，适合低龄孩子在电视上观看。",
+   "points": [
+    "贝乐虎经典儿歌、动画与启蒙内容",
+    "专为电视大屏设计的儿童界面，遥控器易操作",
+    "支持全屏播放与儿童内容分区"
+   ],
+   "note": "第三方儿童内容应用，部分内容可能需开通会员，以应用内说明为准；请在家长陪同下使用并控制观看时长。安装包包含 ARM64/ARMv7。",
+   "source": "TVAPP 精选合集 · 原版",
+   "sourceUrl": "https://github.com/youhunwl/TVAPP",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/beilehu_kids/apk/beilehu-kids-6.6.0.apk",
+     "size": 30340827
+    }
+   ],
+   "order": 80,
+   "sizeMin": 30340827,
+   "pkg": "com.ubestkid.beilehu.android",
+   "history": [
+    {
+     "version": "6.6.0",
+     "vc": 660,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/beilehu_kids/apk/beilehu-kids-6.6.0.apk",
+       "size": 30340827
       }
      ]
     }
