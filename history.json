@@ -2,8 +2,21 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2026-12-27T19:08:49+08:00",
+  "updatedAt": "2026-12-27T19:29:49+08:00",
   "versions": [
+    {
+      "versionCode": 14,
+      "versionName": "1.2.7",
+      "publishedAt": "2026-12-27T19:29:49+08:00",
+      "size": 2825141,
+      "sha256": "492e899a3919d3c7f8828e64361efc45da2a9b8d597d6875d21e65c810db2e17",
+      "apkPath": "apk/xingmu-tv-store-1.2.7.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "新增 19 款大众常用第三方 TV 应用，目录扩至 80 款：快手TV、Ghosten Player、红果短剧 TV、你的电视 YourTV、极简TV、IPVIO Stream、APL-TV、DangoPlayer、视界 MPV、Nuvio TV、Open Shelf、Flicky、BB Cast、LeanKeyboard、ZL-Music TV、MeeTube TV、戏曲多多 TV、星火电视、贝乐虎儿歌 TV；同步 80 个已安装包名检测与自动追新规则"
+      ]
+    },
     {
       "versionCode": 13,
       "versionName": "1.2.6",
