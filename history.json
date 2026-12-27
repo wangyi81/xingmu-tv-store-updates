@@ -2,8 +2,22 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2026-12-27T16:41:00+08:00",
+  "updatedAt": "2026-12-27T19:08:49+08:00",
   "versions": [
+    {
+      "versionCode": 13,
+      "versionName": "1.2.6",
+      "publishedAt": "2026-12-27T19:08:49+08:00",
+      "size": 2291275,
+      "sha256": "329505035395a8745695bc12550d23418107d0e19bb0e97c61f38439e332ff0a",
+      "apkPath": "apk/xingmu-tv-store-1.2.6.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "重写下载引擎：分块续传 + 多镜像并发提速，下载速度更快、进度不再回到 0%",
+        "单块连接中断只补剩余部分，重试自动续传；前端进度防倒退"
+      ]
+    },
     {
       "versionCode": 12,
       "versionName": "1.2.5",

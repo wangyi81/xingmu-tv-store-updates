@@ -21,6 +21,7 @@
  *   --allow-same-version    允许重发同一个 versionCode（仅用于修正上一次发布）
  *   --dry-run               只做校验并打印结果，不写文件、不提交
  *   --no-push               写入并提交到本地仓库，但不推送到 GitHub
+ *   --no-release            只更新仓库文件，不创建 GitHub Release
  *
  * 凭据（推送时需要）：环境变量 GITHUB_TOKEN，或文件 ~/.config/xingmu/github.token
  */
@@ -57,7 +58,7 @@ const MIRRORS = [
 
 // ---------- 参数解析 ----------
 function parseArgs(argv) {
-  const out = { changelog: [], force: false, dryRun: false, noPush: false, allowSame: false };
+  const out = { changelog: [], force: false, dryRun: false, noPush: false, noRelease: false, allowSame: false };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     const next = () => {
@@ -74,6 +75,7 @@ function parseArgs(argv) {
       case '--allow-same-version': out.allowSame = true; break;
       case '--dry-run': out.dryRun = true; break;
       case '--no-push': out.noPush = true; break;
+      case '--no-release': out.noRelease = true; break;
       case '-h': case '--help': printHelp(); process.exit(0); break;
       default: fail(`未知参数: ${a}（用 --help 查看用法）`);
     }
@@ -268,11 +270,15 @@ git(['push', `https://x-access-token:${token}@github.com/${OWNER}/${REPO}.git`, 
 ok('已推送到 GitHub');
 
 // 4.5) 同步一条 GitHub Release（含 Asset APK），方便别人从 Releases 页直接下载；失败不影响客户端自更新
-try {
-  const gr = await ensureRelease(token, rel, path.join(REPO_ROOT, apkRel));
-  ok(`GitHub Releases：${gr.tag} ${gr.action} → ${gr.url}`);
-} catch (e) {
-  info(`GitHub Releases 同步失败（不影响自更新）：${e.message}`);
+if (args.noRelease) {
+  info('--no-release：跳过 GitHub Releases，仅更新仓库文件');
+} else {
+  try {
+    const gr = await ensureRelease(token, rel, path.join(REPO_ROOT, apkRel));
+    ok(`GitHub Releases：${gr.tag} ${gr.action} → ${gr.url}`);
+  } catch (e) {
+    info(`GitHub Releases 同步失败（不影响自更新）：${e.message}`);
+  }
 }
 
 // 5) 清 jsDelivr 缓存（尽力而为）
