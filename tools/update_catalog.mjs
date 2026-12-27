@@ -71,7 +71,7 @@ const HOST_DATE = new Date().toISOString().slice(0, 10);
 
 function stripV(s) { return String(s || '').trim().replace(/^[vV]/, ''); }
 function cleanVersion(tag, name) {
-  let v = stripV(tag || name || '');
+  let v = stripV(tag || name || '').replace(/^tv(?=\d)/i, '');
   // SmartTube：tag 32.99s / 名字 32.99 Stable → 32.99
   const m = /^(\d+(?:\.\d+)+)/.exec(v);
   if (m) return m[1];
@@ -87,6 +87,10 @@ function matchAsset(assets, variant, app) {
   let list = assets.filter(a => /\.apk$/i.test(a.name) && !/debug/i.test(a.name) && !/x86/i.test(a.name));
   if (app.id === 'aerial_tv') {
     const hit = list.filter(a => /^aerial-standard\.apk$/i.test(a.name));
+    if (hit.length) return hit[0];
+  }
+  if (app.id === 'halo_tv') {
+    const hit = list.filter(a => /standard\.apk$/i.test(a.name));
     if (hit.length) return hit[0];
   }
   if (app.id === 'tvbox_osc') {
@@ -347,7 +351,8 @@ async function main() {
     const ghRepo = app.repo || (gm ? gm[1] + '/' + gm[2] : '');
     try {
       let r = null, mode = '';
-      if (ghRepo && /\/releases\//.test(app.variants[0].url)) { mode = 'github-releases'; r = await checkGithubReleases(app, ghRepo); }
+      const relRepo = ((/^https:\/\/github\.com\/([^/]+)\/([^/]+)\/releases\//.exec(app.variants[0].url) || []).slice(1, 3)).join('/');
+      if (ghRepo && relRepo && relRepo === ghRepo) { mode = 'github-releases'; r = await checkGithubReleases(app, ghRepo); }
       else if (ghRepo && /\/raw\//.test(app.variants[0].url)) { mode = 'github-raw'; r = await checkGithubRaw(app, ghRepo); }
       else if (/^https:\/\/api\.yecao\.me\//.test(app.variants[0].url)) { mode = 'yecao'; r = await checkYecao(app); }
       else if (/^https:\/\/www\.dangbei\.com\/app\/tv\//.test(src)) { mode = 'dangbei'; r = await checkDangbei(app, src); }

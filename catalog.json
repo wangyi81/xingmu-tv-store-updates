@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26T08:32:51+08:00",
+ "generatedAt": "2026-12-27T08:37:38+08:00",
  "app": "com.xingmu.tvstore",
  "featured": "fongmi_tv",
  "picks": [
   "projectivy",
   "fongmi_tv",
-  "kodi",
-  "tvbro",
-  "dangbei_player",
-  "aerial_tv"
+  "yingshicang",
+  "shafa_market",
+  "tivimate",
+  "kodi"
  ],
  "cats": [
   {
@@ -30,7 +30,7 @@
   {
    "id": "launcher",
    "name": "桌面",
-   "desc": "让电视更好用的桌面与启动器"
+   "desc": "让电视更好用的桌面、启动器与屏保"
   },
   {
    "id": "cast",
@@ -1652,7 +1652,7 @@
    "cats": [
     "launcher"
    ],
-   "version": "2.36",
+   "version": "2.37",
    "vc": 199,
    "minSdk": 21,
    "short": "国人开源的极简电视桌面 · tvOS 风格、轻量流畅",
@@ -1669,14 +1669,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.36/aerial-standard.apk",
-     "size": 3277982
+     "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.37/aerial-standard.apk",
+     "size": 3279137
     }
    ],
    "order": 13,
-   "sizeMin": 3277982,
+   "sizeMin": 3279137,
    "pkg": "app.orchard.tv",
    "history": [
+    {
+     "version": "2.37",
+     "vc": 199,
+     "date": "2026-12-27",
+     "source": "github",
+     "tag": "v2.37",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.37/aerial-standard.apk",
+       "size": 3279137
+      }
+     ]
+    },
     {
      "version": "2.36",
      "vc": 199,
@@ -1813,17 +1828,16 @@
      ]
     },
     {
-     "version": "2.27",
+     "version": "2.37",
      "vc": 199,
-     "date": "2026-12-08",
-     "source": "github",
-     "tag": "v2.27",
+     "date": "2026-12-27",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.27/aerial-standard.apk",
-       "size": 3260437
+       "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.37/aerial-standard.apk",
+       "size": 3279137
       }
      ]
     },
@@ -1841,7 +1855,8 @@
       }
      ]
     }
-   ]
+   ],
+   "updatedAt": "2026-12-27"
   },
   {
    "id": "leanback_fire",
@@ -4485,6 +4500,1710 @@
        "label": "",
        "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xiaobai_file/apk/xiaobai-file-2.8.0.apk",
        "size": 6031768
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shafa_market",
+   "name": "沙发管家",
+   "en": "Shafa Market",
+   "pinyin": "shafa guanjia shichang yingyongshichang shichang",
+   "badge": "第三方 · 电视应用市场",
+   "accent": "#FF6A00",
+   "cats": [
+    "market"
+   ],
+   "version": "4.9.89",
+   "vc": 375,
+   "minSdk": 21,
+   "short": "老牌电视应用市场 · 装机必备应用、专题与安装管理",
+   "desc": "运营多年的第三方电视应用商店，拥有电视应用专题、一键安装、应用更新与卸载管理，界面为大屏遥控器设计，是很多电视盒子用户装机后的第一站。",
+   "points": [
+    "老牌电视应用市场，遥控器操作顺手",
+    "支持专题找应用、一键安装与批量更新",
+    "安装包约 12.2MB，兼容 Android 5.0 以上设备"
+   ],
+   "note": "第三方应用市场，安装应用前请确认软件来源与版权；部分应用可能因政策或下线而失效。",
+   "source": "当快软件园 · 官方原版",
+   "sourceUrl": "https://www.downkuai.com/android/138968.html",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/shafa_market/apk/shafa-market-4.9.89.apk",
+     "size": 12794537
+    }
+   ],
+   "order": 41,
+   "sizeMin": 12794537,
+   "pkg": "com.shafa.market",
+   "history": [
+    {
+     "version": "4.9.89",
+     "vc": 375,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/shafa_market/apk/shafa-market-4.9.89.apk",
+       "size": 12794537
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shafa_helper",
+   "name": "沙发助手",
+   "en": "Shafa Helper",
+   "pinyin": "shafa zhushou qingli guanli tools",
+   "badge": "第三方 · 清理管理",
+   "accent": "#4CAF50",
+   "cats": [
+    "tools"
+   ],
+   "version": "3.0.3",
+   "vc": 11,
+   "minSdk": 14,
+   "short": "沙发出品的电视清理加速助手 · 垃圾清理、应用与安装包管理",
+   "desc": "沙发管家配套的电视管理工具，支持一键清理缓存垃圾、卸载应用、管理已下载的安装包与开机启动项，体积只有 3.6MB，老电视也能流畅运行。",
+   "points": [
+    "一键深度清理缓存与卸载残留，释放电视存储",
+    "应用/安装包管理，支持批量卸载",
+    "仅 3.6MB，Android 4.0 以上老电视可用"
+   ],
+   "note": "清理前会展示可清理项目；卸载系统应用需要谨慎，普通用户建议只清理缓存与残留文件。",
+   "source": "当快软件园 · 官方原版",
+   "sourceUrl": "https://www.downkuai.com/android/139573.html",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/shafa_helper/apk/shafa-helper-3.0.3.apk",
+     "size": 3773060
+    }
+   ],
+   "order": 42,
+   "sizeMin": 3773060,
+   "pkg": "com.shafa.helper",
+   "history": [
+    {
+     "version": "3.0.3",
+     "vc": 11,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/shafa_helper/apk/shafa-helper-3.0.3.apk",
+       "size": 3773060
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huan_tv_helper",
+   "name": "欢视助手",
+   "en": "Huan TV Helper",
+   "pinyin": "huanshi zhushou anzhuang yingyong jiuyuan",
+   "badge": "第三方 · 安装助手",
+   "accent": "#2196F3",
+   "cats": [
+    "market",
+    "tools"
+   ],
+   "version": "6.0.2g_1",
+   "vc": 302010090,
+   "minSdk": 17,
+   "short": "欢视网出品的电视装机助手 · 找应用、装应用、管理安装包",
+   "desc": "欢视网旗下电视应用安装与分发工具，提供应用下载、U 盘安装、手机推送安装包、应用管理和更新提醒，适合电视端日常装软件与维护。",
+   "points": [
+    "应用下载 + 手机推送安装包，装软件更省事",
+    "自动识别 U 盘/本地安装包，统一管理",
+    "适配 Android 4.2 以上电视与盒子"
+   ],
+   "note": "第三方应用分发工具，安装包来自公开渠道；请仅安装合法合规的应用。",
+   "source": "当快软件园 · 官方原版",
+   "sourceUrl": "https://www.downkuai.com/android/116952.html",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/huan_tv_helper/apk/huan-tv-helper-6.0.2g_1.apk",
+     "size": 7594001
+    }
+   ],
+   "order": 43,
+   "sizeMin": 7594001,
+   "pkg": "tv.huan.tvhelper",
+   "history": [
+    {
+     "version": "6.0.2g_1",
+     "vc": 302010090,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/huan_tv_helper/apk/huan-tv-helper-6.0.2g_1.apk",
+       "size": 7594001
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app_manager",
+   "name": "应用管家",
+   "en": "App Manager TV",
+   "pinyin": "yingyong guanjia guanli tiqu anzhuangbao",
+   "badge": "第三方 · 应用管理",
+   "accent": "#00BFA5",
+   "cats": [
+    "tools"
+   ],
+   "version": "1.9.1",
+   "vc": 1910,
+   "minSdk": 17,
+   "short": "电视应用管理神器 · 提取安装包、文件传输、手机传电视",
+   "desc": "很受欢迎的电视端应用与文件管理工具：可以把已装应用提取成 APK 备份到 U 盘，管理安装包、卸载应用，还能用同一局域网从手机或电脑传文件到电视。",
+   "points": [
+    "一键提取已装应用为 APK，备份/分享给其他电视",
+    "安装包管理、批量卸载与存储清理",
+    "浏览器或手机扫码传输文件，无需数据线"
+   ],
+   "note": "提取与分享安装包请遵守软件许可与版权，勿用于传播破解或盗版应用。",
+   "source": "TVAPP 精选合集 · 原版",
+   "sourceUrl": "https://github.com/youhunwl/TVAPP",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/app_manager/apk/app-manager-1.9.1.apk",
+     "size": 18459408
+    }
+   ],
+   "order": 44,
+   "sizeMin": 18459408,
+   "pkg": "com.yunpan.appmanage",
+   "history": [
+    {
+     "version": "1.9.1",
+     "vc": 1910,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/app_manager/apk/app-manager-1.9.1.apk",
+       "size": 18459408
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es_file_tv",
+   "name": "ES文件浏览器 TV版",
+   "en": "ES File Explorer TV",
+   "pinyin": "es wenjian liulanqi files tvs",
+   "badge": "第三方 · 文件管理",
+   "accent": "#0582E9",
+   "cats": [
+    "tools"
+   ],
+   "version": "4.4.3.9",
+   "vc": 10355,
+   "minSdk": 19,
+   "short": "老牌电视文件管理器 · U 盘、局域网、网盘与安装包管理",
+   "desc": "经典电视文件管理神器：自动分类视频、音乐、图片、安装包，支持 U 盘/SD 卡、局域网共享（SMB/FTP）、主流网盘与远程管理，遥控器操作成熟。",
+   "points": [
+    "U 盘、局域网共享、FTP、网盘统一管理",
+    "视频/音乐/安装包自动分类，一键安装 APK",
+    "支持遥控器操作，电视端常青树"
+   ],
+   "note": "免费版含少量推广与推荐位，可在设置中关闭推荐；网盘/局域网功能需要相应账号或同一网络。",
+   "source": "当快软件园 · 官方原版",
+   "sourceUrl": "https://www.downkuai.com/android/115113.html",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/es-file-tv-4.4.3.9.apk",
+     "size": 66780912
+    }
+   ],
+   "order": 45,
+   "sizeMin": 66780912,
+   "pkg": "com.estrongs.android.pop",
+   "history": [
+    {
+     "version": "4.4.3.9",
+     "vc": 10355,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/es-file-tv-4.4.3.9.apk",
+       "size": 66780912
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xplore",
+   "name": "X-plore 文件管理器",
+   "en": "X-plore File Manager",
+   "pinyin": "xplore xplore wenjian guanliqi files",
+   "badge": "第三方 · 文件管理",
+   "accent": "#FFC107",
+   "cats": [
+    "tools"
+   ],
+   "version": "4.35.15",
+   "vc": 43515,
+   "minSdk": 23,
+   "short": "双栏电视文件管理器 · 局域网/SMB/FTP/云盘一把抓",
+   "desc": "口碑极佳的双窗口文件管理器，支持电视遥控器操作：本地与 U 盘、SMB 局域网、FTP、WebDAV 和主流云盘双栏对照管理，支持压缩包、批量操作和文件搜索。",
+   "points": [
+    "双栏界面，遥控器在本地与局域网/网盘间拖拽复制",
+    "支持 SMB、FTP、WebDAV、云盘与压缩包",
+    "免费版功能完整，无广告弹窗，约 14.8MB"
+   ],
+   "note": "访问局域网或网盘需要自备地址/账号；部分高级功能（如加密、媒体扩展）可按需在官方渠道升级。",
+   "source": "Lonely Cat Games 官网",
+   "sourceUrl": "https://www.lonelycatgames.com/?app=xplore",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xplore/apk/xplore-4.35.15.apk",
+     "size": 15550489
+    }
+   ],
+   "order": 46,
+   "sizeMin": 15550489,
+   "pkg": "com.lonelycatgames.Xplore",
+   "history": [
+    {
+     "version": "4.35.15",
+     "vc": 43515,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xplore/apk/xplore-4.35.15.apk",
+       "size": 15550489
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baike_browser",
+   "name": "百科浏览器 TV版",
+   "en": "Baike Browser TV",
+   "pinyin": "baike liulanqi browser yingyong",
+   "badge": "第三方 · 电视浏览器",
+   "accent": "#E53935",
+   "cats": [
+    "tools"
+   ],
+   "version": "3.6",
+   "vc": 17,
+   "minSdk": 17,
+   "short": "清爽无广告的电视浏览器 · 支持遥控器与网页视频",
+   "desc": "专为电视大屏与遥控器打造的轻量浏览器，界面简洁无广告，支持地址栏/收藏夹/多标签、网页视频全屏与广告拦截，可配合鼠标模式浏览普通网页。",
+   "points": [
+    "遥控器友好：方向键选元素，确认键点击",
+    "网页视频可全屏播放，支持广告拦截",
+    "轻量约 19.6MB，适合电视端浏览与下载"
+   ],
+   "note": "部分网页依赖新版 WebView 或登录/播放器组件，若页面打不开可安装系统 WebView 更新或改用 TV Bro。",
+   "source": "当快软件园 · 官方原版",
+   "sourceUrl": "https://www.downkuai.com/android/112244.html",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/baike-browser-3.6.apk",
+     "size": 20570401
+    }
+   ],
+   "order": 47,
+   "sizeMin": 20570401,
+   "pkg": "org.yy.cast.tv",
+   "history": [
+    {
+     "version": "3.6",
+     "vc": 17,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/baike-browser-3.6.apk",
+       "size": 20570401
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "screen_test",
+   "name": "电视屏幕大师",
+   "en": "TV Screen Master",
+   "pinyin": "dianshi pingmu dashi hangmu jiance huaping",
+   "badge": "第三方 · 屏幕检测",
+   "accent": "#009688",
+   "cats": [
+    "tools"
+   ],
+   "version": "2.3.0",
+   "vc": 30,
+   "minSdk": 14,
+   "short": "电视/盒子屏幕检测工具 · 坏点、色彩、灰阶、漏光一测便知",
+   "desc": "装机验货与排查显示问题的小工具，提供纯色坏点检测、色彩/灰阶/对比度测试、分辨率校验与屏幕老化检查，新电视验机或画面偏色时很好用。",
+   "points": [
+    "纯红绿蓝白黑纯色检测坏点、亮点",
+    "灰阶/色彩/对比度/清晰度测试",
+    "仅 6.1MB，无联网权限诉求"
+   ],
+   "note": "检测时建议在全屏状态下用遥控器逐项切换；发现屏幕问题请及时联系售后。",
+   "source": "TVAPP 精选合集 · 原版",
+   "sourceUrl": "https://github.com/youhunwl/TVAPP",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/screen_test/apk/tv-screen-master-2.3.0.apk",
+     "size": 6415413
+    }
+   ],
+   "order": 48,
+   "sizeMin": 6415413,
+   "pkg": "com.tv.screenmaster",
+   "history": [
+    {
+     "version": "2.3.0",
+     "vc": 30,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/screen_test/apk/tv-screen-master-2.3.0.apk",
+       "size": 6415413
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swiftlink_tv",
+   "name": "雨燕投屏 TV版",
+   "en": "Swiftlink TV",
+   "pinyin": "yuyan touping 1001tvs caipin",
+   "badge": "第三方 · 投屏",
+   "accent": "#7C4DFF",
+   "cats": [
+    "cast"
+   ],
+   "version": "2.20.12.8",
+   "vc": 202001208,
+   "minSdk": 23,
+   "short": "老牌第三方电视投屏接收端 · 手机/电脑/相册/镜像都能投",
+   "desc": "雨燕投屏（国际版 1001 TVs）电视接收端，支持手机和电脑投屏到大屏：应用投屏、视频/音乐/相册、相册回忆、镜像投屏与电脑远程控制，连接稳定。",
+   "points": [
+    "手机/电脑投屏到电视，支持相册与视频",
+    "镜像投屏、远程遥控与白板演示",
+    "自动发现同一 Wi-Fi 下的电视，安装后即用"
+   ],
+   "note": "手机和电视需连接同一 Wi-Fi；部分系统镜像功能需在手机安装对应雨燕投屏 App。",
+   "source": "当快软件园 · 官方原版",
+   "sourceUrl": "https://www.downkuai.com/android/115723.html",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/swiftlink-tv-2.20.12.8.apk",
+     "size": 24529988
+    }
+   ],
+   "order": 49,
+   "sizeMin": 24529988,
+   "pkg": "com.nero.swiftlink.mirror.tv",
+   "history": [
+    {
+     "version": "2.20.12.8",
+     "vc": 202001208,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/swiftlink-tv-2.20.12.8.apk",
+       "size": 24529988
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aptoide_tv",
+   "name": "Aptoide TV",
+   "en": "Aptoide TV",
+   "pinyin": "aptoide aptoideTV yingyongshichang shichang",
+   "badge": "第三方 · 国际应用市场",
+   "accent": "#FD7E14",
+   "cats": [
+    "market"
+   ],
+   "version": "5.1.3",
+   "vc": 542,
+   "minSdk": 17,
+   "short": "国际知名第三方电视应用市场 · 海外 TV 应用下载",
+   "desc": "海外电视端知名的第三方应用商店 Aptoide TV，提供大量不预装在大陆电视商店里的 TV/大屏应用与版本选择，支持电视遥控器界面与安装管理。",
+   "points": [
+    "国际 TV 应用丰富，可补足国内商店缺少的海外 App",
+    "专为电视/盒子设计的遥控器界面",
+    "免费，安装后可自行管理已装应用"
+   ],
+   "note": "服务器在海外，国内网络打开可能较慢；部分应用需要 Google 服务或海外账号，请按需安装。",
+   "source": "当快软件园 · 官方原版",
+   "sourceUrl": "https://www.downkuai.com/android/172747.html",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/aptoide_tv/apk/aptoide-tv-5.1.3.apk",
+     "size": 12055830
+    }
+   ],
+   "order": 50,
+   "sizeMin": 12055830,
+   "pkg": "cm.aptoidetv.pt",
+   "history": [
+    {
+     "version": "5.1.3",
+     "vc": 542,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/aptoide_tv/apk/aptoide-tv-5.1.3.apk",
+       "size": 12055830
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yingshicang",
+   "name": "影视仓",
+   "en": "Yingshicang",
+   "pinyin": "yingshicang yingshi cang tvbox shell",
+   "badge": "第三方 · TVBox 影视",
+   "accent": "#FF7043",
+   "cats": [
+    "video",
+    "live"
+   ],
+   "version": "6.2.19",
+   "vc": 205,
+   "minSdk": 23,
+   "short": "热门 TVBox 影视空壳 · 支持多仓库点播与直播源",
+   "desc": "国内人气很高的 TVBox 影视盒子客户端，本身不预置片源：可自行配置影视仓库、点播接口和直播源，支持影视搜索、多线路播放、收藏与电视直播。",
+   "points": [
+    "支持点播仓库、直播订阅与多线路播放",
+    "大屏影视墙与遥控器深度适配，资源多、更新快",
+    "也支持存储配置与自建接口，灵活度高"
+   ],
+   "note": "纯播放壳，不内置任何影视/直播源；仓库、接口与直播源需自行配置并自行保证来源合法合规。",
+   "source": "TVAPP 精选合集 · 原版",
+   "sourceUrl": "https://github.com/youhunwl/TVAPP",
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/yingshicang-6.2.19-arm64.apk",
+     "size": 50280051
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/yingshicang-6.2.19-armv7.apk",
+     "size": 41977147
+    }
+   ],
+   "order": 51,
+   "sizeMin": 41977147,
+   "pkg": "com.huawei.himovceie",
+   "history": [
+    {
+     "version": "6.2.19",
+     "vc": 205,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "",
+       "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/yingshicang-6.2.19-arm64.apk",
+       "size": 50280051
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "",
+       "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/yingshicang-6.2.19-armv7.apk",
+       "size": 41977147
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ku9_live",
+   "name": "酷9直播",
+   "en": "Ku9 Live",
+   "pinyin": "ku9 kujiu zhibo iptv kongke",
+   "badge": "第三方 · IPTV 空壳",
+   "accent": "#1E88E5",
+   "cats": [
+    "video",
+    "live"
+   ],
+   "version": "2.0.4",
+   "vc": 17,
+   "minSdk": 21,
+   "short": "轻量 IPTV 直播播放器 · 导入订阅源看央视/卫视/自定义频道",
+   "desc": "酷9直播是近年流行的 IPTV 直播空壳，界面清爽、换台快，支持导入 m3u/TXT 订阅、频道分组、回看与自定义图标，适合自己维护直播源的用户。",
+   "points": [
+    "支持 m3u/TXT 订阅与频道收藏、分组管理",
+    "遥控器换台快，支持回看/时移（取决于源）",
+    "空壳无捆绑，直播源完全掌握在自己手里"
+   ],
+   "note": "空壳，不内置直播源；需自行准备合法授权的直播订阅，公开网络抓取的直播源可能随时失效或存在版权风险。",
+   "source": "TVAPP 精选合集 · 原版",
+   "sourceUrl": "https://github.com/youhunwl/TVAPP",
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/ku9-live-2.0.4-arm64.apk",
+     "size": 34781366
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/ku9-live-2.0.4-armv7.apk",
+     "size": 39771122
+    }
+   ],
+   "order": 52,
+   "sizeMin": 34781366,
+   "pkg": "com.player.ku9",
+   "history": [
+    {
+     "version": "2.0.4",
+     "vc": 17,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "",
+       "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/ku9-live-2.0.4-arm64.apk",
+       "size": 34781366
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "",
+       "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/ku9-live-2.0.4-armv7.apk",
+       "size": 39771122
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tivimate",
+   "name": "TiviMate IPTV Player",
+   "en": "TiviMate",
+   "pinyin": "tivimate iptv zhibo bo fangqi",
+   "badge": "第三方 · IPTV 播放器",
+   "accent": "#2F6BFF",
+   "cats": [
+    "video",
+    "live"
+   ],
+   "version": "6.0.0",
+   "vc": 1000006002,
+   "minSdk": 24,
+   "short": "国际口碑第一梯队 IPTV 播放器 · 多源、收藏、回看与电视指南",
+   "desc": "全球广泛使用的 IPTV 播放器，界面像传统电视指南：支持多个播放列表、电子节目单 EPG、频道收藏与分组、画中画、回看与家长控制，遥控器体验优秀。",
+   "points": [
+    "优雅的电视指南式 EPG 与频道列表",
+    "多播放列表同步、收藏、隐藏频道、回看",
+    "支持 m3u 订阅/Xtream Codes，播放流畅"
+   ],
+   "note": "需自行准备合法的 IPTV 订阅源；部分高级功能（多源/录制等）需要 TiviMate 官方 Premium 订阅。",
+   "source": "TiviMate 官网",
+   "sourceUrl": "https://tivimate.com",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/tivimate-6.0.0.apk",
+     "size": 22224304
+    }
+   ],
+   "order": 53,
+   "sizeMin": 22224304,
+   "pkg": "ar.tvplayer.tv",
+   "history": [
+    {
+     "version": "6.0.0",
+     "vc": 1000006002,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/tivimate-6.0.0.apk",
+       "size": 22224304
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xiaowei_live",
+   "name": "小薇直播",
+   "en": "Xiaowei Live",
+   "pinyin": "xiaowei zhibo dianshitv zhibo",
+   "badge": "第三方 · 电视直播",
+   "accent": "#00B0FF",
+   "cats": [
+    "video",
+    "live"
+   ],
+   "version": "2.8.0.5",
+   "vc": 28005,
+   "minSdk": 15,
+   "short": "老牌第三方电视直播 · 央视卫视、节目单与自定义直播源",
+   "desc": "电视端多年常青的直播软件，打开即看央视、卫视及地方频道，支持节目单、频道收藏、画面比例/解码切换，也支持导入自定义直播源，老电视兼容性好。",
+   "points": [
+    "打开即看，遥控器数字键换台顺手",
+    "支持节目单、收藏、画面比例与硬/软解切换",
+    "兼容 Android 4.0+ 老电视，安装包不大"
+   ],
+   "note": "默认频道来自公开网络，可能随网络变化失效；请优先切换到合法授权源，仅用于个人学习与合规收视。",
+   "source": "当快软件园 · 官方原版",
+   "sourceUrl": "https://www.downkuai.com/android/132341.html",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xiaowei_live/apk/xiaowei-live-2.8.0.5.apk",
+     "size": 18627283
+    }
+   ],
+   "order": 54,
+   "sizeMin": 18627283,
+   "pkg": "com.vst.live",
+   "history": [
+    {
+     "version": "2.8.0.5",
+     "vc": 28005,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/xiaowei_live/apk/xiaowei-live-2.8.0.5.apk",
+       "size": 18627283
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qianxun_live",
+   "name": "千寻直播",
+   "en": "Qianxun Live",
+   "pinyin": "qianxun zhibo zhibotv",
+   "badge": "第三方 · 电视直播",
+   "accent": "#00BCD4",
+   "cats": [
+    "video",
+    "live"
+   ],
+   "version": "1.1.5",
+   "vc": 16,
+   "minSdk": 19,
+   "short": "轻量清爽的第三方电视直播 · 多线路换台快",
+   "desc": "小巧干净的电视直播工具，聚合央视、卫视、地方台等公开直播线路，启动快、换台快，支持线路切换与收藏，适合配置不高的电视盒子。",
+   "points": [
+    "安装包仅约 7.4MB，启动与换台迅速",
+    "支持多线路自动切换与频道收藏",
+    "界面简单，老人也能直接使用"
+   ],
+   "note": "直播源来自公开网络，可能随时间失效或调整；请使用合法合规来源，遇到失效可切换其他直播 App。",
+   "source": "TVAPP 精选合集 · 原版",
+   "sourceUrl": "https://github.com/youhunwl/TVAPP",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/qianxun_live/apk/qianxun-live-1.1.5.apk",
+     "size": 7802273
+    }
+   ],
+   "order": 55,
+   "sizeMin": 7802273,
+   "pkg": "com.tv.qx",
+   "history": [
+    {
+     "version": "1.1.5",
+     "vc": 16,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/qianxun_live/apk/qianxun-live-1.1.5.apk",
+       "size": 7802273
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mytv_tv",
+   "name": "我的电视",
+   "en": "MyTV Live",
+   "pinyin": "wode dianshi wodetv zhibo tv",
+   "badge": "第三方 · 开源直播",
+   "accent": "#00A8E8",
+   "cats": [
+    "video",
+    "live"
+   ],
+   "version": "2.2.7",
+   "vc": 2,
+   "minSdk": 21,
+   "short": "GitHub 热门开源电视直播 · 现代大屏界面、公开直播源",
+   "desc": "开源项目 yaoxieyoulei/mytv-android 的大屏电视版，主打央视/卫视等公开直播频道，界面现代清爽、支持频道列表与节目单，持续在 GitHub 更新。",
+   "points": [
+    "开源免费、无广告，界面为 TV 大屏设计",
+    "支持央视/卫视等公开频道与自定义直播源",
+    "GitHub 持续维护，安装包仅 4.5MB"
+   ],
+   "note": "直播源来自公开网络，可能随时间和地区变化失效；请遵守当地版权与收视规定。",
+   "source": "GitHub · yaoxieyoulei/mytv-android",
+   "sourceUrl": "https://github.com/yaoxieyoulei/mytv-android",
+   "gh": true,
+   "repo": "yaoxieyoulei/mytv-android",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/yaoxieyoulei/mytv-android/releases/download/tv2.2.7/mytv-android-tv-2.2.7-all-sdk21.apk",
+     "size": 4662772
+    }
+   ],
+   "order": 56,
+   "sizeMin": 4662772,
+   "pkg": "top.yogiczy.mytv.tv",
+   "history": [
+    {
+     "version": "1.4.4",
+     "vc": 2,
+     "date": "2024-08-15",
+     "source": "github",
+     "tag": "v1.4.4",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/yaoxieyoulei/mytv-android/releases/download/v1.4.4/mytv-android-1.4.4.apk",
+       "size": 4103494
+      }
+     ]
+    },
+    {
+     "version": "1.4.3",
+     "vc": 2,
+     "date": "2024-08-01",
+     "source": "github",
+     "tag": "v1.4.3",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/yaoxieyoulei/mytv-android/releases/download/v1.4.3/mytv-android-1.4.3.apk",
+       "size": 3856355
+      }
+     ]
+    },
+    {
+     "version": "2.2.7",
+     "vc": 2,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/yaoxieyoulei/mytv-android/releases/download/tv2.2.7/mytv-android-tv-2.2.7-all-sdk21.apk",
+       "size": 4662772
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emby_tv",
+   "name": "Emby for Android TV",
+   "en": "Emby TV",
+   "pinyin": "emby nas yingyin meitiku tiyan",
+   "badge": "第三方 · 媒体库",
+   "accent": "#52B54B",
+   "cats": [
+    "player"
+   ],
+   "version": "2.5.14g",
+   "vc": 251400,
+   "minSdk": 24,
+   "short": "自建 Emby 媒体服务器官方电视客户端 · NAS 家庭影院",
+   "desc": "Emby 官方 Android TV 客户端，用于连接你自己搭建或购买的 Emby 服务器：自动转码、海报墙、字幕、多用户、直播电视与音乐播放，是 NAS 家庭影院标配。",
+   "points": [
+    "专为 Android TV 优化的 10 尺海报墙界面",
+    "支持自建 Emby 服务器、实时转码与多音轨字幕",
+    "还支持家庭共享、儿童限制与媒体库搜索"
+   ],
+   "note": "本身是客户端，不提供服务内容；需要自备 Emby 服务器地址和账号，部分高级功能依赖 Emby Premiere。",
+   "source": "Emby 官网 · 官方原版",
+   "sourceUrl": "https://emby.media/emby-for-android-tv.html",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/emby-tv-2.5.14g-official.apk",
+     "size": 57350378
+    }
+   ],
+   "order": 57,
+   "sizeMin": 57350378,
+   "pkg": "tv.emby.embyatv",
+   "history": [
+    {
+     "version": "2.5.14g",
+     "vc": 251400,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/wangyi81/xingmu-tv-store-updates/releases/download/app-assets-1.2.5/emby-tv-2.5.14g-official.apk",
+       "size": 57350378
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lemuroid",
+   "name": "Lemuroid",
+   "en": "Lemuroid",
+   "pinyin": "lemuroid moniqi emulator youxi",
+   "badge": "第三方 · 开源模拟器",
+   "accent": "#43A047",
+   "cats": [
+    "game"
+   ],
+   "version": "1.17.0",
+   "vc": 252,
+   "minSdk": 23,
+   "short": "开源多合一游戏模拟器前端 · 一个应用玩遍经典主机",
+   "desc": "GitHub 星标 4.6k+ 的开源多平台模拟器，基于 LibRetro 内核，支持 NES、SNES、GB/GBC/GBA、N64、PS1、PSP、NDS、街机等大量经典主机，自动扫描游戏封面与存档。",
+   "points": [
+    "一个 App 覆盖红白机到 PSP 等经典平台",
+    "自动识别游戏、封面墙、金手指与存档管理",
+    "开源免费无广告，支持蓝牙/USB 手柄"
+   ],
+   "note": "不包含游戏 ROM，需自行导入你合法拥有的游戏备份；请勿下载和传播盗版游戏。",
+   "source": "GitHub · Swordfish90/Lemuroid",
+   "sourceUrl": "https://github.com/Swordfish90/Lemuroid",
+   "gh": true,
+   "repo": "Swordfish90/Lemuroid",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.17.0/lemuroid-app-free-dynamic-release.apk",
+     "size": 11985230
+    }
+   ],
+   "order": 58,
+   "sizeMin": 11985230,
+   "pkg": "com.swordfish.lemuroid",
+   "history": [
+    {
+     "version": "1.17.0",
+     "vc": 252,
+     "date": "2026-04-21",
+     "source": "github",
+     "tag": "1.17.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.17.0/lemuroid-app-free-dynamic-release.apk",
+       "size": 11985230
+      }
+     ]
+    },
+    {
+     "version": "1.16.2",
+     "vc": 252,
+     "date": "2024-10-22",
+     "source": "github",
+     "tag": "1.16.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.16.2/lemuroid-app-free-dynamic-release.apk",
+       "size": 11385892
+      }
+     ]
+    },
+    {
+     "version": "1.16.1",
+     "vc": 252,
+     "date": "2024-07-02",
+     "source": "github",
+     "tag": "1.16.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.16.1/lemuroid-app-free-dynamic-release.apk",
+       "size": 11353642
+      }
+     ]
+    },
+    {
+     "version": "1.16.0",
+     "vc": 252,
+     "date": "2024-06-30",
+     "source": "github",
+     "tag": "1.16.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.16.0/lemuroid-app-free-dynamic-release.apk",
+       "size": 11353259
+      }
+     ]
+    },
+    {
+     "version": "1.15.0",
+     "vc": 252,
+     "date": "2023-03-23",
+     "source": "github",
+     "tag": "1.15.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.15.0/lemuroid-app-free-dynamic-release.apk",
+       "size": 12235832
+      }
+     ]
+    },
+    {
+     "version": "1.14.2",
+     "vc": 252,
+     "date": "2022-09-19",
+     "source": "github",
+     "tag": "1.14.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.14.2/lemuroid-app-free-dynamic-release.apk",
+       "size": 11913575
+      }
+     ]
+    },
+    {
+     "version": "1.14.1",
+     "vc": 252,
+     "date": "2022-07-17",
+     "source": "github",
+     "tag": "1.14.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.14.1/lemuroid-app-free-dynamic-release.apk",
+       "size": 11888281
+      }
+     ]
+    },
+    {
+     "version": "1.14.0",
+     "vc": 252,
+     "date": "2022-07-12",
+     "source": "github",
+     "tag": "1.14.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.14.0/lemuroid-app-free-dynamic-release.apk",
+       "size": 11888283
+      }
+     ]
+    },
+    {
+     "version": "1.13.3",
+     "vc": 252,
+     "date": "2022-05-28",
+     "source": "github",
+     "tag": "1.13.3",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.13.3/lemuroid-app-free-dynamic-release.apk",
+       "size": 11738914
+      }
+     ]
+    },
+    {
+     "version": "1.13.2",
+     "vc": 252,
+     "date": "2022-04-28",
+     "source": "github",
+     "tag": "1.13.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.13.2/lemuroid-app-free-dynamic-release.apk",
+       "size": 11696131
+      }
+     ]
+    },
+    {
+     "version": "1.17.0",
+     "vc": 252,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Swordfish90/Lemuroid/releases/download/1.17.0/lemuroid-app-free-dynamic-release.apk",
+       "size": 11985230
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gentv",
+   "name": "GenTV 桌面",
+   "en": "GenTV Launcher",
+   "pinyin": "gentv zhuomian launcher kaiping",
+   "badge": "第三方 · 开源桌面",
+   "accent": "#5B8DEF",
+   "cats": [
+    "launcher"
+   ],
+   "version": "3.7.37",
+   "vc": 59,
+   "minSdk": 17,
+   "short": "开源无广告电视桌面 · 手机扫码装应用、清理预装与遥控",
+   "desc": "GitHub 近 2k 星的开源电视桌面：界面清爽无广告，支持手机扫码安装 APK、清理预装应用、手机遥控器、壁纸屏保与小组件，内存占用低，老电视也能流畅用。",
+   "points": [
+    "开源免费无广告，界面简洁、占内存小",
+    "手机扫码即可给电视装应用/遥控/清理预装",
+    "支持壁纸、屏保、时钟与常用桌面小组件"
+   ],
+   "note": "首次使用可按提示设置为默认桌面；清理预装应用前请确认不会影响系统关键功能。",
+   "source": "GitHub · Elaine-Lynn/GenTV",
+   "sourceUrl": "https://github.com/Elaine-Lynn/GenTV",
+   "gh": true,
+   "repo": "Elaine-Lynn/GenTV",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.37/gentv-tv-v3.7.37-code59.apk",
+     "size": 8175903
+    }
+   ],
+   "order": 59,
+   "sizeMin": 8175903,
+   "pkg": "com.gentv.tv",
+   "history": [
+    {
+     "version": "3.7.37",
+     "vc": 59,
+     "date": "2026-12-23",
+     "source": "github",
+     "tag": "v3.7.37",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.37/gentv-tv-v3.7.37-code59.apk",
+       "size": 8175903
+      }
+     ]
+    },
+    {
+     "version": "3.7.36",
+     "vc": 59,
+     "date": "2026-12-21",
+     "source": "github",
+     "tag": "v3.7.36",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.36/gentv-tv-v3.7.36-code58.apk",
+       "size": 8115731
+      }
+     ]
+    },
+    {
+     "version": "3.7.35",
+     "vc": 59,
+     "date": "2026-12-17",
+     "source": "github",
+     "tag": "v3.7.35",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.35/gentv-tv-v3.7.35-code57.apk",
+       "size": 8096203
+      }
+     ]
+    },
+    {
+     "version": "3.7.34",
+     "vc": 59,
+     "date": "2026-12-17",
+     "source": "github",
+     "tag": "v3.7.34",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.34/gentv-tv-v3.7.34-code56.apk",
+       "size": 8091000
+      }
+     ]
+    },
+    {
+     "version": "3.7.33",
+     "vc": 59,
+     "date": "2026-12-16",
+     "source": "github",
+     "tag": "v3.7.33",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.33/gentv-tv-v3.7.33-code55.apk",
+       "size": 7857092
+      }
+     ]
+    },
+    {
+     "version": "3.7.32",
+     "vc": 59,
+     "date": "2026-12-15",
+     "source": "github",
+     "tag": "v3.7.32",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.32/gentv-tv-v3.7.32-code54.apk",
+       "size": 7830226
+      }
+     ]
+    },
+    {
+     "version": "3.7.31",
+     "vc": 59,
+     "date": "2026-12-14",
+     "source": "github",
+     "tag": "v3.7.31",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.31/gentv-tv-v3.7.31-code53.apk",
+       "size": 6243261
+      }
+     ]
+    },
+    {
+     "version": "3.7.30",
+     "vc": 59,
+     "date": "2026-12-11",
+     "source": "github",
+     "tag": "v3.7.30",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.30/gentv-tv-v3.7.30-code52.apk",
+       "size": 6237778
+      }
+     ]
+    },
+    {
+     "version": "3.7.29",
+     "vc": 59,
+     "date": "2026-12-09",
+     "source": "github",
+     "tag": "v3.7.29",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.29/gentv-tv-v3.7.29-code51.apk",
+       "size": 6193395
+      }
+     ]
+    },
+    {
+     "version": "3.7.28",
+     "vc": 59,
+     "date": "2026-12-08",
+     "source": "github",
+     "tag": "v3.7.28",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.28/gentv-tv-v3.7.28-code50.apk",
+       "size": 5617526
+      }
+     ]
+    },
+    {
+     "version": "3.7.37",
+     "vc": 59,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.37/gentv-tv-v3.7.37-code59.apk",
+       "size": 8175903
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "halo_tv",
+   "name": "HaloTV",
+   "en": "HaloTV Launcher",
+   "pinyin": "halotv zhuomian launcher hanging",
+   "badge": "第三方 · 开源桌面",
+   "accent": "#6C63FF",
+   "cats": [
+    "launcher"
+   ],
+   "version": "5.4",
+   "vc": 443,
+   "minSdk": 21,
+   "short": "颜值与实用兼备的开源电视桌面 · 自定义底栏、天气与音乐卡片",
+   "desc": "GitHub 热门开源电视桌面（Aerial 系），支持自定义底栏、动态壁纸、天气、音乐卡片、控制中心与手机助手，界面精致且无广告，能让电视开机直接进入舒适大屏桌面。",
+   "points": [
+    "无广告开机桌面，支持自定义底栏与图标",
+    "内置天气、音乐播放卡片、控制中心与屏保",
+    "持续开源更新，手机助手可远程管理"
+   ],
+   "note": "首次使用需在系统设置中把 HaloTV 设为默认主屏幕；安装标准版即可，无需刷机。",
+   "source": "GitHub · Null9797/halo-tv",
+   "sourceUrl": "https://github.com/Null9797/halo-tv",
+   "gh": true,
+   "repo": "Null9797/halo-tv",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk",
+     "size": 6705401
+    }
+   ],
+   "order": 60,
+   "sizeMin": 6705401,
+   "pkg": "app.halotv.launcher",
+   "history": [
+    {
+     "version": "5.4",
+     "vc": 443,
+     "date": "2026-12-26",
+     "source": "github",
+     "tag": "v5.4-halo",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk",
+       "size": 6705401
+      }
+     ]
+    },
+    {
+     "version": "5.3",
+     "vc": 443,
+     "date": "2026-12-23",
+     "source": "github",
+     "tag": "v5.3-halo",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-standard.apk",
+       "size": 6432206
+      }
+     ]
+    },
+    {
+     "version": "5.2",
+     "vc": 443,
+     "date": "2026-12-20",
+     "source": "github",
+     "tag": "v5.2-halo",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-standard.apk",
+       "size": 6079004
+      }
+     ]
+    },
+    {
+     "version": "5.1",
+     "vc": 443,
+     "date": "2026-12-20",
+     "source": "github",
+     "tag": "v5.1-halo",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Null9797/halo-tv/releases/download/v5.1-halo/HaloTV-5.1-standard.apk",
+       "size": 6065150
+      }
+     ]
+    },
+    {
+     "version": "5.0",
+     "vc": 443,
+     "date": "2026-12-18",
+     "source": "github",
+     "tag": "v5.0-halo",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-standard.apk",
+       "size": 6588602
+      }
+     ]
+    },
+    {
+     "version": "4.5",
+     "vc": 443,
+     "date": "2026-12-12",
+     "source": "github",
+     "tag": "v4.5-halo",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Null9797/halo-tv/releases/download/v4.5-halo/HaloTV-4.5-standard.apk",
+       "size": 6236728
+      }
+     ]
+    },
+    {
+     "version": "4.3.4",
+     "vc": 443,
+     "date": "2026-12-10",
+     "source": "github",
+     "tag": "v4.3.4-halo",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Null9797/halo-tv/releases/download/v4.3.4-halo/HaloTV-4.3.4-standard.apk",
+       "size": 6101928
+      }
+     ]
+    },
+    {
+     "version": "4.3.1",
+     "vc": 443,
+     "date": "2026-12-10",
+     "source": "github",
+     "tag": "v4.3.1-halo",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Null9797/halo-tv/releases/download/v4.3.1-halo/HaloTV-4.3.1-standard.apk",
+       "size": 6094016
+      }
+     ]
+    },
+    {
+     "version": "4.3",
+     "vc": 443,
+     "date": "2026-12-10",
+     "source": "github",
+     "tag": "v4.3-halo",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-standard.apk",
+       "size": 6093984
+      }
+     ]
+    },
+    {
+     "version": "5.4",
+     "vc": 443,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk",
+       "size": 6705401
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aerial_views",
+   "name": "Aerial Views",
+   "en": "Aerial Views Screensaver",
+   "pinyin": "aerial views pingbao screensaver fengjing",
+   "badge": "第三方 · 开源屏保",
+   "accent": "#8D6E63",
+   "cats": [
+    "launcher"
+   ],
+   "version": "1.9.1",
+   "vc": 159,
+   "minSdk": 24,
+   "short": "开源电视屏保/氛围屏 · 航拍风景视频轮播，闲置电视不黑屏",
+   "desc": "GitHub 星标 1.3k 的开源电视屏保，支持 Apple 航拍/自然风景等在线视频源或本地视频、照片轮播，显示时钟与天气，让电视待机时变成客厅风景画。",
+   "points": [
+    "航拍风景/自然视频/相册轮播，支持离线视频",
+    "时钟、天气叠加显示，可自定义播放列表",
+    "开源免费无广告，支持 Daydream 屏保与桌面启动"
+   ],
+   "note": "在线航拍源需要联网加载，首次加载可能稍慢；也可添加自己 NAS/本地的视频作为屏保。",
+   "source": "GitHub · theothernt/AerialViews",
+   "sourceUrl": "https://github.com/theothernt/AerialViews",
+   "gh": true,
+   "repo": "theothernt/AerialViews",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/theothernt/AerialViews/releases/download/1.9.1/aerial-views-1.9.1.apk",
+     "size": 10052800
+    }
+   ],
+   "order": 61,
+   "sizeMin": 10052800,
+   "pkg": "com.neilturner.aerialviews",
+   "history": [
+    {
+     "version": "1.9.1",
+     "vc": 159,
+     "date": "2026-12-10",
+     "source": "github",
+     "tag": "1.9.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.9.1/aerial-views-1.9.1.apk",
+       "size": 10052800
+      }
+     ]
+    },
+    {
+     "version": "1.9.0",
+     "vc": 159,
+     "date": "2026-12-03",
+     "source": "github",
+     "tag": "1.9.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.9.0/aerial-views-1.9.0.apk",
+       "size": 9929429
+      }
+     ]
+    },
+    {
+     "version": "1.8.6",
+     "vc": 159,
+     "date": "2026-11-20",
+     "source": "github",
+     "tag": "1.8.6",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.8.6/aerial-views-1.8.6.apk",
+       "size": 9283524
+      }
+     ]
+    },
+    {
+     "version": "1.8.5",
+     "vc": 159,
+     "date": "2026-10-02",
+     "source": "github",
+     "tag": "1.8.5",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.8.5/aerial-views-1.8.5.apk",
+       "size": 9147039
+      }
+     ]
+    },
+    {
+     "version": "1.8.4",
+     "vc": 159,
+     "date": "2026-07-31",
+     "source": "github",
+     "tag": "1.8.4",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.8.4/aerial-views-1.8.4.apk",
+       "size": 8776119
+      }
+     ]
+    },
+    {
+     "version": "1.8.3",
+     "vc": 159,
+     "date": "2026-07-01",
+     "source": "github",
+     "tag": "1.8.3",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.8.3/aerial-views-1.8.3.apk",
+       "size": 8734080
+      }
+     ]
+    },
+    {
+     "version": "1.8.2",
+     "vc": 159,
+     "date": "2026-03-31",
+     "source": "github",
+     "tag": "1.8.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.8.2/aerial-views-1.8.2.apk",
+       "size": 8200663
+      }
+     ]
+    },
+    {
+     "version": "1.8.1",
+     "vc": 159,
+     "date": "2026-01-27",
+     "source": "github",
+     "tag": "1.8.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.8.1/aerial-views-1.8.1.apk",
+       "size": 8315099
+      }
+     ]
+    },
+    {
+     "version": "1.8.0",
+     "vc": 159,
+     "date": "2025-11-18",
+     "source": "github",
+     "tag": "1.8.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.8.0/aerial-views-1.8.0.apk",
+       "size": 7883722
+      }
+     ]
+    },
+    {
+     "version": "1.7.9",
+     "vc": 159,
+     "date": "2025-08-23",
+     "source": "github",
+     "tag": "1.7.9",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.7.9/aerial-views-1.7.9.apk",
+       "size": 7024404
+      }
+     ]
+    },
+    {
+     "version": "1.9.1",
+     "vc": 159,
+     "date": "2026-12-27",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/theothernt/AerialViews/releases/download/1.9.1/aerial-views-1.9.1.apk",
+       "size": 10052800
       }
      ]
     }
