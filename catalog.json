@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-29T02:55:58+08:00",
+ "generatedAt": "2026-12-30T01:19:25+08:00",
  "app": "com.xingmu.tvstore",
  "featured": "fongmi_tv",
  "picks": [
@@ -2733,7 +2733,7 @@
    "cats": [
     "video"
    ],
-   "version": "32.99",
+   "version": "33.07",
    "vc": 2489,
    "minSdk": 17,
    "short": "开源 YouTube TV 客户端 · 去广告、支持 4K/60",
@@ -2751,21 +2751,42 @@
    "variants": [
     {
      "abi": "arm64-v8a",
-     "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_arm64-v8a.apk",
-     "size": 26895008,
+     "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_arm64-v8a.apk",
+     "size": 26939765,
      "label": "ARM64"
     },
     {
      "abi": "armeabi-v7a",
-     "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_armeabi-v7a.apk",
-     "size": 25681348,
+     "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_armeabi-v7a.apk",
+     "size": 25726081,
      "label": "ARMv7"
     }
    ],
    "order": 28,
-   "sizeMin": 25681348,
+   "sizeMin": 25726081,
    "pkg": "org.smarttube.stable",
    "history": [
+    {
+     "version": "33.07",
+     "vc": 2489,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "33.07s",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_arm64-v8a.apk",
+       "size": 26939765
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_armeabi-v7a.apk",
+       "size": 25726081
+      }
+     ]
+    },
     {
      "version": "32.99",
      "vc": 2489,
@@ -2830,6 +2851,26 @@
      ]
     },
     {
+     "version": "33.07",
+     "vc": 2489,
+     "date": "2026-12-30",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_arm64-v8a.apk",
+       "size": 26939765
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_armeabi-v7a.apk",
+       "size": 25726081
+      }
+     ]
+    },
+    {
      "version": "32.99",
      "vc": 2489,
      "date": "2026-12-26",
@@ -2849,7 +2890,8 @@
       }
      ]
     }
-   ]
+   ],
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mpv_android",
@@ -7163,7 +7205,7 @@
     "player",
     "live"
    ],
-   "version": "3.8.8",
+   "version": "3.8.15",
    "vc": 30500,
    "minSdk": 21,
    "short": "Apple TV 风格多源播放器 · M3U、Xtream、Plex、Emby 与 Jellyfin",
@@ -7181,14 +7223,104 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.8/apl-tv-android.apk",
-     "size": 13075887
+     "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.15/apl-tv-android.apk",
+     "size": 13121565
     }
    ],
    "order": 68,
-   "sizeMin": 13075887,
+   "sizeMin": 13121565,
    "pkg": "com.knikt.apltv",
    "history": [
+    {
+     "version": "3.8.15",
+     "vc": 30500,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v3.8.15",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.15/apl-tv-android.apk",
+       "size": 13121565
+      }
+     ]
+    },
+    {
+     "version": "3.8.14",
+     "vc": 30500,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "v3.8.14",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.14/apl-tv-android.apk",
+       "size": 13116518
+      }
+     ]
+    },
+    {
+     "version": "3.8.13",
+     "vc": 30500,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "v3.8.13",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.13/apl-tv-android.apk",
+       "size": 13113185
+      }
+     ]
+    },
+    {
+     "version": "3.8.12",
+     "vc": 30500,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "v3.8.12",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.12/apl-tv-android.apk",
+       "size": 13109130
+      }
+     ]
+    },
+    {
+     "version": "3.8.10",
+     "vc": 30500,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "v3.8.10",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.10/apl-tv-android.apk",
+       "size": 13101392
+      }
+     ]
+    },
+    {
+     "version": "3.8.9",
+     "vc": 30500,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "v3.8.9",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.9/apl-tv-android.apk",
+       "size": 13102785
+      }
+     ]
+    },
     {
      "version": "3.8.8",
      "vc": 30500,
@@ -7250,92 +7382,16 @@
      ]
     },
     {
-     "version": "3.8.4",
+     "version": "3.8.15",
      "vc": 30500,
-     "date": "2026-12-28",
-     "source": "github",
-     "tag": "v3.8.4",
+     "date": "2026-12-30",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.4/apl-tv-android.apk",
-       "size": 13029755
-      }
-     ]
-    },
-    {
-     "version": "3.8.3",
-     "vc": 30500,
-     "date": "2026-12-28",
-     "source": "github",
-     "tag": "v3.8.3",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.3/apl-tv-android.apk",
-       "size": 13001518
-      }
-     ]
-    },
-    {
-     "version": "3.8.2",
-     "vc": 30500,
-     "date": "2026-12-28",
-     "source": "github",
-     "tag": "v3.8.2",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.2/apl-tv-android.apk",
-       "size": 12938358
-      }
-     ]
-    },
-    {
-     "version": "3.8.1",
-     "vc": 30500,
-     "date": "2026-12-27",
-     "source": "github",
-     "tag": "v3.8.1",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.1/apl-tv-android.apk",
-       "size": 12921837
-      }
-     ]
-    },
-    {
-     "version": "3.8.0",
-     "vc": 30500,
-     "date": "2026-12-27",
-     "source": "github",
-     "tag": "v3.8.0",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.0/apl-tv-android.apk",
-       "size": 12894882
-      }
-     ]
-    },
-    {
-     "version": "3.7.1",
-     "vc": 30500,
-     "date": "2026-12-27",
-     "source": "github",
-     "tag": "v3.7.1",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.7.1/apl-tv-android.apk",
-       "size": 12891336
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.15/apl-tv-android.apk",
+       "size": 13121565
       }
      ]
     },
@@ -7382,7 +7438,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "dango_player",
@@ -7477,7 +7533,7 @@
    "cats": [
     "player"
    ],
-   "version": "1.39.4",
+   "version": "1.39.5",
    "vc": 49,
    "minSdk": 24,
    "short": "客厅全能播放器 · 杜比视界/HDR、海报墙、网盘与 NAS",
@@ -7495,14 +7551,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.4/VisionMPV-AndroidTV-v1.39.4.apk",
-     "size": 100560922
+     "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.5/VisionMPV-AndroidTV-v1.39.5.apk",
+     "size": 82914053
     }
    ],
    "order": 70,
-   "sizeMin": 100560922,
+   "sizeMin": 82914053,
    "pkg": "com.visionmpv.tv",
    "history": [
+    {
+     "version": "1.39.5",
+     "vc": 49,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "v1.39.5",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.5/VisionMPV-AndroidTV-v1.39.5.apk",
+       "size": 82914053
+      }
+     ]
+    },
     {
      "version": "1.39.4",
      "vc": 49,
@@ -7639,17 +7710,16 @@
      ]
     },
     {
-     "version": "1.38.24",
+     "version": "1.39.5",
      "vc": 49,
-     "date": "2026-12-14",
-     "source": "github",
-     "tag": "v1.38.24",
+     "date": "2026-12-30",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.24/VisionMPV-AndroidTV-v1.38.24.apk",
-       "size": 69164005
+       "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.5/VisionMPV-AndroidTV-v1.39.5.apk",
+       "size": 82914053
       }
      ]
     },
@@ -7682,7 +7752,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "nuvio_tv",
@@ -8753,7 +8823,7 @@
    "cats": [
     "video"
    ],
-   "version": "2.2.0",
+   "version": "2.2.5",
    "vc": 20106,
    "minSdk": 22,
    "short": "无广告的电视端 YouTube 客户端 · 毛玻璃界面、开箱即用",
@@ -8771,14 +8841,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.2.0/MeeTubeTV.apk",
-     "size": 7007172
+     "url": "https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.2.5/MeeTubeTV.apk",
+     "size": 7217606
     }
    ],
    "order": 77,
-   "sizeMin": 7007172,
+   "sizeMin": 7217606,
    "pkg": "io.yash.meetube.tv",
    "history": [
+    {
+     "version": "2.2.5",
+     "vc": 20106,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "tv-v2.2.5",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.2.5/MeeTubeTV.apk",
+       "size": 7217606
+      }
+     ]
+    },
     {
      "version": "2.2.0",
      "vc": 20106,
@@ -8915,17 +9000,16 @@
      ]
     },
     {
-     "version": "2.0.2",
+     "version": "2.2.5",
      "vc": 20106,
-     "date": "2026-12-16",
-     "source": "github",
-     "tag": "tv-v2.0.2",
+     "date": "2026-12-30",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.0.2/MeeTubeTV.apk",
-       "size": 6493412
+       "url": "https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.2.5/MeeTubeTV.apk",
+       "size": 7217606
       }
      ]
     },
@@ -8958,7 +9042,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "xiqu_duoduo",
