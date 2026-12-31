@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T01:19:25+08:00",
+ "generatedAt": "2026-12-31T01:00:24+08:00",
  "app": "com.xingmu.tvstore",
  "featured": "fongmi_tv",
  "picks": [
@@ -1652,7 +1652,7 @@
    "cats": [
     "launcher"
    ],
-   "version": "2.38",
+   "version": "2.39",
    "vc": 199,
    "minSdk": 21,
    "short": "国人开源的极简电视桌面 · tvOS 风格、轻量流畅",
@@ -1669,14 +1669,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.38/aerial-standard.apk",
-     "size": 3279809
+     "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.39/aerial-standard.apk",
+     "size": 3282279
     }
    ],
    "order": 13,
-   "sizeMin": 3279809,
+   "sizeMin": 3282279,
    "pkg": "app.orchard.tv",
    "history": [
+    {
+     "version": "2.39",
+     "vc": 199,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v2.39",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.39/aerial-standard.apk",
+       "size": 3282279
+      }
+     ]
+    },
     {
      "version": "2.38",
      "vc": 199,
@@ -1813,17 +1828,16 @@
      ]
     },
     {
-     "version": "2.29",
+     "version": "2.39",
      "vc": 199,
-     "date": "2026-12-13",
-     "source": "github",
-     "tag": "v2.29",
+     "date": "2026-12-31",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.29/aerial-standard.apk",
-       "size": 3266817
+       "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.39/aerial-standard.apk",
+       "size": 3282279
       }
      ]
     },
@@ -1870,7 +1884,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "leanback_fire",
@@ -3380,7 +3394,7 @@
    "cats": [
     "live"
    ],
-   "version": "1.3.0",
+   "version": "1.3.1",
    "vc": 32,
    "minSdk": 25,
    "short": "为 Android TV 打造的免费开源 IPTV 播放器",
@@ -3398,14 +3412,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/Davidona/StreamVault-IPTV/releases/download/v1.3.0/StreamVault-1.3.0.apk",
-     "size": 63460942
+     "url": "https://github.com/Davidona/StreamVault-IPTV/releases/download/v1.3.1/StreamVault-1.3.1.apk",
+     "size": 63931559
     }
    ],
    "order": 31,
-   "sizeMin": 63460942,
+   "sizeMin": 63931559,
    "pkg": "com.streamvault.app",
    "history": [
+    {
+     "version": "1.3.1",
+     "vc": 32,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v1.3.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Davidona/StreamVault-IPTV/releases/download/v1.3.1/StreamVault-1.3.1.apk",
+       "size": 63931559
+      }
+     ]
+    },
     {
      "version": "1.3.0",
      "vc": 32,
@@ -3418,6 +3447,20 @@
        "label": "",
        "url": "https://github.com/Davidona/StreamVault-IPTV/releases/download/v1.3.0/StreamVault-1.3.0.apk",
        "size": 63460942
+      }
+     ]
+    },
+    {
+     "version": "1.3.1",
+     "vc": 32,
+     "date": "2026-12-31",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Davidona/StreamVault-IPTV/releases/download/v1.3.1/StreamVault-1.3.1.apk",
+       "size": 63931559
       }
      ]
     },
@@ -3435,7 +3478,8 @@
       }
      ]
     }
-   ]
+   ],
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "htv",
@@ -5699,7 +5743,7 @@
    "cats": [
     "launcher"
    ],
-   "version": "3.7.38",
+   "version": "3.7.39",
    "vc": 59,
    "minSdk": 17,
    "short": "开源无广告电视桌面 · 手机扫码装应用、清理预装与遥控",
@@ -5717,14 +5761,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.38/gentv-tv-v3.7.38-code60.apk",
-     "size": 7920929
+     "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.39/gentv-tv-v3.7.39-code61.apk",
+     "size": 9014224
     }
    ],
    "order": 59,
-   "sizeMin": 7920929,
+   "sizeMin": 9014224,
    "pkg": "com.gentv.tv",
    "history": [
+    {
+     "version": "3.7.39",
+     "vc": 59,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v3.7.39",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.39/gentv-tv-v3.7.39-code61.apk",
+       "size": 9014224
+      }
+     ]
+    },
     {
      "version": "3.7.38",
      "vc": 59,
@@ -5861,17 +5920,16 @@
      ]
     },
     {
-     "version": "3.7.29",
+     "version": "3.7.39",
      "vc": 59,
-     "date": "2026-12-09",
-     "source": "github",
-     "tag": "v3.7.29",
+     "date": "2026-12-31",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.29/gentv-tv-v3.7.29-code51.apk",
-       "size": 6193395
+       "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.39/gentv-tv-v3.7.39-code61.apk",
+       "size": 9014224
       }
      ]
     },
@@ -5904,7 +5962,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "halo_tv",
@@ -7002,7 +7060,7 @@
     "live",
     "player"
    ],
-   "version": "1.6",
+   "version": "1.7",
    "vc": 25,
    "minSdk": 24,
    "short": "开源 Android TV IPTV 播放器 · 节目单、回看与收藏",
@@ -7020,14 +7078,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.6/IPVIO-Stream.apk",
-     "size": 28791168
+     "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.7/IPVIO-Stream.apk",
+     "size": 29580859
     }
    ],
    "order": 67,
-   "sizeMin": 28791168,
+   "sizeMin": 29580859,
    "pkg": "com.ipvio.stream",
    "history": [
+    {
+     "version": "1.7",
+     "vc": 25,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v1.7",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.7/IPVIO-Stream.apk",
+       "size": 29580859
+      }
+     ]
+    },
     {
      "version": "1.6",
      "vc": 25,
@@ -7164,17 +7237,16 @@
      ]
     },
     {
-     "version": "1.4.9",
+     "version": "1.7",
      "vc": 25,
-     "date": "2026-11-24",
-     "source": "github",
-     "tag": "v1.4.9",
+     "date": "2026-12-31",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.4.9/IPVIO-Stream.apk",
-       "size": 22888742
+       "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.7/IPVIO-Stream.apk",
+       "size": 29580859
       }
      ]
     },
@@ -7192,7 +7264,8 @@
       }
      ]
     }
-   ]
+   ],
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "apl_tv",
@@ -7205,7 +7278,7 @@
     "player",
     "live"
    ],
-   "version": "3.8.15",
+   "version": "3.9.3",
    "vc": 30500,
    "minSdk": 21,
    "short": "Apple TV 风格多源播放器 · M3U、Xtream、Plex、Emby 与 Jellyfin",
@@ -7223,14 +7296,74 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.15/apl-tv-android.apk",
-     "size": 13121565
+     "url": "https://github.com/Knikt/APL-TV/releases/download/v3.9.3/apl-tv-android.apk",
+     "size": 13153353
     }
    ],
    "order": 68,
-   "sizeMin": 13121565,
+   "sizeMin": 13153353,
    "pkg": "com.knikt.apltv",
    "history": [
+    {
+     "version": "3.9.3",
+     "vc": 30500,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v3.9.3",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.9.3/apl-tv-android.apk",
+       "size": 13153353
+      }
+     ]
+    },
+    {
+     "version": "3.9.2",
+     "vc": 30500,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v3.9.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.9.2/apl-tv-android.apk",
+       "size": 13149196
+      }
+     ]
+    },
+    {
+     "version": "3.9.1",
+     "vc": 30500,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v3.9.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.9.1/apl-tv-android.apk",
+       "size": 13141381
+      }
+     ]
+    },
+    {
+     "version": "3.9.0",
+     "vc": 30500,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v3.9.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.9.0/apl-tv-android.apk",
+       "size": 13139784
+      }
+     ]
+    },
     {
      "version": "3.8.15",
      "vc": 30500,
@@ -7322,62 +7455,16 @@
      ]
     },
     {
-     "version": "3.8.8",
+     "version": "3.9.3",
      "vc": 30500,
-     "date": "2026-12-29",
-     "source": "github",
-     "tag": "v3.8.8",
+     "date": "2026-12-31",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.8/apl-tv-android.apk",
-       "size": 13075887
-      }
-     ]
-    },
-    {
-     "version": "3.8.7",
-     "vc": 30500,
-     "date": "2026-12-29",
-     "source": "github",
-     "tag": "v3.8.7",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.7/apl-tv-android.apk",
-       "size": 13069615
-      }
-     ]
-    },
-    {
-     "version": "3.8.6",
-     "vc": 30500,
-     "date": "2026-12-28",
-     "source": "github",
-     "tag": "v3.8.6",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.6/apl-tv-android.apk",
-       "size": 13037964
-      }
-     ]
-    },
-    {
-     "version": "3.8.5",
-     "vc": 30500,
-     "date": "2026-12-28",
-     "source": "github",
-     "tag": "v3.8.5",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.8.5/apl-tv-android.apk",
-       "size": 13036566
+       "url": "https://github.com/Knikt/APL-TV/releases/download/v3.9.3/apl-tv-android.apk",
+       "size": 13153353
       }
      ]
     },
@@ -7438,7 +7525,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-30"
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "dango_player",
@@ -7533,7 +7620,7 @@
    "cats": [
     "player"
    ],
-   "version": "1.39.5",
+   "version": "1.39.6",
    "vc": 49,
    "minSdk": 24,
    "short": "客厅全能播放器 · 杜比视界/HDR、海报墙、网盘与 NAS",
@@ -7551,14 +7638,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.5/VisionMPV-AndroidTV-v1.39.5.apk",
-     "size": 82914053
+     "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.6/VisionMPV-AndroidTV-v1.39.6.apk",
+     "size": 114893254
     }
    ],
    "order": 70,
-   "sizeMin": 82914053,
+   "sizeMin": 114893254,
    "pkg": "com.visionmpv.tv",
    "history": [
+    {
+     "version": "1.39.6",
+     "vc": 49,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v1.39.6",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.6/VisionMPV-AndroidTV-v1.39.6.apk",
+       "size": 114893254
+      }
+     ]
+    },
     {
      "version": "1.39.5",
      "vc": 49,
@@ -7695,17 +7797,16 @@
      ]
     },
     {
-     "version": "1.38.25",
+     "version": "1.39.6",
      "vc": 49,
-     "date": "2026-12-15",
-     "source": "github",
-     "tag": "v1.38.25",
+     "date": "2026-12-31",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.25/VisionMPV-AndroidTV-v1.38.25.apk",
-       "size": 69741177
+       "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.6/VisionMPV-AndroidTV-v1.39.6.apk",
+       "size": 114893254
       }
      ]
     },
@@ -7752,7 +7853,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-30"
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "nuvio_tv",
@@ -8246,7 +8347,7 @@
     "tools",
     "cast"
    ],
-   "version": "1.1.6",
+   "version": "1.2.1",
    "vc": 38,
    "minSdk": 28,
    "short": "局域网网页遥控器 · 手机推送安装 APK、远程打字",
@@ -8264,14 +8365,44 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.1.6/bb-cast-1.1.6.apk",
-     "size": 12113556
+     "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.2.1/bb-cast-1.2.1.apk",
+     "size": 12189549
     }
    ],
    "order": 74,
-   "sizeMin": 12113556,
+   "sizeMin": 12189549,
    "pkg": "com.bbcast.tv",
    "history": [
+    {
+     "version": "1.2.1",
+     "vc": 38,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v1.2.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.2.1/bb-cast-1.2.1.apk",
+       "size": 12189549
+      }
+     ]
+    },
+    {
+     "version": "1.2.0",
+     "vc": 38,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v1.2.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.2.0/bb-cast-1.2.0.apk",
+       "size": 12186941
+      }
+     ]
+    },
     {
      "version": "1.1.6",
      "vc": 38,
@@ -8393,6 +8524,20 @@
      ]
     },
     {
+     "version": "1.2.1",
+     "vc": 38,
+     "date": "2026-12-31",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.2.1/bb-cast-1.2.1.apk",
+       "size": 12189549
+      }
+     ]
+    },
+    {
      "version": "1.1.6",
      "vc": 38,
      "date": "2026-12-27",
@@ -8406,7 +8551,8 @@
       }
      ]
     }
-   ]
+   ],
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "lean_keyboard",
@@ -8590,7 +8736,7 @@
    "cats": [
     "music"
    ],
-   "version": "1.9.37",
+   "version": "1.9.38",
    "vc": 284001,
    "minSdk": 21,
    "short": "洛雪音乐生态的大屏 TV 播放器 · 流光歌词与手机扫码掌控",
@@ -8608,21 +8754,42 @@
    "variants": [
     {
      "abi": "arm64-v8a",
-     "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.37/ZL-Musicos-v1.9.37-arm64-v8a.apk",
-     "size": 17020590,
+     "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.38/ZL-Musicos-v1.9.38-arm64-v8a.apk",
+     "size": 17028696,
      "label": "ARM64"
     },
     {
      "abi": "armeabi-v7a",
-     "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.37/ZL-Musicos-v1.9.37-armeabi-v7a.apk",
-     "size": 16013691,
+     "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.38/ZL-Musicos-v1.9.38-armeabi-v7a.apk",
+     "size": 16021804,
      "label": "ARMv7"
     }
    ],
    "order": 76,
-   "sizeMin": 16013691,
+   "sizeMin": 16021804,
    "pkg": "cn.toside.music.mobile",
    "history": [
+    {
+     "version": "1.9.38",
+     "vc": 284001,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v1.9.38",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.38/ZL-Musicos-v1.9.38-arm64-v8a.apk",
+       "size": 17028696
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.38/ZL-Musicos-v1.9.38-armeabi-v7a.apk",
+       "size": 16021804
+      }
+     ]
+    },
     {
      "version": "1.9.37",
      "vc": 284001,
@@ -8792,6 +8959,26 @@
      ]
     },
     {
+     "version": "1.9.38",
+     "vc": 284001,
+     "date": "2026-12-31",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.38/ZL-Musicos-v1.9.38-arm64-v8a.apk",
+       "size": 17028696
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.38/ZL-Musicos-v1.9.38-armeabi-v7a.apk",
+       "size": 16021804
+      }
+     ]
+    },
+    {
      "version": "1.9.37",
      "vc": 284001,
      "date": "2026-12-27",
@@ -8811,7 +8998,8 @@
       }
      ]
     }
-   ]
+   ],
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "meetube_tv",
