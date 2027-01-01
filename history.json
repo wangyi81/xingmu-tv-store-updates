@@ -2,8 +2,23 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2027-01-01T15:37:25+08:00",
+  "updatedAt": "2027-01-01T16:12:57+08:00",
   "versions": [
+    {
+      "versionCode": 16,
+      "versionName": "1.2.9",
+      "publishedAt": "2027-01-01T16:12:57+08:00",
+      "size": 2125439,
+      "sha256": "9c6b063a663fc9929e412fbe2179c8265aa0a08b64422cc46bf234cde37d7737",
+      "apkPath": "apk/xingmu-tv-store-1.2.9.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "优化遥控器焦点移动：平滑滚动、卡片/按钮焦点动效、切页轻量淡入，操作更顺滑",
+        "优化下载速度：修复代理线路绕行问题，按实测速度分配并发分块，慢线路自动降权",
+        "单线路并发提升至 16、多线路最高 24 并发，缓解单连接限速；保持 512KB 分块续传不丢进度"
+      ]
+    },
     {
       "versionCode": 15,
       "versionName": "1.2.8",

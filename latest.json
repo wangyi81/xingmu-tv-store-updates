@@ -2,22 +2,19 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "versionCode": 15,
-  "versionName": "1.2.8",
-  "publishedAt": "2027-01-01T15:37:25+08:00",
+  "versionCode": 16,
+  "versionName": "1.2.9",
+  "publishedAt": "2027-01-01T16:12:57+08:00",
   "size": 2125439,
-  "sha256": "23f5c7ec1a3dcdee7615b9a18e7b3f22b69dd6dfa34ef5c74056921ae58d0574",
-  "apkPath": "apk/xingmu-tv-store-1.2.8.apk",
+  "sha256": "9c6b063a663fc9929e412fbe2179c8265aa0a08b64422cc46bf234cde37d7737",
+  "apkPath": "apk/xingmu-tv-store-1.2.9.apk",
   "latestApkPath": "apk/xingmu-tv-store-latest.apk",
   "force": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "新增 10 款第三方电视应用，目录扩至 90 款（BiliSail 哔帆、Simple Live、MD3Music 电视版、Panda TV、LTvLauncher、OpenTV、Tiwee、DUNE、土拨鼠大屏浏览器、美家市场）",
-    "优化首页首屏渐进渲染，应用卡片按需加载，低配电视更流畅",
-    "优化遥控器方向键焦点缓存与切换响应，减少界面卡顿",
-    "启动时更快撤除启动遮罩，缩短进入首页等待",
-    "修复多架构应用版本校验，避免 32 位设备误报更新",
-    "远程目录自动追新规则适配新增应用"
+    "优化遥控器焦点移动：平滑滚动、卡片/按钮焦点动效、切页轻量淡入，操作更顺滑",
+    "优化下载速度：修复代理线路绕行问题，按实测速度分配并发分块，慢线路自动降权",
+    "单线路并发提升至 16、多线路最高 24 并发，缓解单连接限速；保持 512KB 分块续传不丢进度"
   ],
   "mirrors": [
     {
