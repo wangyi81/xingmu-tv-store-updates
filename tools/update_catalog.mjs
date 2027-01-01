@@ -143,6 +143,24 @@ function matchAsset(assets, variant, app) {
     const v = list.filter(a => /^DangoPlayer_/i.test(a.name));
     if (v.length) return v[0];
   }
+  if (app.id === 'md3_music') {
+    list = list.filter(a => /-tv-/i.test(a.name) && !/apple-music|standard/i.test(a.name));
+  }
+  if (app.id === 'simple_live') {
+    const hit = list.filter(a => /android-tv-universal\.apk$/i.test(a.name));
+    if (hit.length) return hit[0];
+  }
+  if (app.id === 'panda_tv') {
+    const hit = list.filter(a => /^Panda-TV-[\d.]+\.apk$/i.test(a.name));
+    if (hit.length) return hit[0];
+  }
+  if (app.id === 'opentv') {
+    const hit = list.filter(a => /^opentv-v[\d.]+\.apk$/i.test(a.name)).sort((x, y) => verCmp((/^opentv-v([\d.]+)/i.exec(y.name) || [])[1] || '', (/^opentv-v([\d.]+)/i.exec(x.name) || [])[1] || ''));
+    if (hit.length) return hit[0];
+  }
+  if (app.id === 'enji_music') {
+    list = list.filter(a => !/wearos/i.test(a.name));
+  }
   const has = (n, ...keys) => keys.some(k => n.toLowerCase().includes(k));
   if (abi === 'arm64-v8a') {
     const hit = list.filter(a => has(a.name, 'arm64-v8a', 'arm64_v8a', 'arm64') && !has(a.name, 'armeabi', 'v7'));
@@ -184,6 +202,12 @@ async function checkGithubReleases(app, repo) {
     if (app.id === 'dango_player') {
       const dm = /DangoPlayer\s+([\d.]+)/i.exec(rel.name || '');
       ver = dm ? dm[1] : cleanVersion(rel.name, '');
+    }
+    if (app.id === 'panda_tv') {
+      for (const a of rel.assets || []) {
+        const pm = /^Panda-TV-([\d.]+)\.apk$/i.exec(a.name || '');
+        if (pm) { ver = pm[1]; break; }
+      }
     }
     const entry = { version: ver, vc: app.vc || 0, date: (rel.published_at || '').slice(0, 10), source: 'github', tag: rel.tag_name, variants: vars };
     if (app.id === 'tvbox_osc') entry.version = String(entry.tag || entry.version).replace(/^v/i, '');

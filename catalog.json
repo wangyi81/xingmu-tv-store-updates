@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T01:22:33+08:00",
+ "generatedAt": "2027-01-01T15:37:48+08:00",
  "app": "com.xingmu.tvstore",
  "featured": "fongmi_tv",
  "picks": [
@@ -9563,6 +9563,1547 @@
        "label": "",
        "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/beilehu_kids/apk/beilehu-kids-6.6.0.apk",
        "size": 30340827
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilisail",
+   "name": "BiliSail 哔帆",
+   "en": "BiliSail",
+   "pinyin": "bilisail bifan bilibili bzhan",
+   "badge": "开源 · B站第三方",
+   "accent": "#FB7299",
+   "cats": [
+    "video"
+   ],
+   "version": "1.3.5",
+   "vc": 13502,
+   "minSdk": 24,
+   "short": "跨平台 B 站第三方客户端 · TV 遥控器适配",
+   "desc": "基于 Flutter 的 Bilibili 第三方客户端，提供 Android TV 大屏界面，支持推荐、热门、分区、搜索、番剧、直播与弹幕播放。",
+   "points": [
+    "原生 TV 界面，用遥控器浏览、搜索、选集和调弹幕",
+    "支持扫码/密码/短信登录、收藏、历史与离线下载",
+    "与 BV / BBLL 互为备用，接口波动时可切换"
+   ],
+   "note": "非哔哩哔哩官方应用；登录与播放依赖平台公开接口，如接口调整请等待上游更新。",
+   "source": "GitHub · CKopoer/BiliSail",
+   "sourceUrl": "https://github.com/CKopoer/BiliSail",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-android-arm64.apk",
+     "size": 79420310,
+     "label": "ARM64"
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-android-armv7.apk",
+     "size": 74555808,
+     "label": "ARMv7"
+    }
+   ],
+   "order": 81,
+   "sizeMin": 74555808,
+   "pkg": "dev.bilisail.bilisail",
+   "history": [
+    {
+     "version": "1.3.5",
+     "vc": 13502,
+     "date": "2027-01-01",
+     "source": "github",
+     "tag": "v1.3.5+2",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-android-arm64.apk",
+       "size": 79420310
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-android-armv7.apk",
+       "size": 74555808
+      }
+     ]
+    },
+    {
+     "version": "1.3.4",
+     "vc": 13502,
+     "date": "2026-12-27",
+     "source": "github",
+     "tag": "v1.3.4+7",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B7/BiliSail-1.3.4%2B7-android-arm64.apk",
+       "size": 78950471
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B7/BiliSail-1.3.4%2B7-android-armv7.apk",
+       "size": 74085969
+      }
+     ]
+    },
+    {
+     "version": "1.3.3",
+     "vc": 13502,
+     "date": "2026-12-18",
+     "source": "github",
+     "tag": "v1.3.3+9",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B9/BiliSail-1.3.3%2B9-android-arm64.apk",
+       "size": 78228791
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B9/BiliSail-1.3.3%2B9-android-armv7.apk",
+       "size": 73282369
+      }
+     ]
+    },
+    {
+     "version": "1.3.5",
+     "vc": 13502,
+     "date": "2027-01-01",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-android-arm64.apk",
+       "size": 79420310
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-android-armv7.apk",
+       "size": 74555808
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simple_live",
+   "name": "Simple Live",
+   "en": "Simple Live",
+   "pinyin": "simple live zhibo huya douyu bilibili douyin",
+   "badge": "开源 · 多平台直播",
+   "accent": "#22A3F2",
+   "cats": [
+    "live"
+   ],
+   "version": "1.2.2",
+   "vc": 10202,
+   "minSdk": 23,
+   "short": "虎牙 / 斗鱼 / B站 / 抖音直播聚合 · Rust 原生重写",
+   "desc": "Simple Live 的 Rust + 原生重写客户端，聚合虎牙、斗鱼、哔哩哔哩与抖音直播，提供电视端首页、分类、搜索、关注与弹幕。",
+   "points": [
+    "原生 Android TV 界面，遥控器操作",
+    "聚合多个公开直播平台，支持分类与搜索",
+    "Rust 重写版本，启动与滚动更轻快"
+   ],
+   "note": "仅用于观看公开直播内容，平台可用性受网络与官方接口影响；不含付费内容破解。",
+   "source": "GitHub · xiaoyaocz/simple_live_app",
+   "sourceUrl": "https://github.com/xiaoyaocz/simple_live_app",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/xiaoyaocz/simple_live_app/releases/download/1.2.2/simple_live-1.2.2-android-tv-universal.apk",
+     "size": 52722931
+    }
+   ],
+   "order": 82,
+   "sizeMin": 52722931,
+   "pkg": "com.simple_live.tv",
+   "history": [
+    {
+     "version": "1.2.2",
+     "vc": 10202,
+     "date": "2026-12-27",
+     "source": "github",
+     "tag": "1.2.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/xiaoyaocz/simple_live_app/releases/download/1.2.2/simple_live-1.2.2-android-tv-universal.apk",
+       "size": 52722931
+      }
+     ]
+    },
+    {
+     "version": "1.2.1",
+     "vc": 10202,
+     "date": "2026-12-24",
+     "source": "github",
+     "tag": "1.2.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/xiaoyaocz/simple_live_app/releases/download/1.2.1/simple_live-1.2.1-android-tv-universal.apk",
+       "size": 52626160
+      }
+     ]
+    },
+    {
+     "version": "1.2.0",
+     "vc": 10202,
+     "date": "2026-12-24",
+     "source": "github",
+     "tag": "1.2.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/xiaoyaocz/simple_live_app/releases/download/1.2.0/simple_live-1.2.0-android-tv-universal.apk",
+       "size": 52585256
+      }
+     ]
+    },
+    {
+     "version": "1.1.0",
+     "vc": 10202,
+     "date": "2026-12-23",
+     "source": "github",
+     "tag": "1.1.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/xiaoyaocz/simple_live_app/releases/download/1.1.0/simple_live-1.1.0-android-tv-universal.apk",
+       "size": 49614370
+      }
+     ]
+    },
+    {
+     "version": "1.2.2",
+     "vc": 10202,
+     "date": "2027-01-01",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/xiaoyaocz/simple_live_app/releases/download/1.2.2/simple_live-1.2.2-android-tv-universal.apk",
+       "size": 52722931
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "md3_music",
+   "name": "MD3Music 电视版",
+   "en": "MD3Music",
+   "pinyin": "md3 music yinyue bofangqi",
+   "badge": "开源 · Material 3",
+   "accent": "#7C4DFF",
+   "cats": [
+    "music"
+   ],
+   "version": "6.5.0",
+   "vc": 2057,
+   "minSdk": 24,
+   "short": "Material 3 风格电视音乐播放器 · 支持自定义音源",
+   "desc": "Flutter + Rust 开发的 Material 3 音乐播放器，提供 Android TV 专用界面，支持本地音乐与自定义音源播放。",
+   "points": [
+    "Android TV 专属布局与遥控器操作",
+    "Material 3 / Apple Music 风格播放界面",
+    "支持播放列表、歌词与自定义音源"
+   ],
+   "note": "第三方音乐播放器，不内置版权音乐；请使用自有音乐或合法授权音源。",
+   "source": "GitHub · zzyoxml/md3Music",
+   "sourceUrl": "https://github.com/zzyoxml/md3Music",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.5.0/MD3Music-6.5.0-tv-arm64-v8a.apk",
+     "size": 18907733,
+     "label": "ARM64",
+     "vc": 2057
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.5.0/MD3Music-6.5.0-tv-armeabi-v7a.apk",
+     "size": 18265358,
+     "label": "ARMv7",
+     "vc": 1057
+    }
+   ],
+   "order": 83,
+   "sizeMin": 18265358,
+   "pkg": "com.md3music.md3music.tv",
+   "history": [
+    {
+     "version": "6.5.0",
+     "vc": 2057,
+     "date": "2026-12-07",
+     "source": "github",
+     "tag": "v6.5.0",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.5.0/MD3Music-6.5.0-tv-arm64-v8a.apk",
+       "size": 18907733
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.5.0/MD3Music-6.5.0-tv-armeabi-v7a.apk",
+       "size": 18265358
+      }
+     ]
+    },
+    {
+     "version": "6.4.1",
+     "vc": 2057,
+     "date": "2026-11-16",
+     "source": "github",
+     "tag": "v6.4.1",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.4.1/MD3Music-6.4.1-tv-arm64-v8a.apk",
+       "size": 18120822
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.4.1/MD3Music-6.4.1-tv-armeabi-v7a.apk",
+       "size": 17599585
+      }
+     ]
+    },
+    {
+     "version": "6.4.0",
+     "vc": 2057,
+     "date": "2026-11-15",
+     "source": "github",
+     "tag": "v6.4.0",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.4.0/MD3Music-6.4.0-tv-arm64-v8a.apk",
+       "size": 18118254
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.4.0/MD3Music-6.4.0-tv-armeabi-v7a.apk",
+       "size": 17595441
+      }
+     ]
+    },
+    {
+     "version": "6.3.0",
+     "vc": 2057,
+     "date": "2026-11-04",
+     "source": "github",
+     "tag": "v6.3.0",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.3.0/MD3Music-6.3.0-tv-arm64-v8a.apk",
+       "size": 40571293
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.3.0/MD3Music-6.3.0-tv-armeabi-v7a.apk",
+       "size": 37459436
+      }
+     ]
+    },
+    {
+     "version": "6.2.0",
+     "vc": 2057,
+     "date": "2026-10-28",
+     "source": "github",
+     "tag": "v6.2.0",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.2.0/MD3Music-6.2.0-tv-arm64-v8a.apk",
+       "size": 43160765
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.2.0/MD3Music-6.2.0-tv-armeabi-v7a.apk",
+       "size": 39901452
+      }
+     ]
+    },
+    {
+     "version": "6.1.0",
+     "vc": 2057,
+     "date": "2026-10-25",
+     "source": "github",
+     "tag": "v6.1.0",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.1.0/MD3Music-6.1.0-tv-arm64-v8a.apk",
+       "size": 43062113
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.1.0/MD3Music-6.1.0-tv-armeabi-v7a.apk",
+       "size": 39819188
+      }
+     ]
+    },
+    {
+     "version": "6.0.5",
+     "vc": 2057,
+     "date": "2026-10-15",
+     "source": "github",
+     "tag": "v6.0.5",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.0.5/MD3Music-6.0.5-tv-arm64-v8a.apk",
+       "size": 39979499
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.0.5/MD3Music-6.0.5-tv-armeabi-v7a.apk",
+       "size": 36703208
+      }
+     ]
+    },
+    {
+     "version": "6.0.1",
+     "vc": 2057,
+     "date": "2026-10-13",
+     "source": "github",
+     "tag": "v6.0.1",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.0.1/MD3Music-6.0.1-tv-arm64-v8a.apk",
+       "size": 39913963
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.0.1/MD3Music-6.0.1-tv-armeabi-v7a.apk",
+       "size": 36670440
+      }
+     ]
+    },
+    {
+     "version": "6.0.0",
+     "vc": 2057,
+     "date": "2026-10-12",
+     "source": "github",
+     "tag": "v6.0.0",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.0.0/MD3Music-6.0.0-tv-arm64-v8a.apk",
+       "size": 39913963
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.0.0/MD3Music-6.0.0-tv-armeabi-v7a.apk",
+       "size": 36670440
+      }
+     ]
+    },
+    {
+     "version": "6.5.0",
+     "vc": 2057,
+     "date": "2027-01-01",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.5.0/MD3Music-6.5.0-tv-arm64-v8a.apk",
+       "size": 18907733
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/zzyoxml/md3Music/releases/download/v6.5.0/MD3Music-6.5.0-tv-armeabi-v7a.apk",
+       "size": 18265358
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "panda_tv",
+   "name": "Panda TV",
+   "en": "Panda",
+   "pinyin": "panda tv xiongmao yingshi",
+   "badge": "第三方 · 影视",
+   "accent": "#FF8A65",
+   "cats": [
+    "video"
+   ],
+   "version": "1.2.16",
+   "vc": 37,
+   "minSdk": 21,
+   "short": "第三方 TV 影视客户端 · 自动连播与直播回放",
+   "desc": "面向电视端的第三方影视合集客户端，提供频道筛选、自动连播、播放历史与直播回放，支持遥控器选片与播放。",
+   "points": [
+    "TV 大屏布局，遥控器选片与播放",
+    "支持自动连播、搜索筛选与历史记录",
+    "支持 WebDAV 同步与在线更新"
+   ],
+   "note": "第三方影视聚合应用，内容与会员服务以其官方说明为准；本商店仅收录原版 APK。",
+   "source": "GitHub · 7788dev/PandaTv",
+   "sourceUrl": "https://github.com/7788dev/PandaTv",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.23/Panda-TV-1.2.16.apk",
+     "size": 14885908
+    }
+   ],
+   "order": 84,
+   "sizeMin": 14885908,
+   "pkg": "app.panda.tv",
+   "history": [
+    {
+     "version": "1.2.16",
+     "vc": 37,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v1.2.23",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.23/Panda-TV-1.2.16.apk",
+       "size": 14885908
+      }
+     ]
+    },
+    {
+     "version": "1.2.15",
+     "vc": 37,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "v1.2.22",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.22/Panda-TV-1.2.15.apk",
+       "size": 14873999
+      }
+     ]
+    },
+    {
+     "version": "1.2.14",
+     "vc": 37,
+     "date": "2026-12-28",
+     "source": "github",
+     "tag": "v1.2.21",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.21/Panda-TV-1.2.14.apk",
+       "size": 14870764
+      }
+     ]
+    },
+    {
+     "version": "1.2.13",
+     "vc": 37,
+     "date": "2026-12-27",
+     "source": "github",
+     "tag": "v1.2.20",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.20/Panda-TV-1.2.13.apk",
+       "size": 14870967
+      }
+     ]
+    },
+    {
+     "version": "1.2.12",
+     "vc": 37,
+     "date": "2026-12-24",
+     "source": "github",
+     "tag": "v1.2.19",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.19/Panda-TV-1.2.12.apk",
+       "size": 14839012
+      }
+     ]
+    },
+    {
+     "version": "1.2.11",
+     "vc": 37,
+     "date": "2026-12-20",
+     "source": "github",
+     "tag": "v1.2.17",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.17/Panda-TV-1.2.11.apk",
+       "size": 14808866
+      }
+     ]
+    },
+    {
+     "version": "1.2.10",
+     "vc": 37,
+     "date": "2026-12-20",
+     "source": "github",
+     "tag": "v1.2.16",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.16/Panda-TV-1.2.10.apk",
+       "size": 14804701
+      }
+     ]
+    },
+    {
+     "version": "1.2.9",
+     "vc": 37,
+     "date": "2026-12-18",
+     "source": "github",
+     "tag": "v1.2.14",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.14/Panda-TV-1.2.9.apk",
+       "size": 14776606
+      }
+     ]
+    },
+    {
+     "version": "1.2.8",
+     "vc": 37,
+     "date": "2026-12-15",
+     "source": "github",
+     "tag": "v1.2.13",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.13/Panda-TV-1.2.8.apk",
+       "size": 14719633
+      }
+     ]
+    },
+    {
+     "version": "1.2.7",
+     "vc": 37,
+     "date": "2026-12-14",
+     "source": "github",
+     "tag": "v1.2.12",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.12/Panda-TV-1.2.7.apk",
+       "size": 14238435
+      }
+     ]
+    },
+    {
+     "version": "1.2.16",
+     "vc": 37,
+     "date": "2027-01-01",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.23/Panda-TV-1.2.16.apk",
+       "size": 14885908
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ltv_launcher",
+   "name": "LTvLauncher",
+   "en": "LTvLauncher",
+   "pinyin": "ltv launcher zhuomian qidongqi",
+   "badge": "开源 · TV 桌面",
+   "accent": "#5C6BC0",
+   "cats": [
+    "launcher"
+   ],
+   "version": "2026.12.25",
+   "vc": 8124,
+   "minSdk": 21,
+   "short": "FLauncher 后继 · 极简无广告 TV 启动器",
+   "desc": "FLauncher 的活跃维护分支，主打快速、隐私与可定制，无广告无跟踪，完整适配遥控器方向键与 OK 键。",
+   "points": [
+    "开源、无广告、无遥测",
+    "完整 D-pad 遥控器操作",
+    "可隐藏应用、调整顺序并设置壁纸"
+   ],
+   "note": "安装后需按电视提示将 LTvLauncher 设为默认桌面；部分品牌电视需在系统设置中允许更换桌面。",
+   "source": "GitHub · leanbitlab-org/LtvLauncher",
+   "sourceUrl": "https://github.com/leanbitlab-org/LtvLauncher",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.25/LTvLauncher-arm64-v8a-release.apk",
+     "size": 10385237,
+     "label": "ARM64"
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.25/LTvLauncher-armeabi-v7a-release.apk",
+     "size": 10038901,
+     "label": "ARMv7"
+    }
+   ],
+   "order": 85,
+   "sizeMin": 10038901,
+   "pkg": "com.leanbitlab.ltvL",
+   "history": [
+    {
+     "version": "2026.12.25",
+     "vc": 8124,
+     "date": "2026-12-25",
+     "source": "github",
+     "tag": "v2026.12.25",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.25/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10385237
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.25/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 10038901
+      }
+     ]
+    },
+    {
+     "version": "2026.12.22",
+     "vc": 8124,
+     "date": "2026-12-21",
+     "source": "github",
+     "tag": "v2026.12.22",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.22/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10383467
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.22/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 10035718
+      }
+     ]
+    },
+    {
+     "version": "2026.12.17",
+     "vc": 8124,
+     "date": "2026-12-17",
+     "source": "github",
+     "tag": "v2026.12.17",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.17/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10379634
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.17/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 10027417
+      }
+     ]
+    },
+    {
+     "version": "2026.12.13",
+     "vc": 8124,
+     "date": "2026-12-13",
+     "source": "github",
+     "tag": "v2026.12.13",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.13/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10375109
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.13/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 10022436
+      }
+     ]
+    },
+    {
+     "version": "2026.12.12",
+     "vc": 8124,
+     "date": "2026-12-11",
+     "source": "github",
+     "tag": "v2026.12.12",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.12/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10372140
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.12/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 10021885
+      }
+     ]
+    },
+    {
+     "version": "2026.12.06",
+     "vc": 8124,
+     "date": "2026-12-05",
+     "source": "github",
+     "tag": "v2026.12.06",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.06/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10372829
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.06/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 10020964
+      }
+     ]
+    },
+    {
+     "version": "2026.11.28",
+     "vc": 8124,
+     "date": "2026-11-28",
+     "source": "github",
+     "tag": "v2026.11.28",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.11.28/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10371684
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.11.28/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 10019679
+      }
+     ]
+    },
+    {
+     "version": "2026.11.23",
+     "vc": 8124,
+     "date": "2026-11-23",
+     "source": "github",
+     "tag": "v2026.11.23",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.11.23/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10368709
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.11.23/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 10017541
+      }
+     ]
+    },
+    {
+     "version": "2026.11.22",
+     "vc": 8124,
+     "date": "2026-11-22",
+     "source": "github",
+     "tag": "v2026.11.22",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.11.22/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10350379
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.11.22/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 9993521
+      }
+     ]
+    },
+    {
+     "version": "2026.11.19",
+     "vc": 8124,
+     "date": "2026-11-18",
+     "source": "github",
+     "tag": "v2026.11.19",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.11.19/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10347523
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.11.19/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 9990460
+      }
+     ]
+    },
+    {
+     "version": "2026.12.25",
+     "vc": 8124,
+     "date": "2027-01-01",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.25/LTvLauncher-arm64-v8a-release.apk",
+       "size": 10385237
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.25/LTvLauncher-armeabi-v7a-release.apk",
+       "size": 10038901
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opentv",
+   "name": "OpenTV",
+   "en": "OpenTV",
+   "pinyin": "opentv iptv zhibo",
+   "badge": "开源 · IPTV",
+   "accent": "#00B8D4",
+   "cats": [
+    "live"
+   ],
+   "version": "0.20.0",
+   "vc": 59,
+   "minSdk": 23,
+   "short": "开源 IPTV 播放器 · 无账号、无订阅、无中间服务器",
+   "desc": "面向 Android TV、Fire TV 与手机的开源 IPTV 播放器，支持 M3U 播放列表、EPG 节目单、收藏与简洁的大屏界面。",
+   "points": [
+    "开源、无账号、无订阅",
+    "支持 M3U 播放列表与 EPG 节目单",
+    "原生 TV 遥控器操作，界面简洁"
+   ],
+   "note": "不内置直播源，需自行导入合法订阅或 M3U 列表。",
+   "source": "GitHub · opentvproject/opentv",
+   "sourceUrl": "https://github.com/opentvproject/opentv",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/opentvproject/opentv/releases/download/v0.20.0/opentv-v0.20.0.apk",
+     "size": 13321555
+    }
+   ],
+   "order": 86,
+   "sizeMin": 13321555,
+   "pkg": "app.opentv",
+   "history": [
+    {
+     "version": "0.20.0",
+     "vc": 59,
+     "date": "2026-12-31",
+     "source": "github",
+     "tag": "v0.20.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.20.0/opentv-v0.20.0.apk",
+       "size": 13321555
+      }
+     ]
+    },
+    {
+     "version": "0.19.2",
+     "vc": 59,
+     "date": "2026-12-30",
+     "source": "github",
+     "tag": "v0.19.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.19.2/opentv-v0.19.2.apk",
+       "size": 13244593
+      }
+     ]
+    },
+    {
+     "version": "0.19.1",
+     "vc": 59,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "v0.19.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.19.1/opentv-v0.19.1.apk",
+       "size": 13222248
+      }
+     ]
+    },
+    {
+     "version": "0.19.0",
+     "vc": 59,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "v0.19.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.19.0/opentv-v0.19.0.apk",
+       "size": 13222577
+      }
+     ]
+    },
+    {
+     "version": "0.18.0",
+     "vc": 59,
+     "date": "2026-12-29",
+     "source": "github",
+     "tag": "v0.18.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.18.0/opentv-v0.18.0.apk",
+       "size": 13125636
+      }
+     ]
+    },
+    {
+     "version": "0.17.5",
+     "vc": 59,
+     "date": "2026-12-28",
+     "source": "github",
+     "tag": "v0.17.5",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.17.5/opentv-v0.17.5.apk",
+       "size": 12810910
+      }
+     ]
+    },
+    {
+     "version": "0.17.4",
+     "vc": 59,
+     "date": "2026-12-28",
+     "source": "github",
+     "tag": "v0.17.4",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.17.4/opentv-v0.17.4.apk",
+       "size": 12800902
+      }
+     ]
+    },
+    {
+     "version": "0.17.3",
+     "vc": 59,
+     "date": "2026-12-26",
+     "source": "github",
+     "tag": "v0.17.3",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.17.3/opentv-v0.17.3.apk",
+       "size": 12790205
+      }
+     ]
+    },
+    {
+     "version": "0.17.2",
+     "vc": 59,
+     "date": "2026-12-25",
+     "source": "github",
+     "tag": "v0.17.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.17.2/opentv-v0.17.2.apk",
+       "size": 12756576
+      }
+     ]
+    },
+    {
+     "version": "0.17.1",
+     "vc": 59,
+     "date": "2026-12-25",
+     "source": "github",
+     "tag": "v0.17.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.17.1/opentv-v0.17.1.apk",
+       "size": 12677479
+      }
+     ]
+    },
+    {
+     "version": "0.20.0",
+     "vc": 59,
+     "date": "2027-01-01",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/opentvproject/opentv/releases/download/v0.20.0/opentv-v0.20.0.apk",
+       "size": 13321555
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiwee",
+   "name": "Tiwee",
+   "en": "Tiwee",
+   "pinyin": "tiwee iptv zhibo",
+   "badge": "开源 · 全球直播",
+   "accent": "#8A4DFF",
+   "cats": [
+    "live"
+   ],
+   "version": "1.3.2",
+   "vc": 103022,
+   "minSdk": 24,
+   "short": "开源全球公共电视频道 · 可导入自建播放列表",
+   "desc": "开源 Android TV 直播应用，内置全球公共电视频道，也支持添加自己的 M3U 播放列表，带收藏与节目单。",
+   "points": [
+    "免费开源，适配 Android TV 遥控器",
+    "内置公共频道，可按国家 / 分类浏览",
+    "支持自建播放列表、收藏与 EPG"
+   ],
+   "note": "内置频道来自公开来源，部分频道可能因网络或地区原因无法播放；请合规使用自建源。",
+   "source": "GitHub · neffex97/Tiwee",
+   "sourceUrl": "https://github.com/neffex97/Tiwee",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/neffex97/Tiwee/releases/download/v1.3.2/app-arm64-v8a-release.apk",
+     "size": 24669487,
+     "label": "ARM64",
+     "vc": 103022
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/neffex97/Tiwee/releases/download/v1.3.2/app-armeabi-v7a-release.apk",
+     "size": 22588727,
+     "label": "ARMv7",
+     "vc": 103021
+    }
+   ],
+   "order": 87,
+   "sizeMin": 22588727,
+   "pkg": "com.tiwee.media",
+   "history": [
+    {
+     "version": "1.3.2",
+     "vc": 103022,
+     "date": "2026-12-26",
+     "source": "github",
+     "tag": "v1.3.2",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/neffex97/Tiwee/releases/download/v1.3.2/app-arm64-v8a-release.apk",
+       "size": 24669487
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/neffex97/Tiwee/releases/download/v1.3.2/app-armeabi-v7a-release.apk",
+       "size": 22588727
+      }
+     ]
+    },
+    {
+     "version": "1.3.1",
+     "vc": 103022,
+     "date": "2026-12-25",
+     "source": "github",
+     "tag": "v1.3.1",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/neffex97/Tiwee/releases/download/v1.3.1/app-arm64-v8a-release.apk",
+       "size": 24669487
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/neffex97/Tiwee/releases/download/v1.3.1/app-armeabi-v7a-release.apk",
+       "size": 22551863
+      }
+     ]
+    },
+    {
+     "version": "1.3.0",
+     "vc": 103022,
+     "date": "2026-12-25",
+     "source": "github",
+     "tag": "v1.3.0",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/neffex97/Tiwee/releases/download/v1.3.0/app-arm64-v8a-release.apk",
+       "size": 24658934
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/neffex97/Tiwee/releases/download/v1.3.0/app-armeabi-v7a-release.apk",
+       "size": 22518122
+      }
+     ]
+    },
+    {
+     "version": "1.3.2",
+     "vc": 103022,
+     "date": "2027-01-01",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/neffex97/Tiwee/releases/download/v1.3.2/app-arm64-v8a-release.apk",
+       "size": 24669487
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/neffex97/Tiwee/releases/download/v1.3.2/app-armeabi-v7a-release.apk",
+       "size": 22588727
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dune",
+   "name": "DUNE",
+   "en": "DUNE",
+   "pinyin": "dune jellyfin yingyuan",
+   "badge": "开源 · Jellyfin",
+   "accent": "#7E57C2",
+   "cats": [
+    "player"
+   ],
+   "version": "0.1.1",
+   "vc": 1,
+   "minSdk": 21,
+   "short": "原生 Android TV Jellyfin 客户端 · 现代大屏影院",
+   "desc": "专为 Android TV 打造的开源 Jellyfin 客户端，提供现代化海报墙、继续观看、媒体库浏览与遥控器友好操作。",
+   "points": [
+    "原生 TV 界面，适配遥控器",
+    "连接自建 Jellyfin 媒体服务器",
+    "支持海报墙、继续观看与搜索"
+   ],
+   "note": "需要自备 Jellyfin 服务器与账号；本应用不提供任何影视资源。",
+   "source": "GitHub · Sam42a/DUNE",
+   "sourceUrl": "https://github.com/Sam42a/DUNE",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/Sam42a/DUNE/releases/download/v0.1.1/Dune.androidtv-0.1.1-release.apk",
+     "size": 35586113
+    }
+   ],
+   "order": 88,
+   "sizeMin": 35586113,
+   "pkg": "Dune.enhanced.tv",
+   "history": [
+    {
+     "version": "0.1.1",
+     "vc": 1,
+     "date": "2025-12-23",
+     "source": "github",
+     "tag": "v0.1.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Sam42a/DUNE/releases/download/v0.1.1/Dune.androidtv-0.1.1-release.apk",
+       "size": 35586113
+      }
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "vc": 1,
+     "date": "2025-12-03",
+     "source": "github",
+     "tag": "v0.1.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Sam42a/DUNE/releases/download/v0.1.0/Dune.androidtv-0.1.0-release.apk",
+       "size": 35908627
+      }
+     ]
+    },
+    {
+     "version": "0.0.7",
+     "vc": 1,
+     "date": "2025-07-30",
+     "source": "github",
+     "tag": "v0.0.7",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Sam42a/DUNE/releases/download/v0.0.7/Dune.androidtv-0.0.7-release.apk",
+       "size": 30540622
+      }
+     ]
+    },
+    {
+     "version": "0.0.6",
+     "vc": 1,
+     "date": "2025-07-15",
+     "source": "github",
+     "tag": "v0.0.6",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Sam42a/DUNE/releases/download/v0.0.6/Dune.androidtv-0.0.6-release.apk",
+       "size": 30503540
+      }
+     ]
+    },
+    {
+     "version": "0.0.5",
+     "vc": 1,
+     "date": "2025-06-13",
+     "source": "github",
+     "tag": "v0.0.5",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Sam42a/DUNE/releases/download/v0.0.5/Dune.androidtv-0.0.5-release.apk",
+       "size": 26837589
+      }
+     ]
+    },
+    {
+     "version": "0.0.4",
+     "vc": 1,
+     "date": "2025-06-11",
+     "source": "github",
+     "tag": "v0.0.4",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Sam42a/DUNE/releases/download/v0.0.4/Dune.androidtv-0.0.4-release.apk",
+       "size": 26973326
+      }
+     ]
+    },
+    {
+     "version": "0.1.1",
+     "vc": 1,
+     "date": "2027-01-01",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/Sam42a/DUNE/releases/download/v0.1.1/Dune.androidtv-0.1.1-release.apk",
+       "size": 35586113
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "utao_browser",
+   "name": "土拨鼠大屏浏览器",
+   "en": "UTao Browser",
+   "pinyin": "turbo dashuping liulanqi youtao",
+   "badge": "第三方 · TV 浏览器",
+   "accent": "#FFB74D",
+   "cats": [
+    "tools"
+   ],
+   "version": "20260623",
+   "vc": 54,
+   "minSdk": 21,
+   "short": "油桃TV 升级版 · 专为电视遥控器打造的大屏浏览器",
+   "desc": "由油桃 TV 升级而来的电视端浏览器，适配央视与卫视官网直播及主流视频网站，支持视频自动全屏与遥控器操作。",
+   "points": [
+    "专为电视大屏与遥控器设计",
+    "支持网址输入、视频自动全屏与选集",
+    "部分平台播放可配合土拨鼠遥控使用"
+   ],
+   "note": "第三方浏览器，不内置影视内容；部分网站的大屏播放能力取决于站点本身与配套遥控。",
+   "source": "官方下载 · 土拨鼠大屏浏览器 20260623",
+   "sourceUrl": "https://www.utao.tv/utao/",
+   "gh": false,
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/utao_browser/apk/utao-browser-20260623.apk",
+     "size": 6727693
+    }
+   ],
+   "order": 89,
+   "sizeMin": 6727693,
+   "pkg": "tv.utao.x5",
+   "history": [
+    {
+     "version": "20260623",
+     "vc": 54,
+     "date": "2027-01-01",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/utao_browser/apk/utao-browser-20260623.apk",
+       "size": 6727693
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mj_market",
+   "name": "美家市场",
+   "en": "MJ Market",
+   "pinyin": "meijia shichang yingyongshichang",
+   "badge": "第三方 · TV 市场",
+   "accent": "#3D5AFE",
+   "cats": [
+    "market"
+   ],
+   "version": "3.3.1",
+   "vc": 331,
+   "minSdk": 17,
+   "short": "第三方电视应用市场 · 直播、影视与工具合集",
+   "desc": "面向智能电视、盒子与投影的第三方应用市场，聚合电视直播、影音播放、工具与教育类 TV 应用，支持遥控器操作。",
+   "points": [
+    "专为电视与盒子适配的应用市场",
+    "覆盖直播、影视、工具与教育分类",
+    "安装包轻巧，兼容低版本 Android"
+   ],
+   "note": "第三方应用市场，其内应用由该市场自行提供；请自行甄别内容来源与合规性。",
+   "source": "美家市场 3.3.1 原版安装包",
+   "sourceUrl": "https://www.mjapk.com/",
+   "gh": false,
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/mj_market/apk/mj-market-3.3.1.apk",
+     "size": 8418068
+    }
+   ],
+   "order": 90,
+   "sizeMin": 8418068,
+   "pkg": "com.mjapk.store",
+   "history": [
+    {
+     "version": "3.3.1",
+     "vc": 331,
+     "date": "2027-01-01",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/apps/mj_market/apk/mj-market-3.3.1.apk",
+       "size": 8418068
       }
      ]
     }
