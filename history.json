@@ -2,8 +2,23 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2027-01-01T16:20:49+08:00",
+  "updatedAt": "2027-01-01T16:33:40+08:00",
   "versions": [
+    {
+      "versionCode": 18,
+      "versionName": "1.3.1",
+      "publishedAt": "2027-01-01T16:33:40+08:00",
+      "size": 2129535,
+      "sha256": "9e8abfb015ba96aa93278c72765978f36d09f0bf33f3208df5a6fd7498c5490d",
+      "apkPath": "apk/xingmu-tv-store-1.3.1.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "继续优化应用下载速度：扩展可用 GitHub 加速线路，最多同时启用 10 条镜像 + 直连、32 路并发分块下载",
+        "测速改为更长采样，识别“开头很快、随后限速”的代理；下载过程中实时监测每条线路速度，慢线自动降权并在分块中途切换快线，不再被一条几十 KB/s 的线路拖住",
+        "保留已有断点进度，升级后未下完的应用会从原进度继续下载"
+      ]
+    },
     {
       "versionCode": 17,
       "versionName": "1.3.0",
