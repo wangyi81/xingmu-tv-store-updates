@@ -2,8 +2,23 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2027-01-01T16:12:57+08:00",
+  "updatedAt": "2027-01-01T16:20:49+08:00",
   "versions": [
+    {
+      "versionCode": 17,
+      "versionName": "1.3.0",
+      "publishedAt": "2027-01-01T16:20:49+08:00",
+      "size": 2129535,
+      "sha256": "2ea4c81e2a2788845cf27142af7fd41bedfef6cf9bef2b1a648ad91325b113ea",
+      "apkPath": "apk/xingmu-tv-store-1.3.0.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "修复远端旧目录缓存覆盖导致 BiliSail 哔帆、Simple Live 等新增应用消失的问题：远端目录与内置 90 款目录合并兜底，任何应用都不会被旧缓存删掉",
+        "优化应用自更新连接速度：移除失效 Release 探测线路，优先使用可用加速线路，小更新包探到可用线路立即开始下载",
+        "缩短单连接回退超时，减少更新时卡在“正在连接线路”的等待"
+      ]
+    },
     {
       "versionCode": 16,
       "versionName": "1.2.9",

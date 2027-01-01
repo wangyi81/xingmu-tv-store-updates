@@ -282,7 +282,7 @@ if (args.noRelease) {
 }
 
 // 5) 清 jsDelivr 缓存（尽力而为）
-for (const purgePath of ['latest.json', apkRel]) {
+for (const purgePath of ['latest.json', 'catalog.json', apkRel]) {
   try {
     const r = await fetch(`https://purge.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/${purgePath}`, { signal: AbortSignal.timeout(8000) });
     info(`jsDelivr 缓存刷新（${purgePath}）：HTTP ${r.status}`);
