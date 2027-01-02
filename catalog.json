@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T15:37:48+08:00",
+ "generatedAt": "2027-01-02T01:11:53+08:00",
  "app": "com.xingmu.tvstore",
  "featured": "fongmi_tv",
  "picks": [
@@ -75,7 +75,7 @@
     "video",
     "live"
    ],
-   "version": "6.0.0",
+   "version": "6.0.1",
    "vc": 599,
    "minSdk": 24,
    "short": "高人气开源影视壳 · 点播、直播、投屏",
@@ -93,21 +93,42 @@
    "variants": [
     {
      "abi": "arm64-v8a",
-     "url": "https://github.com/FongMi/Release/releases/download/6.0.0/leanback-arm64_v8a.apk",
-     "size": 60863162,
+     "url": "https://github.com/FongMi/Release/releases/download/6.0.1/leanback-arm64_v8a.apk",
+     "size": 60899801,
      "label": "ARM64"
     },
     {
      "abi": "armeabi-v7a",
-     "url": "https://github.com/FongMi/Release/releases/download/6.0.0/leanback-armeabi_v7a.apk",
-     "size": 51958158,
+     "url": "https://github.com/FongMi/Release/releases/download/6.0.1/leanback-armeabi_v7a.apk",
+     "size": 51994797,
      "label": "ARMv7"
     }
    ],
    "order": 1,
-   "sizeMin": 51958158,
+   "sizeMin": 51994797,
    "pkg": "com.fongmi.android.tv",
    "history": [
+    {
+     "version": "6.0.1",
+     "vc": 599,
+     "date": "2027-01-01",
+     "source": "github",
+     "tag": "6.0.1",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/FongMi/Release/releases/download/6.0.1/leanback-arm64_v8a.apk",
+       "size": 60899801
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/FongMi/Release/releases/download/6.0.1/leanback-armeabi_v7a.apk",
+       "size": 51994797
+      }
+     ]
+    },
     {
      "version": "6.0.0",
      "vc": 599,
@@ -193,6 +214,26 @@
      ]
     },
     {
+     "version": "6.0.1",
+     "vc": 599,
+     "date": "2027-01-02",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "arm64-v8a",
+       "label": "ARM64",
+       "url": "https://github.com/FongMi/Release/releases/download/6.0.1/leanback-arm64_v8a.apk",
+       "size": 60899801
+      },
+      {
+       "abi": "armeabi-v7a",
+       "label": "ARMv7",
+       "url": "https://github.com/FongMi/Release/releases/download/6.0.1/leanback-armeabi_v7a.apk",
+       "size": 51994797
+      }
+     ]
+    },
+    {
      "version": "6.0.0",
      "vc": 599,
      "date": "2027-01-01",
@@ -233,7 +274,7 @@
      ]
     }
    ],
-   "updatedAt": "2027-01-01"
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "bv_cn",
@@ -1694,7 +1735,7 @@
    "cats": [
     "launcher"
    ],
-   "version": "2.40",
+   "version": "2.41",
    "vc": 199,
    "minSdk": 21,
    "short": "国人开源的极简电视桌面 · tvOS 风格、轻量流畅",
@@ -1711,14 +1752,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.40/aerial-standard.apk",
-     "size": 3283306
+     "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.41/aerial-standard.apk",
+     "size": 3285020
     }
    ],
    "order": 13,
-   "sizeMin": 3283306,
+   "sizeMin": 3285020,
    "pkg": "app.orchard.tv",
    "history": [
+    {
+     "version": "2.41",
+     "vc": 199,
+     "date": "2027-01-01",
+     "source": "github",
+     "tag": "v2.41",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.41/aerial-standard.apk",
+       "size": 3285020
+      }
+     ]
+    },
     {
      "version": "2.40",
      "vc": 199,
@@ -1855,17 +1911,16 @@
      ]
     },
     {
-     "version": "2.31",
+     "version": "2.41",
      "vc": 199,
-     "date": "2026-12-15",
-     "source": "github",
-     "tag": "v2.31",
+     "date": "2027-01-02",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.31/aerial-standard.apk",
-       "size": 3269512
+       "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.41/aerial-standard.apk",
+       "size": 3285020
       }
      ]
     },
@@ -1940,7 +1995,7 @@
      ]
     }
    ],
-   "updatedAt": "2027-01-01"
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "leanback_fire",
@@ -3248,7 +3303,7 @@
    "cats": [
     "live"
    ],
-   "version": "5.2.3",
+   "version": "5.3.0",
    "vc": 50203,
    "minSdk": 26,
    "short": "原生 Android TV IPTV 播放器 · 支持 M3U / Xtream / Stalker",
@@ -3266,14 +3321,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.2.3/OwnTV-v5.2.3.apk",
-     "size": 62767924
+     "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.3.0/OwnTV-v5.3.0.apk",
+     "size": 63363480
     }
    ],
    "order": 30,
-   "sizeMin": 62767924,
+   "sizeMin": 63363480,
    "pkg": "tv.own.owntv",
    "history": [
+    {
+     "version": "5.3.0",
+     "vc": 50203,
+     "date": "2027-01-01",
+     "source": "github",
+     "tag": "v5.3.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.3.0/OwnTV-v5.3.0.apk",
+       "size": 63363480
+      }
+     ]
+    },
     {
      "version": "5.2.3",
      "vc": 50203,
@@ -3410,17 +3480,16 @@
      ]
     },
     {
-     "version": "5.0.0",
+     "version": "5.3.0",
      "vc": 50203,
-     "date": "2026-09-14",
-     "source": "github",
-     "tag": "v5.0.0",
+     "date": "2027-01-02",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.0.0/OwnTV-v5.0.0.apk",
-       "size": 57910709
+       "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.3.0/OwnTV-v5.3.0.apk",
+       "size": 63363480
       }
      ]
     },
@@ -3438,7 +3507,8 @@
       }
      ]
     }
-   ]
+   ],
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "streamvault",
@@ -6463,8 +6533,8 @@
    "cats": [
     "video"
    ],
-   "version": "2.5.34",
-   "vc": 55,
+   "version": "2.5.42",
+   "vc": 63,
    "minSdk": 23,
    "short": "第三方快手 TV 客户端 · 原生大屏刷短视频、搜索与登录",
    "desc": "面向 Android TV 的第三方快手客户端，原生大屏界面与遥控器适配，支持沉浸式上下切换刷视频、扫码登录、搜索、作者主页、关注、收藏与播放设置，持续多线路更新并校验安装包。",
@@ -6481,7 +6551,7 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://raw.githubusercontent.com/wangyi81/kuaishoutv-updates/main/apk/kuaishoutv-2.5.34.apk",
+     "url": "https://raw.githubusercontent.com/wangyi81/kuaishoutv-updates/main/apk/kuaishoutv-2.5.42.apk",
      "size": 15186652
     }
    ],
@@ -6489,6 +6559,20 @@
    "sizeMin": 15186652,
    "pkg": "com.kuaishoutv.tv",
    "history": [
+    {
+     "version": "2.5.42",
+     "vc": 63,
+     "date": "2027-01-02",
+     "source": "store",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://raw.githubusercontent.com/wangyi81/kuaishoutv-updates/main/apk/kuaishoutv-2.5.42.apk",
+       "size": 15186652
+      }
+     ]
+    },
     {
      "version": "2.5.34",
      "vc": 55,
@@ -6518,7 +6602,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-27"
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "ghosten_player",
@@ -8517,7 +8601,7 @@
     "tools",
     "cast"
    ],
-   "version": "1.3.0",
+   "version": "1.4.0",
    "vc": 38,
    "minSdk": 28,
    "short": "局域网网页遥控器 · 手机推送安装 APK、远程打字",
@@ -8535,14 +8619,59 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.3.0/bb-cast-1.3.0.apk",
-     "size": 12190759
+     "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.4.0/bb-cast-1.4.0.apk",
+     "size": 6528235
     }
    ],
    "order": 74,
-   "sizeMin": 12190759,
+   "sizeMin": 6528235,
    "pkg": "com.bbcast.tv",
    "history": [
+    {
+     "version": "1.4.0",
+     "vc": 38,
+     "date": "2027-01-02",
+     "source": "github",
+     "tag": "v1.4.0",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.4.0/bb-cast-1.4.0.apk",
+       "size": 6528235
+      }
+     ]
+    },
+    {
+     "version": "1.3.2",
+     "vc": 38,
+     "date": "2027-01-01",
+     "source": "github",
+     "tag": "v1.3.2",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.3.2/bb-cast-1.3.2.apk",
+       "size": 12209831
+      }
+     ]
+    },
+    {
+     "version": "1.3.1",
+     "vc": 38,
+     "date": "2027-01-01",
+     "source": "github",
+     "tag": "v1.3.1",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.3.1/bb-cast-1.3.1.apk",
+       "size": 12208267
+      }
+     ]
+    },
     {
      "version": "1.3.0",
      "vc": 38,
@@ -8649,47 +8778,16 @@
      ]
     },
     {
-     "version": "1.1.2",
+     "version": "1.4.0",
      "vc": 38,
-     "date": "2026-12-04",
-     "source": "github",
-     "tag": "v1.1.2",
+     "date": "2027-01-02",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.1.2/bb-cast-1.1.2.apk",
-       "size": 12104632
-      }
-     ]
-    },
-    {
-     "version": "1.1.1",
-     "vc": 38,
-     "date": "2026-12-01",
-     "source": "github",
-     "tag": "v1.1.1",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.1.1/bb-cast-1.1.1.apk",
-       "size": 12086948
-      }
-     ]
-    },
-    {
-     "version": "1.1.0",
-     "vc": 38,
-     "date": "2026-12-01",
-     "source": "github",
-     "tag": "v1.1.0",
-     "variants": [
-      {
-       "abi": "universal",
-       "label": "",
-       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.1.0/bb-cast-1.1.0.apk",
-       "size": 12086796
+       "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.4.0/bb-cast-1.4.0.apk",
+       "size": 6528235
       }
      ]
     },
@@ -8736,7 +8834,7 @@
      ]
     }
    ],
-   "updatedAt": "2027-01-01"
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "lean_keyboard",
@@ -10071,7 +10169,7 @@
    "cats": [
     "video"
    ],
-   "version": "1.2.16",
+   "version": "1.2.17",
    "vc": 37,
    "minSdk": 21,
    "short": "第三方 TV 影视客户端 · 自动连播与直播回放",
@@ -10088,14 +10186,29 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.23/Panda-TV-1.2.16.apk",
-     "size": 14885908
+     "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.24/Panda-TV-1.2.17.apk",
+     "size": 14887315
     }
    ],
    "order": 84,
-   "sizeMin": 14885908,
+   "sizeMin": 14887315,
    "pkg": "app.panda.tv",
    "history": [
+    {
+     "version": "1.2.17",
+     "vc": 37,
+     "date": "2027-01-01",
+     "source": "github",
+     "tag": "v1.2.24",
+     "variants": [
+      {
+       "abi": "universal",
+       "label": "",
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.24/Panda-TV-1.2.17.apk",
+       "size": 14887315
+      }
+     ]
+    },
     {
      "version": "1.2.16",
      "vc": 37,
@@ -10232,17 +10345,16 @@
      ]
     },
     {
-     "version": "1.2.7",
+     "version": "1.2.17",
      "vc": 37,
-     "date": "2026-12-14",
-     "source": "github",
-     "tag": "v1.2.12",
+     "date": "2027-01-02",
+     "source": "store",
      "variants": [
       {
        "abi": "universal",
        "label": "",
-       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.12/Panda-TV-1.2.7.apk",
-       "size": 14238435
+       "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.24/Panda-TV-1.2.17.apk",
+       "size": 14887315
       }
      ]
     },
@@ -10260,7 +10372,8 @@
       }
      ]
     }
-   ]
+   ],
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "ltv_launcher",
