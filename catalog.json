@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-02T01:11:53+08:00",
+ "generatedAt": "2027-01-02T21:08:10+08:00",
  "app": "com.xingmu.tvstore",
  "featured": "fongmi_tv",
  "picks": [
@@ -75,7 +75,7 @@
     "video",
     "live"
    ],
-   "version": "6.0.1",
+   "version": "5.9.9",
    "vc": 599,
    "minSdk": 24,
    "short": "高人气开源影视壳 · 点播、直播、投屏",
@@ -93,19 +93,19 @@
    "variants": [
     {
      "abi": "arm64-v8a",
-     "url": "https://github.com/FongMi/Release/releases/download/6.0.1/leanback-arm64_v8a.apk",
-     "size": 60899801,
+     "url": "https://github.com/FongMi/Release/releases/download/5.9.9/leanback-arm64_v8a.apk",
+     "size": 57991836,
      "label": "ARM64"
     },
     {
      "abi": "armeabi-v7a",
-     "url": "https://github.com/FongMi/Release/releases/download/6.0.1/leanback-armeabi_v7a.apk",
-     "size": 51994797,
+     "url": "https://github.com/FongMi/Release/releases/download/5.9.9/leanback-armeabi_v7a.apk",
+     "size": 49234286,
      "label": "ARMv7"
     }
    ],
    "order": 1,
-   "sizeMin": 51994797,
+   "sizeMin": 49234286,
    "pkg": "com.fongmi.android.tv",
    "history": [
     {
@@ -1735,7 +1735,7 @@
    "cats": [
     "launcher"
    ],
-   "version": "2.41",
+   "version": "2.36",
    "vc": 199,
    "minSdk": 21,
    "short": "国人开源的极简电视桌面 · tvOS 风格、轻量流畅",
@@ -1752,12 +1752,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.41/aerial-standard.apk",
-     "size": 3285020
+     "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.36/aerial-standard.apk",
+     "size": 3277982
     }
    ],
    "order": 13,
-   "sizeMin": 3285020,
+   "sizeMin": 3277982,
    "pkg": "app.orchard.tv",
    "history": [
     {
@@ -2858,7 +2858,7 @@
    "cats": [
     "video"
    ],
-   "version": "33.07",
+   "version": "32.99",
    "vc": 2489,
    "minSdk": 17,
    "short": "开源 YouTube TV 客户端 · 去广告、支持 4K/60",
@@ -2876,19 +2876,19 @@
    "variants": [
     {
      "abi": "arm64-v8a",
-     "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_arm64-v8a.apk",
-     "size": 26939765,
+     "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_arm64-v8a.apk",
+     "size": 26895008,
      "label": "ARM64"
     },
     {
      "abi": "armeabi-v7a",
-     "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_armeabi-v7a.apk",
-     "size": 25726081,
+     "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_armeabi-v7a.apk",
+     "size": 25681348,
      "label": "ARMv7"
     }
    ],
    "order": 28,
-   "sizeMin": 25726081,
+   "sizeMin": 25681348,
    "pkg": "org.smarttube.stable",
    "history": [
     {
@@ -3303,7 +3303,7 @@
    "cats": [
     "live"
    ],
-   "version": "5.3.0",
+   "version": "5.2.3",
    "vc": 50203,
    "minSdk": 26,
    "short": "原生 Android TV IPTV 播放器 · 支持 M3U / Xtream / Stalker",
@@ -3321,12 +3321,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.3.0/OwnTV-v5.3.0.apk",
-     "size": 63363480
+     "url": "https://github.com/ahXN00/OwnTV/releases/download/v5.2.3/OwnTV-v5.2.3.apk",
+     "size": 62767924
     }
    ],
    "order": 30,
-   "sizeMin": 63363480,
+   "sizeMin": 62767924,
    "pkg": "tv.own.owntv",
    "history": [
     {
@@ -3520,7 +3520,7 @@
    "cats": [
     "live"
    ],
-   "version": "1.3.1",
+   "version": "1.3.0",
    "vc": 32,
    "minSdk": 25,
    "short": "为 Android TV 打造的免费开源 IPTV 播放器",
@@ -3538,12 +3538,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/Davidona/StreamVault-IPTV/releases/download/v1.3.1/StreamVault-1.3.1.apk",
-     "size": 63931559
+     "url": "https://github.com/Davidona/StreamVault-IPTV/releases/download/v1.3.0/StreamVault-1.3.0.apk",
+     "size": 63460942
     }
    ],
    "order": 31,
-   "sizeMin": 63931559,
+   "sizeMin": 63460942,
    "pkg": "com.streamvault.app",
    "history": [
     {
@@ -4290,7 +4290,7 @@
    "cats": [
     "video"
    ],
-   "version": "3.0.68",
+   "version": "2.5.65",
    "vc": 65,
    "minSdk": 23,
    "short": "专为电视遥控器打造的大屏抖音 · 刷视频、看直播、搜索",
@@ -4308,12 +4308,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/mytv-android/myDV/releases/download/V3.0.68/myDV-3.0.68.apk",
-     "size": 13681903
+     "url": "https://github.com/mytv-android/myDV/releases/download/V2.5.65/myDV-2.5.65.apk",
+     "size": 13384125
     }
    ],
    "order": 36,
-   "sizeMin": 13681903,
+   "sizeMin": 13384125,
    "pkg": "com.github.mytv.dv",
    "history": [
     {
@@ -5883,7 +5883,7 @@
    "cats": [
     "launcher"
    ],
-   "version": "3.7.39",
+   "version": "3.7.37",
    "vc": 59,
    "minSdk": 17,
    "short": "开源无广告电视桌面 · 手机扫码装应用、清理预装与遥控",
@@ -5901,12 +5901,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.39/gentv-tv-v3.7.39-code61.apk",
-     "size": 9014224
+     "url": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.37/gentv-tv-v3.7.37-code59.apk",
+     "size": 8175903
     }
    ],
    "order": 59,
-   "sizeMin": 9014224,
+   "sizeMin": 8175903,
    "pkg": "com.gentv.tv",
    "history": [
     {
@@ -6114,7 +6114,7 @@
    "cats": [
     "launcher"
    ],
-   "version": "6.0",
+   "version": "5.4",
    "vc": 443,
    "minSdk": 21,
    "short": "颜值与实用兼备的开源电视桌面 · 自定义底栏、天气与音乐卡片",
@@ -6132,12 +6132,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-standard.apk",
-     "size": 6820905
+     "url": "https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk",
+     "size": 6705401
     }
    ],
    "order": 60,
-   "sizeMin": 6820905,
+   "sizeMin": 6705401,
    "pkg": "app.halotv.launcher",
    "history": [
     {
@@ -6533,8 +6533,8 @@
    "cats": [
     "video"
    ],
-   "version": "2.5.42",
-   "vc": 63,
+   "version": "2.5.33",
+   "vc": 54,
    "minSdk": 23,
    "short": "第三方快手 TV 客户端 · 原生大屏刷短视频、搜索与登录",
    "desc": "面向 Android TV 的第三方快手客户端，原生大屏界面与遥控器适配，支持沉浸式上下切换刷视频、扫码登录、搜索、作者主页、关注、收藏与播放设置，持续多线路更新并校验安装包。",
@@ -6551,12 +6551,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://raw.githubusercontent.com/wangyi81/kuaishoutv-updates/main/apk/kuaishoutv-2.5.42.apk",
-     "size": 15186652
+     "url": "https://raw.githubusercontent.com/wangyi81/kuaishoutv-updates/main/apk/kuaishoutv-2.5.33.apk",
+     "size": 15153825
     }
    ],
    "order": 62,
-   "sizeMin": 15186652,
+   "sizeMin": 15153825,
    "pkg": "com.kuaishoutv.tv",
    "history": [
     {
@@ -7244,7 +7244,7 @@
     "live",
     "player"
    ],
-   "version": "1.7",
+   "version": "1.6",
    "vc": 25,
    "minSdk": 24,
    "short": "开源 Android TV IPTV 播放器 · 节目单、回看与收藏",
@@ -7262,12 +7262,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.7/IPVIO-Stream.apk",
-     "size": 29580859
+     "url": "https://github.com/Emrodev/IPVIO-Stream/releases/download/v1.6/IPVIO-Stream.apk",
+     "size": 28791168
     }
    ],
    "order": 67,
-   "sizeMin": 29580859,
+   "sizeMin": 28791168,
    "pkg": "com.ipvio.stream",
    "history": [
     {
@@ -7462,7 +7462,7 @@
     "player",
     "live"
    ],
-   "version": "3.9.8",
+   "version": "3.5.0",
    "vc": 30500,
    "minSdk": 21,
    "short": "Apple TV 风格多源播放器 · M3U、Xtream、Plex、Emby 与 Jellyfin",
@@ -7480,12 +7480,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/Knikt/APL-TV/releases/download/v3.9.8/apl-tv-android.apk",
-     "size": 13264241
+     "url": "https://github.com/Knikt/APL-TV/releases/download/v3.5.0/apl-tv-android.apk",
+     "size": 12631535
     }
    ],
    "order": 68,
-   "sizeMin": 13264241,
+   "sizeMin": 12631535,
    "pkg": "com.knikt.apltv",
    "history": [
     {
@@ -7818,7 +7818,7 @@
    "cats": [
     "player"
    ],
-   "version": "1.39.7",
+   "version": "1.39.3",
    "vc": 49,
    "minSdk": 24,
    "short": "客厅全能播放器 · 杜比视界/HDR、海报墙、网盘与 NAS",
@@ -7836,12 +7836,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.7/VisionMPV-AndroidTV-v1.39.7.apk",
-     "size": 132243294
+     "url": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.3/VisionMPV-AndroidTV-v1.39.3.apk",
+     "size": 99488570
     }
    ],
    "order": 70,
-   "sizeMin": 132243294,
+   "sizeMin": 99488570,
    "pkg": "com.visionmpv.tv",
    "history": [
     {
@@ -8077,7 +8077,7 @@
    "cats": [
     "video"
    ],
-   "version": "1.2.0",
+   "version": "1.1.1",
    "vc": 1081,
    "minSdk": 24,
    "short": "开源跨端影视库 · 自带插件源，海报墙与跨屏续播",
@@ -8095,19 +8095,19 @@
    "variants": [
     {
      "abi": "arm64-v8a",
-     "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0/app-full-arm64-v8a-release.apk",
-     "size": 77926353,
+     "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.1.1/app-full-arm64-v8a-release.apk",
+     "size": 55503081,
      "label": "ARM64"
     },
     {
      "abi": "armeabi-v7a",
-     "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0/app-full-armeabi-v7a-release.apk",
-     "size": 74757203,
+     "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.1.1/app-full-armeabi-v7a-release.apk",
+     "size": 53572219,
      "label": "ARMv7"
     }
    ],
    "order": 71,
-   "sizeMin": 74757203,
+   "sizeMin": 53572219,
    "pkg": "com.nuvio.tv",
    "history": [
     {
@@ -8601,7 +8601,7 @@
     "tools",
     "cast"
    ],
-   "version": "1.4.0",
+   "version": "1.1.6",
    "vc": 38,
    "minSdk": 28,
    "short": "局域网网页遥控器 · 手机推送安装 APK、远程打字",
@@ -8619,12 +8619,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.4.0/bb-cast-1.4.0.apk",
-     "size": 6528235
+     "url": "https://github.com/imbbbbb/bb-cast/releases/download/v1.1.6/bb-cast-1.1.6.apk",
+     "size": 12113556
     }
    ],
    "order": 74,
-   "sizeMin": 6528235,
+   "sizeMin": 12113556,
    "pkg": "com.bbcast.tv",
    "history": [
     {
@@ -9018,7 +9018,7 @@
    "cats": [
     "music"
    ],
-   "version": "1.9.38",
+   "version": "1.9.37",
    "vc": 284001,
    "minSdk": 21,
    "short": "洛雪音乐生态的大屏 TV 播放器 · 流光歌词与手机扫码掌控",
@@ -9036,19 +9036,19 @@
    "variants": [
     {
      "abi": "arm64-v8a",
-     "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.38/ZL-Musicos-v1.9.38-arm64-v8a.apk",
-     "size": 17028696,
+     "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.37/ZL-Musicos-v1.9.37-arm64-v8a.apk",
+     "size": 17020590,
      "label": "ARM64"
     },
     {
      "abi": "armeabi-v7a",
-     "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.38/ZL-Musicos-v1.9.38-armeabi-v7a.apk",
-     "size": 16021804,
+     "url": "https://github.com/kaosZL/ZL_Musicos/releases/download/v1.9.37/ZL-Musicos-v1.9.37-armeabi-v7a.apk",
+     "size": 16013691,
      "label": "ARMv7"
     }
    ],
    "order": 76,
-   "sizeMin": 16021804,
+   "sizeMin": 16013691,
    "pkg": "cn.toside.music.mobile",
    "history": [
     {
@@ -9293,7 +9293,7 @@
    "cats": [
     "video"
    ],
-   "version": "2.2.5",
+   "version": "2.1.6",
    "vc": 20106,
    "minSdk": 22,
    "short": "无广告的电视端 YouTube 客户端 · 毛玻璃界面、开箱即用",
@@ -9311,12 +9311,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.2.5/MeeTubeTV.apk",
-     "size": 7217606
+     "url": "https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.1.6/MeeTubeTV.apk",
+     "size": 6992685
     }
    ],
    "order": 77,
-   "sizeMin": 7217606,
+   "sizeMin": 6992685,
    "pkg": "io.yash.meetube.tv",
    "history": [
     {
@@ -10169,7 +10169,7 @@
    "cats": [
     "video"
    ],
-   "version": "1.2.17",
+   "version": "1.2.16",
    "vc": 37,
    "minSdk": 21,
    "short": "第三方 TV 影视客户端 · 自动连播与直播回放",
@@ -10186,12 +10186,12 @@
    "variants": [
     {
      "abi": "universal",
-     "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.24/Panda-TV-1.2.17.apk",
-     "size": 14887315
+     "url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.23/Panda-TV-1.2.16.apk",
+     "size": 14885908
     }
    ],
    "order": 84,
-   "sizeMin": 14887315,
+   "sizeMin": 14885908,
    "pkg": "app.panda.tv",
    "history": [
     {
@@ -11221,6 +11221,380 @@
      ]
     }
    ]
+  },
+  {
+   "id": "castbay",
+   "name": "映湾投屏 CastBay",
+   "en": "CastBay",
+   "pinyin": "yingwan touping castbay airplay miplay dlna",
+   "badge": "开源 · 投屏接收",
+   "accent": "#7C5CFF",
+   "cats": [
+    "cast"
+   ],
+   "version": "1.16.3",
+   "vc": 148,
+   "minSdk": 23,
+   "short": "开源 AirPlay / MiPlay / DLNA 投屏接收端",
+   "desc": "面向电视与大屏的开源投屏接收器，支持 AirPlay、MiPlay 与 DLNA，手机视频、相册和屏幕镜像可直接投到电视。",
+   "points": [
+    "开源免费，电视端原生大屏界面",
+    "支持 AirPlay、MiPlay、DLNA 多种协议",
+    "适合苹果与安卓手机投到电视/盒子"
+   ],
+   "note": "投屏协议受手机系统与网络环境影响；请确保投屏内容来源合规。",
+   "source": "GitHub · weenas/castbay",
+   "sourceUrl": "https://github.com/weenas/castbay",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/weenas/castbay/releases/download/v1.16.3/CastBay-1.16.3.apk",
+     "size": 8375491
+    }
+   ],
+   "order": 91,
+   "sizeMin": 8375491,
+   "pkg": "com.weenas.castbay"
+  },
+  {
+   "id": "catmovie",
+   "name": "小猫影视",
+   "en": "CatMovie",
+   "pinyin": "xiaomao yingshi catmovie catmovie",
+   "badge": "开源 · 全平台影视",
+   "accent": "#2E5BFF",
+   "cats": [
+    "video"
+   ],
+   "version": "2.6.1",
+   "vc": 2001,
+   "minSdk": 24,
+   "short": "跨平台开源影视播放器 · 支持 VOD / JS 扩展源",
+   "desc": "小猫影视是一款全平台开源影视播放器，支持 VOD 与 JS 扩展源，界面清爽、遥控器可操作，需自行导入合规内容源。",
+   "points": [
+    "开源跨平台，支持 Android TV 大屏",
+    "支持 VOD 与 JS 扩展源，扩展灵活",
+    "无内置影视内容，自备合规源"
+   ],
+   "note": "空壳播放器，不内置任何影视源；需自行导入合法接口，本商店不对内容来源负责。",
+   "source": "GitHub · waifu-project/movie",
+   "sourceUrl": "https://github.com/waifu-project/movie",
+   "gh": true,
+   "repo": "waifu-project/movie",
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/waifu-project/movie/releases/download/release-v2.6.1/catmovie.apk",
+     "size": 48446688,
+     "label": "ARM64",
+     "vc": 2001
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/waifu-project/movie/releases/download/release-v2.6.1/catmovie-legacy.apk",
+     "size": 45736952,
+     "label": "ARMv7",
+     "vc": 1001
+    }
+   ],
+   "order": 92,
+   "sizeMin": 45736952,
+   "pkg": "io.github.d1y.catmovie"
+  },
+  {
+   "id": "meow_tv",
+   "name": "猫窝 Meow TV",
+   "en": "Meow TV",
+   "pinyin": "maowo meow tv yingyin zhibo",
+   "badge": "开源 · 跨端影音",
+   "accent": "#14B8A6",
+   "cats": [
+    "video",
+    "live"
+   ],
+   "version": "1.8.3",
+   "vc": 1803,
+   "minSdk": 26,
+   "short": "跨端影音客户端 · 手机/电视/NAS 同源同进度",
+   "desc": "猫窝 Meow TV 是跨端影音客户端，支持点播、直播、音乐与个人片库，手机、电脑、电视同源同进度，内容源由用户自行导入。",
+   "points": [
+    "TV 端专门适配，支持遥控器与海报墙",
+    "支持直播、点播与音乐等扩展源",
+    "多端同步进度，手机选片电视播放"
+   ],
+   "note": "应用不内置内容源，需自行导入合法片库或订阅；请遵守内容版权规定。",
+   "source": "GitHub · upchr/meow",
+   "sourceUrl": "https://github.com/upchr/meow",
+   "gh": true,
+   "repo": "upchr/meow",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/upchr/meow/releases/download/release-v1.8.3/MeowTV_02_tv_1.8.3.apk",
+     "size": 44714593
+    }
+   ],
+   "order": 93,
+   "sizeMin": 44714593,
+   "pkg": "com.meow.tv"
+  },
+  {
+   "id": "miracast_receiver",
+   "name": "Miracast 无线投屏",
+   "en": "Miracast Receiver",
+   "pinyin": "miracast wuxian touping wuxiantouping",
+   "badge": "开源 · 无线投屏",
+   "accent": "#1A73E8",
+   "cats": [
+    "cast"
+   ],
+   "version": "1.2.21",
+   "vc": 30,
+   "minSdk": 23,
+   "short": "开源 Miracast 接收端 · 安卓/Windows 无线投屏",
+   "desc": "开源 Android TV Miracast 接收器，让安卓手机或 Windows 电脑通过系统自带无线投屏直接镜像到电视大屏。",
+   "points": [
+    "开源无广告，界面为电视大屏优化",
+    "支持 Miracast 协议，无需装手机端 App",
+    "适合会议演示与家庭照片/视频镜像"
+   ],
+   "note": "需要手机/电脑与电视处于同一局域网并支持 Miracast；部分机型系统可能不支持无线投屏。",
+   "source": "GitHub · weekdayjast/MiracastReceiver",
+   "sourceUrl": "https://github.com/weekdayjast/MiracastReceiver",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/weekdayjast/MiracastReceiver/releases/download/v1.2.21/miracast-receiver-v1.2.21-arm64-v8a.apk",
+     "size": 18233005,
+     "label": "ARM64"
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/weekdayjast/MiracastReceiver/releases/download/v1.2.21/miracast-receiver-v1.2.21-armeabi-v7a.apk",
+     "size": 17139411,
+     "label": "ARMv7"
+    }
+   ],
+   "order": 94,
+   "sizeMin": 17139411,
+   "pkg": "top.jast.miracastreceiver"
+  },
+  {
+   "id": "plume_launcher",
+   "name": "Plume 桌面",
+   "en": "Plume Launcher",
+   "pinyin": "plume zhuomian launcher kaiji",
+   "badge": "开源 · 轻量桌面",
+   "accent": "#3F7CFF",
+   "cats": [
+    "launcher"
+   ],
+   "version": "1.8",
+   "vc": 11,
+   "minSdk": 26,
+   "short": "极简无广告 TV 桌面 · 轻量流畅",
+   "desc": "Plume 是一款轻量、无广告的 Android TV / Google TV 开源桌面，启动快、占用低，支持自定义应用排列与清爽大屏界面。",
+   "points": [
+    "开源无广告，体积不到 600KB",
+    "轻量流畅，低配电视盒子也能用",
+    "支持按喜好整理应用与简洁主页"
+   ],
+   "note": "设为默认桌面后可按遥控器主页键返回 Plume；可在系统设置中随时切换回原桌面。",
+   "source": "GitHub · aradhyas8/Plume_Launcher",
+   "sourceUrl": "https://github.com/aradhyas8/Plume_Launcher",
+   "gh": true,
+   "repo": "aradhyas8/Plume_Launcher",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/aradhyas8/Plume_Launcher/releases/download/v1.8/Plume-1.8.apk",
+     "size": 576762
+    }
+   ],
+   "order": 95,
+   "sizeMin": 576762,
+   "pkg": "dev.plume"
+  },
+  {
+   "id": "tigris",
+   "name": "Tigris 桌面",
+   "en": "Tigris Launcher",
+   "pinyin": "tigris zhuomian tvos launcher",
+   "badge": "开源 · tvOS 风格",
+   "accent": "#5B8DEF",
+   "cats": [
+    "launcher"
+   ],
+   "version": "2.0.30",
+   "vc": 49,
+   "minSdk": 28,
+   "short": "tvOS 风格开源桌面 · 毛玻璃 Dock 与精选栏",
+   "desc": "Tigris 是 tvOS 风格的开源 Android TV 桌面，带 Liquid Glass 风格 Dock、精选应用栏与壁纸，界面清爽、操作顺滑。",
+   "points": [
+    "开源无广告，仿 tvOS 视觉风格",
+    "支持自定义壁纸、应用栏与隐藏应用",
+    "遥控器方向键操作，适合大屏电视"
+   ],
+   "note": "需要 Android 9 及以上系统；设为默认桌面后可按主页键返回。",
+   "source": "GitHub · lesnolie/Tigris",
+   "sourceUrl": "https://github.com/lesnolie/Tigris",
+   "gh": true,
+   "repo": "lesnolie/Tigris",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/lesnolie/Tigris/releases/download/v2.0.30/Tigris-v2.0.30.apk",
+     "size": 2422947
+    }
+   ],
+   "order": 96,
+   "sizeMin": 2422947,
+   "pkg": "com.leslie.tvhome"
+  },
+  {
+   "id": "voya_tv",
+   "name": "观屿TV VoyaTV",
+   "en": "VoyaTV",
+   "pinyin": "guanyu tv voyatv iptv zhibo",
+   "badge": "官方原版 · IPTV 播放器",
+   "accent": "#FF4D4F",
+   "cats": [
+    "live"
+   ],
+   "version": "0.6.12",
+   "vc": 98,
+   "minSdk": 23,
+   "short": "原生电视 IPTV 播放器 · 支持 M3U / EPG / 台标",
+   "desc": "观屿TV（VoyaTV）是面向 Android TV 的 IPTV 播放器，支持 M3U/M3U8/TXT 播放列表、XMLTV EPG 节目单、频道收藏与预加载。",
+   "points": [
+    "电视/盒子/手机自适应界面，遥控器友好",
+    "支持 M3U/M3U8/TXT、EPG 节目单与频道收藏",
+    "使用 Media3/MPV 多内核，换台流畅"
+   ],
+   "note": "应用不提供直播源，也不托管频道内容；使用前需自行导入有权访问的播放列表。",
+   "source": "观屿TV 官网 · xptv.nb9.xyz",
+   "sourceUrl": "https://xptv.nb9.xyz/",
+   "gh": false,
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://xptv.nb9.xyz/releases/download/6512e28e-e355-4edf-a965-552d83e5509b",
+     "size": 14206930
+    }
+   ],
+   "order": 97,
+   "sizeMin": 14206930,
+   "pkg": "xyz.nb9.xptv"
+  },
+  {
+   "id": "cinetry",
+   "name": "Cinetry",
+   "en": "Cinetry",
+   "pinyin": "cinetry yingyin meitiku jellyfin emby",
+   "badge": "开源 · 媒体聚合",
+   "accent": "#E5484D",
+   "cats": [
+    "player"
+   ],
+   "version": "1.0.3",
+   "vc": 59,
+   "minSdk": 24,
+   "short": "家庭媒体库聚合 · Jellyfin / Emby / IPTV / WebDAV",
+   "desc": "Cinetry 是面向影音爱好者的多媒体客户端，支持 Jellyfin、Emby、IPTV、WebDAV、Alist、OpenList、Subsonic、Navidrome 等多种数据源聚合。",
+   "points": [
+    "一个应用聚合 Jellyfin、Emby、IPTV 与网盘",
+    "支持多服务器一键切换与聚合搜索",
+    "适配 Android TV 大屏与遥控器操作"
+   ],
+   "note": "需要自有媒体服务器或网盘/Alist 地址；应用本身不提供影视资源。",
+   "source": "GitHub · gstory0404/Cinetry",
+   "sourceUrl": "https://github.com/gstory0404/Cinetry",
+   "gh": true,
+   "repo": "gstory0404/Cinetry",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/gstory0404/Cinetry/releases/download/1.0.3/Cinetry_1.0.3%2B59_android.apk",
+     "size": 93311323
+    }
+   ],
+   "order": 98,
+   "sizeMin": 93311323,
+   "pkg": "com.gstory.cinetry"
+  },
+  {
+   "id": "arvio",
+   "name": "ARVIO",
+   "en": "ARVIO",
+   "pinyin": "arvio yingyin meitishebei mymedia",
+   "badge": "开源 · 家庭媒体中心",
+   "accent": "#22C55E",
+   "cats": [
+    "video",
+    "player"
+   ],
+   "version": "2.7",
+   "vc": 329,
+   "minSdk": 23,
+   "short": "开源家庭媒体中心 · 自建服务器与直播电视指南",
+   "desc": "ARVIO 是面向 Android TV 的开源媒体中心，聚合家庭服务器、直播电视指南、收藏与可连接的媒体源，界面现代、遥控器操作流畅。",
+   "points": [
+    "Android TV 优先设计，大屏界面精致",
+    "支持家庭服务器、IPTV 直播与媒体库",
+    "应用不含影视内容，可连接自有授权来源"
+   ],
+   "note": "应用不包含任何电影、剧集或直播频道，需连接自己的媒体服务器或将授权来源。",
+   "source": "GitHub · ProdigyV21/ARVIO",
+   "sourceUrl": "https://github.com/ProdigyV21/ARVIO",
+   "gh": true,
+   "repo": "ProdigyV21/ARVIO",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/ProdigyV21/ARVIO/releases/download/v2.7/ARVIO-v2.7-sideload-release.apk",
+     "size": 166452500
+    }
+   ],
+   "order": 99,
+   "sizeMin": 166452500,
+   "pkg": "com.arvio.tv"
+  },
+  {
+   "id": "webview_tv",
+   "name": "WebView 电视",
+   "en": "WebView TV",
+   "pinyin": "webviewtv webview dianshi zhibo guanwang",
+   "badge": "第三方 · 官方源直播",
+   "accent": "#2F7DFF",
+   "cats": [
+    "live"
+   ],
+   "version": "3.0.1",
+   "vc": 41,
+   "minSdk": 21,
+   "short": "网页源电视直播 · 央视/卫视/地方台官方直播页",
+   "desc": "WebView 电视通过加载各级电视台官网的直播页面收看电视直播，支持央视、卫视与地方台，无需自行寻找直播源。",
+   "points": [
+    "播放官网直播页，频道稳定、无需配置源",
+    "适配 Android TV 遥控器与大屏显示",
+    "支持央视频道、卫视频道与地方台"
+   ],
+   "note": "直播内容来自各电视台官网公开页面，若官网调整或限制访问可能影响播放。",
+   "source": "TVAPP 资源库 · WebViewTV",
+   "sourceUrl": "https://github.com/youhunwl/TVAPP",
+   "gh": true,
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://raw.githubusercontent.com/youhunwl/TVAPP/main/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD/WebViewTV/WebViewTV_3.0.1.apk",
+     "size": 2971773
+    }
+   ],
+   "order": 100,
+   "sizeMin": 2971773,
+   "pkg": "com.vasthread.webviewtv.v2"
   }
  ]
 }
