@@ -49,10 +49,15 @@ const MIRRORS = [
   // 顺序 = 客户端下载 APK 的尝试顺序（1.1.3+ 客户端还会并发测速选最快线路）
   // 1.2.1 起移除了长期限速/失效的 ghproxy.net、cdn.gh-proxy 与未开启 Pages 的线路，
   // 避免旧版客户端把 10KB/s 的限速节点当成最快线路选中。
+  // 1.3.2 起加入实测更快的公益镜像，旧版客户端也会从 latest.json 的 mirrors 中读取并参与并发测速。
+  { id: 'xsadwsd', name: '加速线路 xsadwsd', base: `https://xsadwsd.kdns.fr/${RAW_BASE}` },
+  { id: 'gh-dpik', name: '加速线路 gh.dpik', base: `https://gh.dpik.top/${RAW_BASE}` },
+  { id: 'gh-proxy-org', name: '加速线路 gh-proxy.org', base: `https://gh-proxy.org/${RAW_BASE}` },
+  { id: 'gh-monlor', name: '加速线路 gh.monlor', base: `https://gh.monlor.com/${RAW_BASE}` },
+  { id: 'gh-proxy', name: '加速线路 gh-proxy.com', base: `https://gh-proxy.com/${RAW_BASE}` },
+  { id: 'edgeone', name: '加速线路 edgeone', base: `https://edgeone.gh-proxy.org/${RAW_BASE}` },
   { id: 'jsdelivr', name: 'jsDelivr CDN', base: `https://cdn.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/` },
   { id: 'fastly-jsdelivr', name: 'Fastly jsDelivr', base: `https://fastly.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/` },
-  { id: 'gh-proxy-org', name: '加速线路 gh-proxy.org', base: `https://gh-proxy.org/${RAW_BASE}` },
-  { id: 'gh-proxy', name: '加速线路 gh-proxy.com', base: `https://gh-proxy.com/${RAW_BASE}` },
   { id: 'raw-github', name: 'GitHub 直连', base: RAW_BASE },
 ];
 

@@ -4,7 +4,7 @@
   "appName": "星幕应用商店",
   "versionCode": 19,
   "versionName": "1.3.2",
-  "publishedAt": "2027-01-02T21:08:18+08:00",
+  "publishedAt": "2027-01-02T21:08:47+08:00",
   "size": 2310477,
   "sha256": "8d7c44c814938f655df16452d9526b881b21b326651403c508b20d184819bdde",
   "apkPath": "apk/xingmu-tv-store-1.3.2.apk",
@@ -12,12 +12,42 @@
   "force": false,
   "minSupportedVersionCode": 1,
   "changelog": [
-    "新增 10 款第三方电视应用，内置目录扩至 100 款：BiliSail 之外的 ARVIO、Cinetry、猫窝、小猫影视、观屿TV、映湾投屏、Miracast 投屏、Plume 桌面、Tigris 桌面、WebView 电视",
-    "下载提速：替换失效/龟速公益加速线路，加入 xsadwsd、gh.dpik、gh.monlor、edgeone 高速线路并多线路并发测速",
+    "新增 10 款第三方电视应用，内置目录扩至 100 款：ARVIO、Cinetry、猫窝、小猫影视、观屿TV、映湾投屏、Miracast 投屏、Plume 桌面、Tigris 桌面、WebView 电视",
+    "下载提速：替换失效/龟速加速线路，新增 xsadwsd、gh.dpik、gh.monlor、edgeone 高速线路并多线路并发测速",
     "下载引擎提速：32 路并发分块、慢线任意阶段中途切换、无慢线时单线并发提高到 32、读超时缩短到 9 秒",
-    "修复：不存在应用被删除的问题，目录合并保留全部内置应用"
+    "目录合并保留全部内置应用，不再出现应用消失"
   ],
   "mirrors": [
+    {
+      "id": "xsadwsd",
+      "name": "加速线路 xsadwsd",
+      "base": "https://xsadwsd.kdns.fr/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
+    },
+    {
+      "id": "gh-dpik",
+      "name": "加速线路 gh.dpik",
+      "base": "https://gh.dpik.top/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
+    },
+    {
+      "id": "gh-proxy-org",
+      "name": "加速线路 gh-proxy.org",
+      "base": "https://gh-proxy.org/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
+    },
+    {
+      "id": "gh-monlor",
+      "name": "加速线路 gh.monlor",
+      "base": "https://gh.monlor.com/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
+    },
+    {
+      "id": "gh-proxy",
+      "name": "加速线路 gh-proxy.com",
+      "base": "https://gh-proxy.com/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
+    },
+    {
+      "id": "edgeone",
+      "name": "加速线路 edgeone",
+      "base": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
+    },
     {
       "id": "jsdelivr",
       "name": "jsDelivr CDN",
@@ -27,16 +57,6 @@
       "id": "fastly-jsdelivr",
       "name": "Fastly jsDelivr",
       "base": "https://fastly.jsdelivr.net/gh/wangyi81/xingmu-tv-store-updates@main/"
-    },
-    {
-      "id": "gh-proxy-org",
-      "name": "加速线路 gh-proxy.org",
-      "base": "https://gh-proxy.org/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
-    },
-    {
-      "id": "gh-proxy",
-      "name": "加速线路 gh-proxy.com",
-      "base": "https://gh-proxy.com/https://raw.githubusercontent.com/wangyi81/xingmu-tv-store-updates/main/"
     },
     {
       "id": "raw-github",
