@@ -1,4 +1,68 @@
 {
+  "schema": 1,
+  "generatedAt": "2027-01-02T23:21:32.782+08:00",
+  "app": "com.xingmu.tvstore",
+  "featured": "fongmi_tv",
+  "picks": [
+    "projectivy",
+    "fongmi_tv",
+    "yingshicang",
+    "shafa_market",
+    "tivimate",
+    "kodi"
+  ],
+  "cats": [
+    {
+      "id": "video",
+      "name": "影视",
+      "desc": "第三方与开源观影客户端，按需选择"
+    },
+    {
+      "id": "live",
+      "name": "直播",
+      "desc": "第三方 IPTV 播放器与直播工具，直播源请合规使用"
+    },
+    {
+      "id": "player",
+      "name": "播放器",
+      "desc": "本地、NAS 与自建媒体库播放器"
+    },
+    {
+      "id": "launcher",
+      "name": "桌面",
+      "desc": "让电视更好用的桌面、启动器与屏保"
+    },
+    {
+      "id": "cast",
+      "name": "投屏",
+      "desc": "手机投电视：视频、相册与镜像投屏"
+    },
+    {
+      "id": "market",
+      "name": "应用市场",
+      "desc": "应用下载与管理工具"
+    },
+    {
+      "id": "game",
+      "name": "游戏",
+      "desc": "游戏串流与娱乐工具，客厅大屏畅玩"
+    },
+    {
+      "id": "tools",
+      "name": "工具",
+      "desc": "浏览器、文件传输、清理与网盘"
+    },
+    {
+      "id": "music",
+      "name": "音乐",
+      "desc": "客厅听歌、MV 与家庭 K 歌"
+    },
+    {
+      "id": "kids",
+      "name": "教育",
+      "desc": "儿童启蒙与家庭学习"
+    }
+  ],
   "apps": [
     {
       "id": "fongmi_tv",
@@ -12168,68 +12232,509 @@
       "order": 117,
       "sizeMin": 14823479,
       "pkg": "org.vita3k.emulator"
+    },
+    {
+      "id": "bombsquad",
+      "name": "BombSquad 炸弹小队",
+      "en": "BombSquad",
+      "pinyin": "bombsquad zhadan xiaodui youxi shoubing",
+      "badge": "动作 · 聚会多人",
+      "accent": "#FFC93C",
+      "cats": [
+        "game"
+      ],
+      "version": "1.8.11",
+      "vc": 23106,
+      "minSdk": 24,
+      "short": "8 人同屏/联网派对动作游戏 · 电视配手柄直接开打",
+      "desc": "BombSquad 是经典客厅派对动作游戏，包含夺旗、冰球、忍者、海盗等迷你玩法，支持最多 8 人本地/联网对战，物理布娃娃和爆炸效果非常欢乐。",
+      "points": [
+        "支持本地同屏与联网多人，最多 8 人混战",
+        "电视大屏适配，支持蓝牙/USB 手柄操作",
+        "内置多种迷你游戏与角色，免费无内购门槛"
+      ],
+      "note": "Android TV 上需要连接兼容手柄才能游玩（遥控器不可操作）；应用未声明 TV 桌面入口，安装后在本店详情页点「打开」即可进入游戏。",
+      "source": "Ballistica 官方下载",
+      "sourceUrl": "https://ballistica.net/downloads",
+      "gh": false,
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://files.ballistica.net/bombsquad/builds/BombSquad_Android_Generic_1.8.11.apk",
+          "size": 177735140
+        }
+      ],
+      "order": 118,
+      "sizeMin": 177735140,
+      "pkg": "net.froemling.bombsquad"
+    },
+    {
+      "id": "supertuxkart",
+      "name": "SuperTuxKart 超级企鹅卡丁车",
+      "en": "SuperTuxKart",
+      "pinyin": "supertuxkart qie jia ka ding che sai che youxi",
+      "badge": "开源 · 3D 卡丁车竞速",
+      "accent": "#2196F3",
+      "cats": [
+        "game"
+      ],
+      "version": "1.5",
+      "vc": 328,
+      "minSdk": 21,
+      "short": "开源 3D 卡通卡丁车竞速 · 手柄大屏畅玩",
+      "desc": "SuperTuxKart 是免费开源 3D 卡丁车竞速游戏，拥有 21 条官方赛道、剧情模式、大奖赛、计时赛、足球、对战与本地/在线多人，支持手柄游玩。",
+      "points": [
+        "开源免费无广告，完整收录剧情、大奖赛与多种模式",
+        "3D 赛道与丰富道具，支持大屏 TV 界面",
+        "支持蓝牙/USB 手柄，可本地多人或联网对战"
+      ],
+      "note": "建议连接手柄游玩；电视端可在游戏设置中调整分辨率与画质以保证流畅。Android 5.0 及以上。",
+      "source": "GitHub · supertuxkart/stk-code",
+      "sourceUrl": "https://github.com/supertuxkart/stk-code",
+      "gh": true,
+      "repo": "supertuxkart/stk-code",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5.apk",
+          "size": 183727403
+        }
+      ],
+      "order": 119,
+      "sizeMin": 183727403,
+      "pkg": "org.supertuxkart.stk"
+    },
+    {
+      "id": "gemfall",
+      "name": "Gemfall 宝石消消乐",
+      "en": "Gemfall",
+      "pinyin": "gemfall baoshi xiaoxiaole sanxiao youxi",
+      "badge": "益智 · 三消射击",
+      "accent": "#3D7BFF",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.9",
+      "vc": 13,
+      "minSdk": 29,
+      "short": "电视三消射击 · 遥控器/手柄/手机都能玩",
+      "desc": "Gemfall 是专为电视制作的三消射击游戏，瞄准并消除同色宝石让棋盘下落，拥有 600 个关卡、12 个世界、每日挑战、无尽模式与双人对战。",
+      "points": [
+        "600 个关卡 × 3 种难度，12 个世界与 50 个奖杯",
+        "遥控器方向键 + OK、手柄摇杆丝滑瞄准、手机扫码皆可玩",
+        "支持单人、对战电脑与双人同屏，无广告无账号"
+      ],
+      "note": "支持电视遥控器、蓝牙手柄或手机扫码；需要 Android 10 及以上。",
+      "source": "GitHub · CustomGPTer/gemfall",
+      "sourceUrl": "https://github.com/CustomGPTer/gemfall",
+      "gh": true,
+      "repo": "CustomGPTer/gemfall",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/gemfall/releases/download/v1.0.9/Gemfall.apk",
+          "size": 8375433
+        }
+      ],
+      "order": 120,
+      "sizeMin": 8375433,
+      "pkg": "uk.jj.gemfall"
+    },
+    {
+      "id": "blocksmashtv",
+      "name": "Block Smash TV 方块消消乐",
+      "en": "Block Smash TV",
+      "pinyin": "block smash tv fangkuai xiaoxiaole pin tu youxi",
+      "badge": "益智 · 方块拼图",
+      "accent": "#FF7A45",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.5",
+      "vc": 9,
+      "minSdk": 26,
+      "short": "每局都可解的方块拼图 · 遥控器/手柄/手机多人玩",
+      "desc": "Block Smash TV 是专为电视打造的 8×8 方块拼图：每次给出三块形状，填满整行或整列即可消除；内置求解器保证每一组都能放入，不会遇到无解局面。",
+      "points": [
+        "内置求解器保证每局可解，不靠运气",
+        "120 关旅程、连击计分、最多 8 人轮流或 4 人同图",
+        "支持电视遥控器、蓝牙手柄和手机扫码"
+      ],
+      "note": "支持遥控器、蓝牙手柄或手机扫码，单人也能直接玩；Android 8.0 及以上。",
+      "source": "GitHub · CustomGPTer/blocksmashtv",
+      "sourceUrl": "https://github.com/CustomGPTer/blocksmashtv",
+      "gh": true,
+      "repo": "CustomGPTer/blocksmashtv",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/blocksmashtv/releases/download/v1.0.5/BlockSmashTV.apk",
+          "size": 2931114
+        }
+      ],
+      "order": 121,
+      "sizeMin": 2931114,
+      "pkg": "uk.jj.blocksmashtv"
+    },
+    {
+      "id": "blockstv",
+      "name": "BlocksTV 霓虹俄罗斯方块",
+      "en": "BlocksTV",
+      "pinyin": "blockstv nihong eluosi fangkuai xiaoxiaole youxi",
+      "badge": "益智 · 下落方块",
+      "accent": "#23B7FF",
+      "cats": [
+        "game"
+      ],
+      "version": "1.1.1",
+      "vc": 15,
+      "minSdk": 23,
+      "short": "霓虹风下落方块益智 · 遥控器方向键即可玩",
+      "desc": "BlocksTV 是一款专为电视遥控器和手柄设计的霓虹风下落方块游戏，支持 D-Pad 与手柄操作，界面简洁流畅，适合客厅随时来一局高分挑战。",
+      "points": [
+        "专为 TV 遥控器与手柄设计，方向键 + OK 即可操作",
+        "霓虹视觉风格与流畅动画",
+        "支持 Android 6.0 及以上电视盒子"
+      ],
+      "note": "支持电视遥控器方向键/OK 键与蓝牙手柄；Android 6.0 及以上。",
+      "source": "GitHub · 22pumba22/BlocksTV",
+      "sourceUrl": "https://github.com/22pumba22/BlocksTV",
+      "gh": true,
+      "repo": "22pumba22/BlocksTV",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/22pumba22/BlocksTV/releases/download/v1.1.1/BlocksTV_v1.1.1_release.apk",
+          "size": 1738136
+        }
+      ],
+      "order": 122,
+      "sizeMin": 1738136,
+      "pkg": "com.alexcantini.blockstv"
+    },
+    {
+      "id": "minefieldtv",
+      "name": "Minefield TV 扫雷",
+      "en": "Minefield TV",
+      "pinyin": "minefield tv saolei lei qu youxi",
+      "badge": "益智 · 无猜扫雷",
+      "accent": "#FFA726",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.9",
+      "vc": 10,
+      "minSdk": 26,
+      "short": "纯逻辑可解扫雷 · 遥控器/手柄/手机都能玩",
+      "desc": "Minefield TV 是电视上的无猜扫雷：每个雷区都经过求解器验证，保证仅靠逻辑就能通关；包含 120 关战役、每日挑战、六边形/方块雷区与最多四人轮流模式。",
+      "points": [
+        "所有关卡纯逻辑可解，无需靠运气猜雷",
+        "120 关战役、每日挑战、69 个成就与统计",
+        "支持遥控器、蓝牙手柄或手机扫码，最多 4 人轮流"
+      ],
+      "note": "支持电视遥控器、蓝牙手柄或手机扫码，无需手机也能玩；Android 8.0 及以上。",
+      "source": "GitHub · CustomGPTer/minefieldtv",
+      "sourceUrl": "https://github.com/CustomGPTer/minefieldtv",
+      "gh": true,
+      "repo": "CustomGPTer/minefieldtv",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/minefieldtv/releases/download/v1.0.9/MinefieldTV.apk",
+          "size": 2472887
+        }
+      ],
+      "order": 123,
+      "sizeMin": 2472887,
+      "pkg": "uk.jj.minefieldtv"
+    },
+    {
+      "id": "bomber85tv",
+      "name": "Bomber '85 TV 炸弹人",
+      "en": "Bomber '85 TV",
+      "pinyin": "bomber 85 tv zhadanren youxi",
+      "badge": "街机 · 炸弹迷宫",
+      "accent": "#FF7043",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.8",
+      "vc": 9,
+      "minSdk": 26,
+      "short": "经典炸弹迷宫 · 遥控器/手柄/手机 4 人同屏",
+      "desc": "Bomber '85 TV 把经典炸弹迷宫搬上电视：放置炸弹炸开障碍与对手，收集道具提升火力，支持经典 50 关、每日挑战、生存模式与最多 4 人同屏对战。",
+      "points": [
+        "经典 50 关、每日挑战、生存模式与多人对战",
+        "支持电视遥控器、蓝牙手柄或手机扫码控制",
+        "空位可由电脑补齐，单人也能直接开玩"
+      ],
+      "note": "支持电视遥控器、蓝牙手柄与手机扫码，无需手机也能玩；Android 8.0 及以上。",
+      "source": "GitHub · CustomGPTer/bomber85tv",
+      "sourceUrl": "https://github.com/CustomGPTer/bomber85tv",
+      "gh": true,
+      "repo": "CustomGPTer/bomber85tv",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/bomber85tv/releases/download/v1.0.8/Bomber85TV.apk",
+          "size": 2169056
+        }
+      ],
+      "order": 124,
+      "sizeMin": 2169056,
+      "pkg": "uk.jj.bomber85tv"
+    },
+    {
+      "id": "bubbles86tv",
+      "name": "Bubbles '86 TV 泡泡龙",
+      "en": "Bubbles '86 TV",
+      "pinyin": "bubbles 86 tv paopaolong youxi",
+      "badge": "街机 · 泡泡困敌",
+      "accent": "#4DD0E1",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.7",
+      "vc": 8,
+      "minSdk": 26,
+      "short": "经典泡泡困敌街机 · 遥控器/手柄双人同屏",
+      "desc": "Bubbles '86 TV 是经典泡泡困敌街机游戏：吹出泡泡困住敌人，再撞破泡泡变成水果与糖果得分；包含 20 个世界、500 轮战役、双人同屏与合作模式。",
+      "points": [
+        "20 个世界 500 轮战役、经典与塔防等模式",
+        "支持单人、双人同屏，遥控器/手柄/手机都能玩",
+        "无广告、无账号、离线可玩"
+      ],
+      "note": "支持电视遥控器、蓝牙手柄或手机扫码，双人可共用同一屏；Android 8.0 及以上。",
+      "source": "GitHub · CustomGPTer/bubbles86tv",
+      "sourceUrl": "https://github.com/CustomGPTer/bubbles86tv",
+      "gh": true,
+      "repo": "CustomGPTer/bubbles86tv",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/bubbles86tv/releases/download/v1.0.7/Bubbles86TV.apk",
+          "size": 3228112
+        }
+      ],
+      "order": 125,
+      "sizeMin": 3228112,
+      "pkg": "uk.jj.bubbles86tv"
+    },
+    {
+      "id": "duckhunter84tv",
+      "name": "Duck Hunter '84 TV 打鸭子",
+      "en": "Duck Hunter '84 TV",
+      "pinyin": "duck hunter 84 tv da yazi guang qiang youxi",
+      "badge": "街机 · 光枪射击",
+      "accent": "#4CAF50",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.8",
+      "vc": 9,
+      "minSdk": 26,
+      "short": "经典打鸭子光枪 · 遥控器/手柄/手机体感瞄准",
+      "desc": "Duck Hunter '84 TV 把 1984 年经典打鸭子游戏带回客厅：经典 A/B/C 模式、120 关战役与 6 个 Boss、无尽模式、每日狩猎和双人对战。",
+      "points": [
+        "经典 A/B/C 规则 + 120 关战役、每日狩猎与双人模式",
+        "支持遥控器、蓝牙手柄，也可用手机当体感光枪",
+        "内置成就与纪录，离线可玩无广告"
+      ],
+      "note": "支持电视遥控器、蓝牙手柄或手机体感瞄准；Android 8.0 及以上。",
+      "source": "GitHub · CustomGPTer/duckhunter84tv",
+      "sourceUrl": "https://github.com/CustomGPTer/duckhunter84tv",
+      "gh": true,
+      "repo": "CustomGPTer/duckhunter84tv",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/duckhunter84tv/releases/download/v1.0.8/DuckHunter84TV.apk",
+          "size": 11896748
+        }
+      ],
+      "order": 126,
+      "sizeMin": 11896748,
+      "pkg": "uk.jj.duckhunter84tv"
+    },
+    {
+      "id": "countdowntv",
+      "name": "Countdown TV 字母数字游戏",
+      "en": "Countdown TV",
+      "pinyin": "countdown tv zimu shuzi youxi pinzi",
+      "badge": "益智 · 烧脑单词",
+      "accent": "#607D8B",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.4",
+      "vc": 5,
+      "minSdk": 26,
+      "short": "英式字母/数字烧脑综艺游戏 · 遥控器/手柄/手机",
+      "desc": "Countdown TV 是英式电视字母与数字游戏：用随机字母拼最长单词、用数字算出目标值，包含经典 15 轮、快速赛、每日挑战、锦标赛与 8 级电脑对手。",
+      "points": [
+        "内置 99,258 个英式单词与完整四则运算题目",
+        "经典/快速赛、每日挑战、冠军赛与电脑对手",
+        "支持遥控器、蓝牙手柄或手机扫码多人作答"
+      ],
+      "note": "支持电视遥控器、蓝牙手柄或手机扫码，无需手机也能玩；Android 8.0 及以上。",
+      "source": "GitHub · CustomGPTer/countdowntv",
+      "sourceUrl": "https://github.com/CustomGPTer/countdowntv",
+      "gh": true,
+      "repo": "CustomGPTer/countdowntv",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/countdowntv/releases/download/v1.0.4/CountdownTV.apk",
+          "size": 3931417
+        }
+      ],
+      "order": 127,
+      "sizeMin": 3931417,
+      "pkg": "uk.jj.countdowntv"
+    },
+    {
+      "id": "towerdefensetv",
+      "name": "Tower Defense TV 塔防",
+      "en": "Tower Defense TV",
+      "pinyin": "tower defense tv ta fang celue youxi",
+      "badge": "策略 · 合作塔防",
+      "accent": "#8E7CC3",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.3",
+      "vc": 5,
+      "minSdk": 26,
+      "short": "48 关策略塔防 · 遥控器/手柄/手机合作",
+      "desc": "Tower Defense TV 是客厅大屏塔防游戏：六种防御塔各有两条升级分支，8 个世界 48 个关卡，包含每日挑战、无尽模式、Boss 连战与最多四人合作。",
+      "points": [
+        "6 种防御塔 × 2 条升级分支，策略组合丰富",
+        "8 个世界 48 关、Boss 连战、无尽与每日挑战",
+        "支持遥控器、蓝牙手柄或手机扫码合作游玩"
+      ],
+      "note": "支持电视遥控器、蓝牙手柄或手机扫码，最多四人同局，电脑可补位；Android 8.0 及以上。",
+      "source": "GitHub · CustomGPTer/towerdefensetv",
+      "sourceUrl": "https://github.com/CustomGPTer/towerdefensetv",
+      "gh": true,
+      "repo": "CustomGPTer/towerdefensetv",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/towerdefensetv/releases/download/v1.0.3/TowerDefenseTV.apk",
+          "size": 73123347
+        }
+      ],
+      "order": 128,
+      "sizeMin": 73123347,
+      "pkg": "uk.jj.towerdefensetv"
+    },
+    {
+      "id": "tilewisetv",
+      "name": "Tilewise TV 英文拼字",
+      "en": "Tilewise TV",
+      "pinyin": "tilewise tv yingwen pinzi ci youxi",
+      "badge": "益智 · 英文拼字",
+      "accent": "#37474F",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.5",
+      "vc": 9,
+      "minSdk": 26,
+      "short": "英文拼字桌游 · 遥控器/手柄/手机多人",
+      "desc": "Tilewise TV 是电视英文拼字桌游：内置 247,842 个英文单词，支持 2~4 人互不让对方看到手牌的拼字对战，也有 6 级电脑对手、每日谜题与单词问答。",
+      "points": [
+        "内置 247,842 个英文单词，无需联网词库",
+        "最多 4 人拼字对战或挑战 6 级电脑",
+        "支持遥控器、蓝牙手柄或手机扫码看牌"
+      ],
+      "note": "支持电视遥控器、蓝牙手柄或手机扫码，无需手机也能玩；Android 8.0 及以上。",
+      "source": "GitHub · CustomGPTer/tilewisetv",
+      "sourceUrl": "https://github.com/CustomGPTer/tilewisetv",
+      "gh": true,
+      "repo": "CustomGPTer/tilewisetv",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/tilewisetv/releases/download/v1.0.5/TilewiseTV.apk",
+          "size": 6469491
+        }
+      ],
+      "order": 129,
+      "sizeMin": 6469491,
+      "pkg": "uk.jj.tilewisetv"
+    },
+    {
+      "id": "tvgames",
+      "name": "TV Games 经典合集",
+      "en": "TV Games",
+      "pinyin": "tv games jingdian heji xiaoyouxi duomino",
+      "badge": "合集 · 12 款经典",
+      "accent": "#9E9E9E",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.5",
+      "vc": 6,
+      "minSdk": 26,
+      "short": "12 款客厅经典桌游合集 · 遥控器/手柄直接玩",
+      "desc": "TV Games 把 12 款全家熟悉的经典小游戏集合到电视上：海战棋、多米诺、猜词、猜数字等轮流对战玩法，内置电脑对手，适合客厅多人轮流娱乐。",
+      "points": [
+        "一份应用收录 12 款经典桌游/对战小游戏",
+        "支持遥控器、蓝牙手柄或手机扫码轮流玩",
+        "电脑对手五档难度，空位自动补齐"
+      ],
+      "note": "支持电视遥控器、蓝牙手柄或手机扫码；Android 8.0 及以上。",
+      "source": "GitHub · CustomGPTer/tv-games",
+      "sourceUrl": "https://github.com/CustomGPTer/tv-games",
+      "gh": true,
+      "repo": "CustomGPTer/tv-games",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/tv-games/releases/download/v1.0.5/TVGames.apk",
+          "size": 1161865
+        }
+      ],
+      "order": 130,
+      "sizeMin": 1161865,
+      "pkg": "uk.jj.planegamestv"
+    },
+    {
+      "id": "antwars",
+      "name": "Ant Wars TV 蚂蚁大战",
+      "en": "Ant Wars TV",
+      "pinyin": "ant wars tv mayi dazhan paoji youxi",
+      "badge": "策略 · 回合炮击",
+      "accent": "#FF8A65",
+      "cats": [
+        "game"
+      ],
+      "version": "1.0.5",
+      "vc": 11,
+      "minSdk": 26,
+      "short": "回合制炮击大战 · 遥控器/手柄/手机 6 队对战",
+      "desc": "Ant Wars TV 是回合制炮击策略游戏：指挥武装蚂蚁小队，使用 66 种武器在可破坏的岛屿上对战，包含 80 关战役、每日任务与最多 6 队轮流对战。",
+      "points": [
+        "66 种武器、8 个世界与 80 关战役任务",
+        "可破坏地形与自绘岛屿，最多 6 队轮流对战",
+        "支持遥控器、蓝牙手柄或手机扫码操作"
+      ],
+      "note": "支持电视遥控器、蓝牙手柄或手机扫码，电脑可补位；Android 8.0 及以上。",
+      "source": "GitHub · CustomGPTer/antwars",
+      "sourceUrl": "https://github.com/CustomGPTer/antwars",
+      "gh": true,
+      "repo": "CustomGPTer/antwars",
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/CustomGPTer/antwars/releases/download/v1.0.5/AntWars.apk",
+          "size": 51875165
+        }
+      ],
+      "order": 131,
+      "sizeMin": 51875165,
+      "pkg": "uk.jj.antwars"
     }
-  ],
-  "cats": [
-    {
-      "id": "video",
-      "name": "影视",
-      "desc": "第三方与开源观影客户端，按需选择"
-    },
-    {
-      "id": "live",
-      "name": "直播",
-      "desc": "第三方 IPTV 播放器与直播工具，直播源请合规使用"
-    },
-    {
-      "id": "player",
-      "name": "播放器",
-      "desc": "本地、NAS 与自建媒体库播放器"
-    },
-    {
-      "id": "launcher",
-      "name": "桌面",
-      "desc": "让电视更好用的桌面、启动器与屏保"
-    },
-    {
-      "id": "cast",
-      "name": "投屏",
-      "desc": "手机投电视：视频、相册与镜像投屏"
-    },
-    {
-      "id": "market",
-      "name": "应用市场",
-      "desc": "应用下载与管理工具"
-    },
-    {
-      "id": "game",
-      "name": "游戏",
-      "desc": "游戏串流与娱乐工具，客厅大屏畅玩"
-    },
-    {
-      "id": "tools",
-      "name": "工具",
-      "desc": "浏览器、文件传输、清理与网盘"
-    },
-    {
-      "id": "music",
-      "name": "音乐",
-      "desc": "客厅听歌、MV 与家庭 K 歌"
-    },
-    {
-      "id": "kids",
-      "name": "教育",
-      "desc": "儿童启蒙与家庭学习"
-    }
-  ],
-  "picks": [
-    "projectivy",
-    "fongmi_tv",
-    "yingshicang",
-    "shafa_market",
-    "tivimate",
-    "kodi"
-  ],
-  "featured": "fongmi_tv",
-  "generatedAt": "2027-01-02T22:28:22.900+08:00"
+  ]
 }

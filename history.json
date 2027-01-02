@@ -2,8 +2,24 @@
   "schema": 1,
   "appId": "com.xingmu.tvstore",
   "appName": "星幕应用商店",
-  "updatedAt": "2027-01-02T22:28:26+08:00",
+  "updatedAt": "2027-01-02T23:23:34+08:00",
   "versions": [
+    {
+      "versionCode": 22,
+      "versionName": "1.3.5",
+      "publishedAt": "2027-01-02T23:23:34+08:00",
+      "size": 2836999,
+      "sha256": "6594cae8c825ad6387ebd70917af7950db7efd03a8b568a641e8c76cf63b483a",
+      "apkPath": "apk/xingmu-tv-store-1.3.5.apk",
+      "force": false,
+      "minSupportedVersionCode": 1,
+      "changelog": [
+        "新增 14 款可直接游玩的电视游戏：BombSquad、SuperTuxKart、Gemfall、Block Smash TV、BlocksTV、Minefield TV、Bomber '85 TV、Bubbles '86 TV、Duck Hunter '84 TV、Countdown TV、Tower Defense TV、Tilewise TV、TV Games、Ant Wars TV",
+        "这批游戏支持遥控器/手柄直接玩，目录扩至 131 款，游戏分类增至 24 款（含模拟器），保留全部已有应用",
+        "下载提速：小包 10 路并行 256KB 分块，中包 24 路、大包 48 路，缩短测速并立即停掉探测连接释放带宽",
+        "补齐 Vita3K 图标，修复远程目录 schema 兼容"
+      ]
+    },
     {
       "versionCode": 21,
       "versionName": "1.3.4",
