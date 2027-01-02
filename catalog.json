@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-02T21:08:10+08:00",
+ "generatedAt": "2027-01-02T21:44:12+08:00",
  "app": "com.xingmu.tvstore",
  "featured": "fongmi_tv",
  "picks": [
@@ -11595,6 +11595,381 @@
    "order": 100,
    "sizeMin": 2971773,
    "pkg": "com.vasthread.webviewtv.v2"
+  },
+  {
+   "id": "matvt",
+   "name": "MATVT 电视虚拟鼠标",
+   "en": "MATVT Virtual Mouse",
+   "pinyin": "matvt xuni shubiao shubiao tuyao kong",
+   "badge": "开源 · 遥控器变鼠标",
+   "accent": "#006168",
+   "cats": [
+    "tools"
+   ],
+   "version": "1.0.6",
+   "vc": 106,
+   "minSdk": 24,
+   "short": "让遥控器控制屏幕鼠标指针 · 操作网页与手机应用",
+   "desc": "MATVT（Mouse for Android TV Toggle）把电视遥控器的方向键变成可移动的鼠标指针，支持单击、长按、拖拽、滚轮与输入法开关，方便操作网页、适配手机端的应用和游戏。",
+   "points": [
+    "开源无广告，原生 Android TV 适配",
+    "按 OK 切换鼠标模式，方向键移动指针",
+    "支持点击、长按、拖拽与滚轮操作"
+   ],
+   "note": "首次使用需在系统设置中启用 MATVT 无障碍服务并授权；部分电视系统会限制无障碍自启动。",
+   "source": "GitHub · virresh/matvt",
+   "sourceUrl": "https://github.com/virresh/matvt",
+   "gh": true,
+   "repo": "virresh/matvt",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/virresh/matvt/releases/download/v1.0.6/matvt-app-release-v1.0.6.apk",
+     "size": 2175957
+    }
+   ],
+   "order": 101,
+   "sizeMin": 2175957,
+   "pkg": "io.github.virresh.matvt"
+  },
+  {
+   "id": "litecast",
+   "name": "LiteCast 轻投",
+   "en": "LiteCast",
+   "pinyin": "litecast qing tou airplay dlna touping",
+   "badge": "开源 · 无广告投屏接收端",
+   "accent": "#1B2430",
+   "cats": [
+    "cast"
+   ],
+   "version": "2026.12.31",
+   "vc": 202612311,
+   "minSdk": 21,
+   "short": "电视端 AirPlay / DLNA 投屏接收器 · 免费无广告",
+   "desc": "轻投（LiteCast）是开源的安卓电视投屏接收端，支持 iPhone AirPlay 屏幕镜像以及 DLNA 视频、音乐、图片投屏，界面简洁无广告。",
+   "points": [
+    "开源免费、无广告、无会员",
+    "支持 AirPlay 镜像与 DLNA 视频/音乐/图片投屏",
+    "适配 Android TV 遥控器，安装后即可作为接收端"
+   ],
+   "note": "需要手机与电视连接同一 Wi-Fi；AirPlay 镜像稳定性受路由器与电视性能影响。",
+   "source": "GitHub · Jaqennn/LiteCast",
+   "sourceUrl": "https://github.com/Jaqennn/LiteCast",
+   "gh": true,
+   "repo": "Jaqennn/LiteCast",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/Jaqennn/LiteCast/releases/download/v2026.12.31/LiteCast.apk",
+     "size": 8546439
+    }
+   ],
+   "order": 102,
+   "sizeMin": 8546439,
+   "pkg": "io.github.litecast"
+  },
+  {
+   "id": "tvfilebox",
+   "name": "TV FileBox 电视文件盒",
+   "en": "TV FileBox",
+   "pinyin": "tvfilebox dianshi wenjian guanliqi wenjian",
+   "badge": "开源 · 电视文件管理",
+   "accent": "#35B7FF",
+   "cats": [
+    "tools"
+   ],
+   "version": "1.2.5",
+   "vc": 9,
+   "minSdk": 14,
+   "short": "专为大屏遥控器设计的文件管理器 · 安装包与 U 盘管理",
+   "desc": "TV FileBox 是面向 Android TV 的文件管理器，使用遥控器即可浏览本地存储、U 盘与安装包，支持复制、删除、重命名和 APK 安装。",
+   "points": [
+    "原生电视大屏界面，方向键即可操作",
+    "支持本地存储、U 盘与 APK 文件管理",
+    "体积不到 1MB，低配电视盒子也能流畅运行"
+   ],
+   "note": "Android 11+ 访问 U 盘或 Android/data 需按提示授予文件管理权限。",
+   "source": "GitHub · w1lli4m666-droid/TVFileBox",
+   "sourceUrl": "https://github.com/w1lli4m666-droid/TVFileBox",
+   "gh": true,
+   "repo": "w1lli4m666-droid/TVFileBox",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/w1lli4m666-droid/TVFileBox/releases/download/v1.2.5/TVFileBox-v1.2.5-universal.apk",
+     "size": 342110
+    }
+   ],
+   "order": 103,
+   "sizeMin": 342110,
+   "pkg": "com.example.tvfilebox"
+  },
+  {
+   "id": "streamyfin",
+   "name": "Streamyfin 媒体中心",
+   "en": "Streamyfin",
+   "pinyin": "streamyfin jellyfin meiti zhongxin yingyin",
+   "badge": "开源 · Jellyfin 客户端",
+   "accent": "#6441A5",
+   "cats": [
+    "player",
+    "video"
+   ],
+   "version": "0.56.0",
+   "vc": 175,
+   "minSdk": 26,
+   "short": "Jellyfin 第三方 TV 客户端 · 海报墙与离线缓存",
+   "desc": "Streamyfin 是面向 Jellyfin 的第三方媒体客户端，提供电视端海报墙、剧集追踪、字幕、多音轨与离线下载，界面现代，遥控器操作流畅。",
+   "points": [
+    "支持 Jellyfin 媒体服务器登录与多用户",
+    "大屏海报墙、下一集、字幕与音轨选择",
+    "支持离线缓存、全局搜索与收藏"
+   ],
+   "note": "需要自有 Jellyfin 服务器地址与账号，应用不包含任何影视内容；安装包约 200MB，下载需要一点时间。",
+   "source": "GitHub · streamyfin/streamyfin",
+   "sourceUrl": "https://github.com/streamyfin/streamyfin",
+   "gh": true,
+   "repo": "streamyfin/streamyfin",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/streamyfin/streamyfin/releases/download/v0.56.0/streamyfin-android-tv-apk.apk",
+     "size": 210536149
+    }
+   ],
+   "order": 104,
+   "sizeMin": 210536149,
+   "pkg": "com.fredrikburmester.streamyfin"
+  },
+  {
+   "id": "mrowser",
+   "name": "Mrowser 电视浏览器",
+   "en": "Mrowser",
+   "pinyin": "mrowser dianshi liulanqi wangye",
+   "badge": "开源 · 电视浏览器",
+   "accent": "#E53935",
+   "cats": [
+    "tools"
+   ],
+   "version": "1.5.0",
+   "vc": 10,
+   "minSdk": 23,
+   "short": "遥控器友好的 Android TV 网页浏览器 · 看网页视频",
+   "desc": "Mrowser 是面向 Android TV 的网页浏览器，针对遥控器方向键和电视大屏优化网页排版，支持视频播放、多标签页、书签与下载。",
+   "points": [
+    "大屏与遥控器操作优化，网页排版更清晰",
+    "支持视频全屏播放、书签与历史记录",
+    "开源轻量，可直接播放网页端视频"
+   ],
+   "note": "部分网站会检测电视 UA 或限制大屏访问，可尝试切换桌面模式。",
+   "source": "GitHub · m-salehi-v/mrowser",
+   "sourceUrl": "https://github.com/m-salehi-v/mrowser",
+   "gh": true,
+   "repo": "m-salehi-v/mrowser",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/m-salehi-v/mrowser/releases/download/v1.5.0/app-release.apk",
+     "size": 5051132
+    }
+   ],
+   "order": 105,
+   "sizeMin": 5051132,
+   "pkg": "net.mrowser"
+  },
+  {
+   "id": "freshkey",
+   "name": "FreshKey 电视键盘",
+   "en": "FreshKey",
+   "pinyin": "freshkey dianshi jianpan shuru",
+   "badge": "开源 · 遥控器输入法",
+   "accent": "#0D1B2E",
+   "cats": [
+    "tools"
+   ],
+   "version": "2.0.0",
+   "vc": 11,
+   "minSdk": 24,
+   "short": "专为电视遥控器设计的轻量输入法 · 搜索输入更顺手",
+   "desc": "FreshKey 是面向 Android TV 和 Google TV 的轻量输入法，采用遥控器友好的大按键布局，支持英文、数字、符号与常用网址输入。",
+   "points": [
+    "遥控器方向键即可选字，按键反馈清晰",
+    "界面简洁、体积不足 1MB",
+    "支持 Android TV 与 Google TV，可随时切换系统输入法"
+   ],
+   "note": "首次启用需在系统设置中开启 FreshKey 输入法；国内电视系统可能需要在设置中手动切换。",
+   "source": "GitHub · deferino/FreshKey",
+   "sourceUrl": "https://github.com/deferino/FreshKey",
+   "gh": true,
+   "repo": "deferino/FreshKey",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/deferino/FreshKey/releases/download/v2.0.0/app-release.apk",
+     "size": 831886
+    }
+   ],
+   "order": 106,
+   "sizeMin": 831886,
+   "pkg": "com.deferino.freshkey"
+  },
+  {
+   "id": "s0undtv",
+   "name": "Sound TV 第三方 Twitch",
+   "en": "Sound TV",
+   "pinyin": "soundtv s0undtv twitch zhibo zhibo",
+   "badge": "开源 · Twitch 电视客户端",
+   "accent": "#A30F2C",
+   "cats": [
+    "live",
+    "video"
+   ],
+   "version": "beta_150",
+   "vc": 150,
+   "minSdk": 23,
+   "short": "开源 Twitch 电视客户端 · 看 Twitch 直播与聊天",
+   "desc": "Sound TV（S0undTV）是面向 Android TV 的开源 Twitch 第三方客户端，支持浏览关注频道、直播分类、搜索、聊天与多画质播放。",
+   "points": [
+    "专为电视遥控器设计，浏览频道与分类方便",
+    "支持 Twitch 账号登录、关注列表与聊天",
+    "开源无广告，支持多画质切换"
+   ],
+   "note": "非 Twitch 官方应用，需要网络可访问 Twitch 服务；界面以英文为主。",
+   "source": "GitHub · S0und/S0undTV",
+   "sourceUrl": "https://github.com/S0und/S0undTV",
+   "gh": true,
+   "repo": "S0und/S0undTV",
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://github.com/S0und/S0undTV/releases/download/beta/beta_150.apk",
+     "size": 13815507
+    }
+   ],
+   "order": 107,
+   "sizeMin": 13815507,
+   "pkg": "com.s0und.s0undtv"
+  },
+  {
+   "id": "ppsspp",
+   "name": "PPSSPP 游戏模拟器",
+   "en": "PPSSPP",
+   "pinyin": "ppsspp psp youxi moniqi youxi",
+   "badge": "开源 · PSP 模拟器",
+   "accent": "#2D4553",
+   "cats": [
+    "game"
+   ],
+   "version": "2.0.2",
+   "vc": 200020000,
+   "minSdk": 21,
+   "short": "开源 PSP 模拟器 · 电视大屏重温掌机游戏",
+   "desc": "PPSSPP 是全球知名的开源 PSP 模拟器，支持在 Android TV 上以高清分辨率运行 PSP 游戏，兼容蓝牙手柄、即时存档与画面增强。",
+   "points": [
+    "开源免费，支持 PSP 游戏高清渲染",
+    "适配电视遥控器与蓝牙手柄",
+    "支持即时存档、多倍分辨率与画面滤镜"
+   ],
+   "note": "需自备合法的 PSP 游戏镜像文件；应用不提供任何游戏 ROM。",
+   "source": "PPSSPP 官网",
+   "sourceUrl": "https://www.ppsspp.org/",
+   "gh": false,
+   "variants": [
+    {
+     "abi": "universal",
+     "url": "https://www.ppsspp.org/files/2_0_2/ppsspp.apk",
+     "size": 47405076
+    }
+   ],
+   "order": 108,
+   "sizeMin": 47405076,
+   "pkg": "org.ppsspp.ppsspp"
+  },
+  {
+   "id": "localsend",
+   "name": "LocalSend 跨平台快传",
+   "en": "LocalSend",
+   "pinyin": "localsend kuaichuan chuanwenjian chuanshu",
+   "badge": "开源 · 局域网免流量传输",
+   "accent": "#2DAE7E",
+   "cats": [
+    "tools"
+   ],
+   "version": "1.19.1",
+   "vc": 662,
+   "minSdk": 24,
+   "short": "同一 Wi-Fi 下免流量传文件 · 手机电脑与电视互传",
+   "desc": "LocalSend 是开源的跨平台局域网文件传输工具，手机、电脑与电视连接同一 Wi-Fi 即可互传安装包、图片、视频和文档，无需注册账号或外网。",
+   "points": [
+    "开源免费、无广告、无需注册账号",
+    "支持 Android TV 大屏，手机电脑都能互传",
+    "传输走局域网，速度快且不消耗流量"
+   ],
+   "note": "手机或电脑端也需安装 LocalSend 并连接同一 Wi-Fi；部分电视系统会限制接收端后台运行。",
+   "source": "GitHub · localsend/localsend",
+   "sourceUrl": "https://github.com/localsend/localsend",
+   "gh": true,
+   "repo": "localsend/localsend",
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
+     "size": 46890169,
+     "label": "ARM64"
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm32v7.apk",
+     "size": 39654267,
+     "label": "ARMv7"
+    }
+   ],
+   "order": 109,
+   "sizeMin": 39654267,
+   "pkg": "org.localsend.localsend_app"
+  },
+  {
+   "id": "flauncher",
+   "name": "FLauncher 极简桌面",
+   "en": "FLauncher",
+   "pinyin": "flauncher jijian zhuomian qidian launcher",
+   "badge": "开源 · 无广告电视桌面",
+   "accent": "#1B2430",
+   "cats": [
+    "launcher"
+   ],
+   "version": "2025.07.001",
+   "vc": 20,
+   "minSdk": 21,
+   "short": "开源轻量电视桌面 · 无广告、可自定义应用行",
+   "desc": "FLauncher 是开源的 Android TV 桌面替代方案，界面简洁无广告，支持自定义应用排序、隐藏应用、自定义壁纸与天气时钟，适合低配电视与盒子。",
+   "points": [
+    "开源无广告，轻量流畅，低配设备友好",
+    "支持应用排序、隐藏和自定义桌面壁纸",
+    "适配遥控器操作，可按主页键设为默认桌面"
+   ],
+   "note": "安装后按主页键选择 FLauncher 作为默认桌面；如需恢复原桌面可在系统设置中清除默认设置。",
+   "source": "GitHub · osrosal/flauncher（FLauncher 镜像）",
+   "sourceUrl": "https://github.com/osrosal/flauncher",
+   "gh": true,
+   "repo": "osrosal/flauncher",
+   "variants": [
+    {
+     "abi": "arm64-v8a",
+     "url": "https://github.com/osrosal/flauncher/releases/download/v2025.07.001/flauncher-arm64-v8a-release.apk",
+     "size": 10990590,
+     "label": "ARM64"
+    },
+    {
+     "abi": "armeabi-v7a",
+     "url": "https://github.com/osrosal/flauncher/releases/download/v2025.07.001/flauncher-armeabi-v7a-release.apk",
+     "size": 10581743,
+     "label": "ARMv7"
+    }
+   ],
+   "order": 110,
+   "sizeMin": 10581743,
+   "pkg": "me.efesser.flauncher"
   }
  ]
 }

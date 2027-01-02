@@ -46,15 +46,16 @@ const RAW_BASE = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`
 
 /** 下载线路：客户端与落地页共用；第一条为默认线路 */
 const MIRRORS = [
-  // 顺序 = 客户端下载 APK 的尝试顺序（1.1.3+ 客户端还会并发测速选最快线路）
-  // 1.2.1 起移除了长期限速/失效的 ghproxy.net、cdn.gh-proxy 与未开启 Pages 的线路，
-  // 避免旧版客户端把 10KB/s 的限速节点当成最快线路选中。
-  // 1.3.2 起加入实测更快的公益镜像，旧版客户端也会从 latest.json 的 mirrors 中读取并参与并发测速。
-  { id: 'xsadwsd', name: '加速线路 xsadwsd', base: `https://xsadwsd.kdns.fr/${RAW_BASE}` },
+  // 顺序 = 客户端下载 APK 的首选线路；1.3.3 起按 2027-01 实测速度重排，
+  // 旧版客户端也会读取 latest.json 里的 mirrors 参与并发测速。
   { id: 'gh-dpik', name: '加速线路 gh.dpik', base: `https://gh.dpik.top/${RAW_BASE}` },
-  { id: 'gh-proxy-org', name: '加速线路 gh-proxy.org', base: `https://gh-proxy.org/${RAW_BASE}` },
-  { id: 'gh-monlor', name: '加速线路 gh.monlor', base: `https://gh.monlor.com/${RAW_BASE}` },
+  { id: 'xsadwsd', name: '加速线路 xsadwsd', base: `https://xsadwsd.kdns.fr/${RAW_BASE}` },
+  { id: 'wget-la', name: '加速线路 wget.la', base: `https://wget.la/${RAW_BASE}` },
+  { id: 'gh-proxy-cc', name: '加速线路 gh-proxy.cc', base: `https://gh-proxy.cc/${RAW_BASE}` },
   { id: 'gh-proxy', name: '加速线路 gh-proxy.com', base: `https://gh-proxy.com/${RAW_BASE}` },
+  { id: 'crashmc', name: '加速线路 cdn.crashmc', base: `https://cdn.crashmc.com/${RAW_BASE}` },
+  { id: 'monkeyray', name: '加速线路 monkeyray', base: `https://ghproxy.monkeyray.net/${RAW_BASE}` },
+  { id: 'gh-monlor', name: '加速线路 gh.monlor', base: `https://gh.monlor.com/${RAW_BASE}` },
   { id: 'edgeone', name: '加速线路 edgeone', base: `https://edgeone.gh-proxy.org/${RAW_BASE}` },
   { id: 'jsdelivr', name: 'jsDelivr CDN', base: `https://cdn.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/` },
   { id: 'fastly-jsdelivr', name: 'Fastly jsDelivr', base: `https://fastly.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/` },
